@@ -1,0 +1,196 @@
+{
+  "referencia": "Tabelas de dez/2026 no Google Drive do Marco Junior",
+  "observacao": "Valores de tabela, sujeitos a alteração. R$/m² = valor ÷ área privativa. Entrega = previsão da tabela.",
+  "empreendimentos": [
+    {
+      "id": "moldo-santa-clara",
+      "nome": "MO.dO Santa Clara (R. Santa Clara, 136)",
+      "bairro": "Copacabana",
+      "marca": "MO.dO",
+      "studio_a_partir_de_brl": 962000,
+      "area_m2": 41.44,
+      "brl_por_m2": 23214,
+      "entrega_prevista": null,
+      "fonte_drive": "Tabela PRÉ MO.dO Copa Santa Clara 23_Nov_26",
+      "observacoes": "Pré-reserva. Studios 40,53–45,33 m². Estudo de rentabilidade da operadora: 10,34% a.a. líquido (diária R$700, ocupação 80%), projeção sem garantia."
+    },
+    {
+      "id": "moldo-ipanema",
+      "nome": "MO.dO Ipanema (R. Alberto de Campos, 176)",
+      "bairro": "Ipanema",
+      "marca": "MO.dO",
+      "studio_a_partir_de_brl": 1349000,
+      "area_m2": 35.18,
+      "brl_por_m2": 38346,
+      "entrega_prevista": null,
+      "fonte_drive": "Tabela Pré MO.dO Ipanema NOV_26",
+      "observacoes": "Pré-venda, válida só até a abertura oficial. Studios 35,02–39,31 m²."
+    },
+    {
+      "id": "soul-bi30",
+      "nome": "Soul Rio BI30 (R. Barão de Icaraí, 30)",
+      "bairro": "Flamengo",
+      "marca": "Soul Rio",
+      "studio_a_partir_de_brl": 825200,
+      "area_m2": 35.94,
+      "brl_por_m2": 22960,
+      "entrega_prevista": "Fev/2029",
+      "fonte_drive": "Tabela Vendas_Soul Rio BI30_Dez26",
+      "observacoes": "Valor de tabela; promocional (5%) R$ 783.900."
+    },
+    {
+      "id": "soul-pj34",
+      "nome": "Soul Rio PJ34 (R. Princesa Januária, 34)",
+      "bairro": "Flamengo",
+      "marca": "Soul Rio",
+      "studio_a_partir_de_brl": 828600,
+      "area_m2": 38.1,
+      "brl_por_m2": 21748,
+      "entrega_prevista": "Ago/2028",
+      "fonte_drive": "Tabela Vendas_Soul Rio PJ 34_Dez26",
+      "observacoes": "Unidades de 1 quarto, 36–45,7 m²."
+    },
+    {
+      "id": "soul-br573",
+      "nome": "Soul Rio BR573 (R. Barata Ribeiro, 573)",
+      "bairro": "Copacabana",
+      "marca": "Soul Rio",
+      "studio_a_partir_de_brl": 1071600,
+      "area_m2": 33.68,
+      "brl_por_m2": 31817,
+      "entrega_prevista": "Fev/2028",
+      "fonte_drive": "Tabela Vendas_Soul Rio BR 573_Dez-26",
+      "observacoes": "Desconto de 8% em dez/26 mencionado na tabela."
+    },
+    {
+      "id": "soul-5dj",
+      "nome": "Soul Rio 5DJ (R. Cinco de Julho, 154)",
+      "bairro": "Copacabana",
+      "marca": "Soul Rio",
+      "studio_a_partir_de_brl": 1278600,
+      "area_m2": 35.93,
+      "brl_por_m2": 35586,
+      "entrega_prevista": "Jun/2027",
+      "fonte_drive": "Tabela Vendas_5DJ_Dezembro-26",
+      "observacoes": "Parcelas fixas (sem correção). Studio Plus 44,71 m² a partir de R$ 1.324.000. Sem vagas."
+    },
+    {
+      "id": "soul-ac130",
+      "nome": "Soul Rio AC130 (R. Alberto de Campos, 130)",
+      "bairro": "Ipanema",
+      "marca": "Soul Rio",
+      "studio_a_partir_de_brl": 1291200,
+      "area_m2": 31.13,
+      "brl_por_m2": 41478,
+      "entrega_prevista": "Out/2027",
+      "fonte_drive": "Tabela Vendas_Soul Rio AC 130_Dezembro-26",
+      "observacoes": "Poucas unidades: Garden 31,13 m²; Studio+Mansarda 43,47 m² R$ 1.939.700."
+    },
+    {
+      "id": "bir-nascimento45",
+      "nome": "Be in Rio Nascimento Silva 45",
+      "bairro": "Ipanema",
+      "marca": "Be in Rio",
+      "studio_a_partir_de_brl": 1099535,
+      "area_m2": 31.24,
+      "brl_por_m2": 35196,
+      "entrega_prevista": "Ago/2029",
+      "fonte_drive": "TABELA NASCIMENTO SILVA 45 - 12.2026",
+      "observacoes": "Studios 29–45 m². Menor unidade 29,16 m² a R$ 1.099.535."
+    },
+    {
+      "id": "bir-pompeu",
+      "nome": "Be in Rio Pompeu Loureiro",
+      "bairro": "Copacabana",
+      "marca": "Be in Rio",
+      "studio_a_partir_de_brl": 1345682,
+      "area_m2": 48.22,
+      "brl_por_m2": 27907,
+      "entrega_prevista": "Ago/2028",
+      "fonte_drive": "TABELA POMPEU LOUREIRO 12.2026",
+      "observacoes": "Unidades 46–48 m²."
+    },
+    {
+      "id": "bir-jaguaripe404",
+      "nome": "Be in Rio Barão de Jaguaripe 404",
+      "bairro": "Ipanema",
+      "marca": "Be in Rio",
+      "studio_a_partir_de_brl": 1622246,
+      "area_m2": 32.42,
+      "brl_por_m2": 50038,
+      "entrega_prevista": "Nov/2028",
+      "fonte_drive": "TABELA BARÃO DE JAGUARIPE 404 - 12.2026",
+      "observacoes": ""
+    },
+    {
+      "id": "bir-jaguaripe225",
+      "nome": "Be in Rio Barão de Jaguaripe 225",
+      "bairro": "Ipanema",
+      "marca": "Be in Rio",
+      "studio_a_partir_de_brl": 1634777,
+      "area_m2": 33.46,
+      "brl_por_m2": 48858,
+      "entrega_prevista": "Nov/2028",
+      "fonte_drive": "TABELA BARÃO DE JAGUARIPE 225 - 12.2026",
+      "observacoes": ""
+    },
+    {
+      "id": "bir-nascimento387",
+      "nome": "Be in Rio Nascimento Silva 387",
+      "bairro": "Ipanema",
+      "marca": "Be in Rio",
+      "studio_a_partir_de_brl": 1706820,
+      "area_m2": 36.5,
+      "brl_por_m2": 46762,
+      "entrega_prevista": "Fev/2028",
+      "fonte_drive": "TABELA NASCIMENTO SILVA 387 - 12.2026",
+      "observacoes": "Inclui 1 vaga por unidade."
+    },
+    {
+      "id": "bir-barao-torre",
+      "nome": "Be in Rio Barão da Torre",
+      "bairro": "Ipanema",
+      "marca": "Be in Rio",
+      "studio_a_partir_de_brl": 1894106,
+      "area_m2": 39.49,
+      "brl_por_m2": 47964,
+      "entrega_prevista": "Jun/2027",
+      "fonte_drive": "TABELA BARÃO DA TORRE 12.2026",
+      "observacoes": "Inclui 1 vaga por unidade."
+    },
+    {
+      "id": "parque-studios",
+      "nome": "Parque Studios",
+      "bairro": "(bairro não consta na tabela)",
+      "marca": "(a confirmar)",
+      "studio_a_partir_de_brl": 1703197,
+      "area_m2": 40.7,
+      "brl_por_m2": 41848,
+      "entrega_prevista": "30/03/2029",
+      "fonte_drive": "12.2026 - PARQUE STUDIOS",
+      "observacoes": "Unidades 35–66 m²."
+    }
+  ],
+  "fora_do_comparativo": [
+    {
+      "nome": "MO.dO Voluntários da Pátria 117 (Botafogo)",
+      "motivo": "Só unidades com 2–3 studios (70–99 m²); a maioria vendida."
+    },
+    {
+      "nome": "Guilhem",
+      "motivo": "Double suítes 48–62 m² e sala; obra por administração; valores acima de R$ 1,79 mi."
+    },
+    {
+      "nome": "Be in Rio Tonelero 61 (Copacabana)",
+      "motivo": "Unidades de 62–68 m² (não são studios); pronto/Dez 2026."
+    },
+    {
+      "nome": "Be in Rio Praia de Ipanema",
+      "motivo": "Só cobertura de 184 m² (R$ 7,6 mi)."
+    },
+    {
+      "nome": "B.RIO Leopoldo Miguez",
+      "motivo": "Tabela é uma imagem (JPG) que não consegui ler; precisa ser vista ou reenviada."
+    }
+  ]
+}
