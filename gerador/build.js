@@ -13,7 +13,6 @@ const CFG = {
   data: 'Dezembro de 2026',
   autor: 'Marco Junior',
   cargo: 'Gerente Comercial · Especialista em Lançamentos Imobiliários',
-  empresa: 'Unnità Inteligência Imobiliária',
   contato: 'Tel. (21) 99533-7162 · CRECI 45.374/RJ',
 };
 
@@ -139,33 +138,10 @@ const capa = pg(`
   <h1>Panorama de Investimento</h1>
   <div class="sub">Studios no Rio de Janeiro</div>
   <div class="for">Preparado para<b>${CFG.cliente}</b></div>
-  <div class="by">${CFG.autor.toUpperCase()} · ${CFG.cargo}<br><br>${CFG.empresa} · ${CFG.contato} · ${CFG.data}</div>
+  <div class="by">${CFG.autor.toUpperCase()} · ${CFG.cargo}<br><br>${CFG.contato} · ${CFG.data}</div>
 `, 'cover');
 
 const ordenados = [...lista].sort((a, b) => a.brl_por_m2 - b.brl_por_m2);
-
-const tabela = pg(`
-  <div class="head"><div class="kicker">Visão geral</div><h1 class="t">Comparativo dos 15 empreendimentos</h1><div class="rule"></div></div>
-  <div style="padding:0 14mm">
-  <table class="cmp"><thead><tr><th>#</th><th>Empreendimento</th><th>Bairro</th><th>Entrega</th><th class="n">m² (ref.)</th><th class="n">A partir de</th><th class="n">R$/m²</th><th class="n">Rent. líq. est.*</th></tr></thead><tbody>
-  ${ordenados.map((e, i) => `<tr><td>${i + 1}</td><td><b>${e.nome}</b></td><td>${bairroTxt(e)}</td><td>${e.entrega_prevista}</td><td class="n">${fmtNum(e.area_m2)}</td><td class="n">${fmtBRL(e.studio_a_partir_de_brl)}</td><td class="n">${fmtBRL(e.brl_por_m2)}</td><td class="n y">${fmtNum(e.est.yield * 100, 1)}% a.a.</td></tr>`).join('')}
-  </tbody></table>
-  <p style="font-size:7.6pt;color:#6b7a82;margin-top:3mm;line-height:1.45">Ordenado do menor para o maior R$/m². Valores de tabela de dez/2026, sujeitos a alteração sem aviso. m² (ref.) é a metragem da unidade usada no cálculo do “a partir de”. *Estimativa com premissas descritas no final do documento; não é garantia de retorno.</p>
-  </div>`);
-
-const maxM2 = Math.max(...lista.map(e => e.brl_por_m2));
-const maxY = Math.max(...lista.map(e => e.est.yield));
-const porY = [...lista].sort((a, b) => b.est.yield - a.est.yield);
-const graficos = pg(`
-  <div class="head"><div class="kicker">Preço × retorno</div><h1 class="t">Onde está a melhor relação entre entrada e renda</h1><div class="rule"></div></div>
-  <div class="bars">
-    <div><h3>R$ por m² (menor = mais barato)</h3>
-      ${ordenados.map(e => `<div class="brow"><div class="lab">${e.nome}</div><div class="bar"><i style="width:${e.brl_por_m2 / maxM2 * 100}%"></i></div><div class="v">${(e.brl_por_m2 / 1000).toFixed(1).replace('.', ',')} mil</div></div>`).join('')}
-    </div>
-    <div><h3>Rentabilidade líquida estimada (% a.a.)</h3>
-      ${porY.map(e => `<div class="brow"><div class="lab">${e.nome}</div><div class="bar"><i class="g" style="width:${e.est.yield / maxY * 100}%"></i></div><div class="v">${fmtNum(e.est.yield * 100, 1)}%</div></div>`).join('')}
-    </div>
-  </div>`);
 
 const devPages = ordenados.map((e, i) => {
   const f = foto(e.id);
@@ -203,6 +179,29 @@ const devPages = ordenados.map((e, i) => {
   </div>`);
 });
 
+const tabela = pg(`
+  <div class="head"><div class="kicker">Visão geral</div><h1 class="t">Comparativo dos 15 empreendimentos</h1><div class="rule"></div></div>
+  <div style="padding:0 14mm">
+  <table class="cmp"><thead><tr><th>#</th><th>Empreendimento</th><th>Bairro</th><th>Entrega</th><th class="n">m² (ref.)</th><th class="n">A partir de</th><th class="n">R$/m²</th><th class="n">Rent. líq. est.*</th></tr></thead><tbody>
+  ${ordenados.map((e, i) => `<tr><td>${i + 1}</td><td><b>${e.nome}</b></td><td>${bairroTxt(e)}</td><td>${e.entrega_prevista}</td><td class="n">${fmtNum(e.area_m2)}</td><td class="n">${fmtBRL(e.studio_a_partir_de_brl)}</td><td class="n">${fmtBRL(e.brl_por_m2)}</td><td class="n y">${fmtNum(e.est.yield * 100, 1)}% a.a.</td></tr>`).join('')}
+  </tbody></table>
+  <p style="font-size:7.6pt;color:#6b7a82;margin-top:3mm;line-height:1.45">Ordenado do menor para o maior R$/m². Valores de tabela de dez/2026, sujeitos a alteração sem aviso. m² (ref.) é a metragem da unidade usada no cálculo do “a partir de”. *Estimativa com premissas descritas no final do documento; não é garantia de retorno.</p>
+  </div>`);
+
+const maxM2 = Math.max(...lista.map(e => e.brl_por_m2));
+const maxY = Math.max(...lista.map(e => e.est.yield));
+const porY = [...lista].sort((a, b) => b.est.yield - a.est.yield);
+const graficos = pg(`
+  <div class="head"><div class="kicker">Preço × retorno</div><h1 class="t">Onde está a melhor relação entre entrada e renda</h1><div class="rule"></div></div>
+  <div class="bars">
+    <div><h3>R$ por m² (menor = mais barato)</h3>
+      ${ordenados.map(e => `<div class="brow"><div class="lab">${e.nome}</div><div class="bar"><i style="width:${e.brl_por_m2 / maxM2 * 100}%"></i></div><div class="v">${(e.brl_por_m2 / 1000).toFixed(1).replace('.', ',')} mil</div></div>`).join('')}
+    </div>
+    <div><h3>Rentabilidade líquida estimada (% a.a.)</h3>
+      ${porY.map(e => `<div class="brow"><div class="lab">${e.nome}</div><div class="bar"><i class="g" style="width:${e.est.yield / maxY * 100}%"></i></div><div class="v">${fmtNum(e.est.yield * 100, 1)}%</div></div>`).join('')}
+    </div>
+  </div>`);
+
 const premissas = pg(`
   <div class="head"><div class="kicker">Metodologia</div><h1 class="t">Como estimamos a rentabilidade</h1><div class="rule"></div></div>
   <div class="cols">
@@ -234,7 +233,7 @@ const premissas = pg(`
   <div class="disc"><b>Aviso importante:</b> as informações são baseadas em tabelas de vendas e materiais das incorporadoras (referência dez/2026), sujeitas a alteração sem aviso prévio, e podem conter valores promocionais. Imagens são ilustrações artísticas. As rentabilidades apresentadas são estimativas calculadas com as premissas acima e <b>não constituem promessa ou garantia de retorno</b>. Resultados reais dependem de ocupação, diárias, custos e regras do condomínio.</div>
 `);
 
-const html = `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><style>${css}</style></head><body>${capa}${tabela}${graficos}${devPages.join('')}${premissas}</body></html>`;
+const html = `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><style>${css}</style></head><body>${capa}${devPages.join('')}${tabela}${graficos}${premissas}</body></html>`;
 
 (async () => {
   fs.mkdirSync(path.join(ROOT, 'saida'), { recursive: true });
