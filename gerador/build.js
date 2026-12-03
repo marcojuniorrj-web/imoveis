@@ -123,7 +123,7 @@ table.cmp td.n, table.cmp th.n { text-align:right }
 .idx h3 { font-family:Georgia,serif; font-weight:400; color:var(--navy); font-size:13pt; margin:1mm 0 1.5mm }
 .idx h3 small { font-family:Helvetica,Arial,sans-serif; font-size:7.6pt; color:#6b7a82 }
 a.ilink { color:inherit; text-decoration:none; display:block }
-.irow { display:grid; grid-template-columns:7mm 1fr 25mm 12mm 9mm; align-items:center; gap:2mm; padding:.85mm 2mm; border-bottom:1px solid var(--line); font-size:8.6pt }
+.irow { display:grid; grid-template-columns:7mm 1fr 9mm; align-items:center; gap:2mm; padding:1.9mm 2mm; border-bottom:1px solid var(--line); font-size:8.6pt }
 a.ilink:nth-child(even) .irow { background:var(--mist) }
 .irow .n { color:var(--gold); font-weight:700; font-family:Georgia,serif }
 .irow .nm b { display:block; color:var(--navy); font-size:8.6pt }
@@ -188,7 +188,7 @@ const indice = pg(`
   <div class="idx">
     <div>
       <h3>Empreendimentos <small>(do menor para o maior R$/m²)</small></h3>
-      ${ordenados.map((e, i) => link('dev-' + e.id, `<div class="irow"><span class="n">${i + 1}</span><span class="nm"><b>${e.nome}</b><small>${bairroTxt(e)} · entrega ${e.entrega_prevista}</small></span><span class="pr">${fmtBRL(e.studio_a_partir_de_brl)}</span><span class="rt">${fmtNum(e.est.yield * 100, 1)}%</span><span class="pgn">${pgDev(i)}</span></div>`)).join('')}
+      ${ordenados.map((e, i) => link('dev-' + e.id, `<div class="irow"><span class="n">${i + 1}</span><span class="nm"><b>${e.nome}</b></span><span class="pgn">${pgDev(i)}</span></div>`)).join('')}
     </div>
     <div>
       <h3>Análise e conclusões</h3>
@@ -198,7 +198,6 @@ const indice = pg(`
         <ul>
           <li>Cada página apresenta um empreendimento: <b>valor a partir de</b>, metragem de referência, <b>R$/m²</b>, entrega prevista e uma <b>estimativa</b> de renda com locação por temporada.</li>
           <li>Os empreendimentos estão ordenados do <b>menor para o maior R$/m²</b>.</li>
-          <li>A coluna <b>%</b> do índice é a rentabilidade líquida estimada ao ano. É uma projeção com premissas explícitas (veja a metodologia), <b>não uma garantia</b>.</li>
           <li>As linhas do índice são links: clique para ir à página. O rodapé de cada página volta ao índice.</li>
         </ul>
       </div>
