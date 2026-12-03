@@ -190,7 +190,7 @@ const indice = pg(`
   <div class="head"><div class="kicker">Navegação</div><h1 class="t">Índice</h1><div class="rule"></div></div>
   <div class="idx">
     <div>
-      <h3>Empreendimentos <small>(por bairro; o número é a posição no ranking de menor R$/m²)</small></h3>
+      <h3>Empreendimentos <small>(por bairro, do menor para o maior R$/m²)</small></h3>
       ${bairrosOrd.map(b => `<div class="sub">${b}</div>` + ordenados.map((e, i) => [e, i]).filter(([e]) => bairroTxt(e) === b).map(([e, i]) => link('dev-' + e.id, `<div class="irow"><span class="n">${i + 1}</span><span class="nm"><b>${e.nome}</b></span><span class="pgn">${pgDev(i)}</span></div>`)).join('')).join('')}
     </div>
     <div>
