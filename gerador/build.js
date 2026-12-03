@@ -43,8 +43,8 @@ const bairroTxt = e => e.bairro || 'Bairro a confirmar';
 // ---------- assets ----------
 const b64 = f => 'data:image/' + (f.endsWith('png') ? 'png' : 'jpeg') + ';base64,' + fs.readFileSync(f).toString('base64');
 const logo = b64(path.join(ROOT, 'marca/logo-marco-junior.png'));
-const foto = id => {
-  const f = path.join(ROOT, 'imagens', id + '.jpg');
+const foto = (id, suf = '') => {
+  const f = path.join(ROOT, 'imagens', id + suf + '.jpg');
   return fs.existsSync(f) ? b64(f) : null;
 };
 
@@ -91,8 +91,11 @@ table.cmp td.n, table.cmp th.n { text-align:right }
 
 /* página de empreendimento */
 .dev { display:grid; grid-template-columns: 112mm 1fr; height:198mm }
-.dev .ph { position:relative; background:var(--navy); overflow:hidden }
-.dev .ph img.f { width:100%; height:100%; object-fit:cover }
+.dev .ph { position:relative; background:var(--navy); overflow:hidden; display:flex; flex-direction:column }
+.dev .ph .m { position:relative; flex:1; min-height:0; overflow:hidden }
+.dev .ph .s { height:64mm; border-top:1.2mm solid var(--gold); overflow:hidden; position:relative }
+.dev .ph .s img { width:100%; height:100%; object-fit:cover; display:block }
+.dev .ph img.f { width:100%; height:100%; object-fit:cover; display:block }
 .dev .ph .ph-empty { position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; color:var(--gold); text-align:center; background:linear-gradient(160deg,#033b50,#022B3A) }
 .dev .ph .ph-empty img { width:34mm; border-radius:50%; opacity:.9; margin-bottom:6mm }
 .dev .ph .ph-empty span { font-family:Georgia,serif; font-size:14pt; letter-spacing:.05em }
@@ -166,6 +169,7 @@ const graficos = pg(`
 
 const devPages = ordenados.map((e, i) => {
   const f = foto(e.id);
+  const f2 = foto(e.id, '-2');
   const est = e.est;
   const nota = (e.observacoes || '').trim();
   const aval = e.id === 'moldo-santa-clara'
@@ -173,7 +177,7 @@ const devPages = ordenados.map((e, i) => {
     : '';
   return pg(`
   <div class="dev">
-    <div class="ph">${f ? `<img class="f" src="${f}">` : `<div class="ph-empty"><img src="${logo}"><span>${bairroTxt(e)}</span></div>`}<div class="num">${i + 1}</div></div>
+    <div class="ph"><div class="m">${f ? `<img class="f" src="${f}">` : `<div class="ph-empty"><img src="${logo}"><span>${bairroTxt(e)}</span></div>`}<div class="num">${i + 1}</div></div>${f2 ? `<div class="s"><img src="${f2}"></div>` : ''}</div>
     <div class="info">
       <div class="kicker">${e.marca} · ${bairroTxt(e)}</div>
       <h2>${e.nome}</h2>
