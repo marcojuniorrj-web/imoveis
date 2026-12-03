@@ -163,7 +163,7 @@
     {
       "id": "parque-studios",
       "nome": "Parque Studios",
-      "bairro": "(bairro não consta na tabela)",
+      "bairro": "Ipanema",
       "marca": "(a confirmar)",
       "studio_a_partir_de_brl": 1703197,
       "area_m2": 40.7,
@@ -175,7 +175,7 @@
     {
       "id": "brio-leopoldo",
       "nome": "B.RIO Leopoldo Miguez",
-      "bairro": "(a confirmar)",
+      "bairro": "Copacabana",
       "marca": "Be in Rio",
       "studio_a_partir_de_brl": 1250000,
       "area_m2": 34.51,

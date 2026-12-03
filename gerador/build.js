@@ -9,12 +9,12 @@ const dados = JSON.parse(fs.readFileSync(path.join(ROOT, 'dados/empreendimentos.
 
 // ---------- configuração editável ----------
 const CFG = {
-  cliente: 'Cliente Investidor',           // trocar pelo nome do cliente
+  cliente: 'Gonçalves',
   data: 'Dezembro de 2026',
   autor: 'Marco Junior',
   cargo: 'Gerente Comercial · Especialista em Lançamentos Imobiliários',
   empresa: 'Unnità Inteligência Imobiliária',
-  contato: 'Rio de Janeiro, RJ',          // acrescentar telefone / CRECI
+  contato: 'Tel. (21) 99533-7162 · CRECI 45.374/RJ',
 };
 
 // Premissas da estimativa de rentabilidade (ajustáveis)
@@ -127,7 +127,7 @@ table.prem td:last-child { text-align:right; font-weight:700; color:var(--navy) 
 `;
 
 // ---------- páginas ----------
-const footer = (n) => `<div class="footer"><span>${CFG.autor} · ${CFG.empresa}</span><span>Panorama de Investimento · Studios Rio de Janeiro</span><span>${n}</span></div>`;
+const footer = (n) => `<div class="footer"><span>${CFG.autor} · ${CFG.contato}</span><span>Panorama de Investimento · Studios Rio de Janeiro</span><span>${n}</span></div>`;
 let pageNo = 0;
 const pg = (inner, cls = '') => { pageNo++; return `<section class="page ${cls}">${inner}${cls === 'cover' ? '' : footer(pageNo)}</section>`; };
 
@@ -136,7 +136,7 @@ const capa = pg(`
   <h1>Panorama de Investimento</h1>
   <div class="sub">Studios no Rio de Janeiro</div>
   <div class="for">Preparado para<b>${CFG.cliente}</b></div>
-  <div class="by">${CFG.autor.toUpperCase()} · ${CFG.cargo} · ${CFG.empresa} · ${CFG.data}</div>
+  <div class="by">${CFG.autor.toUpperCase()} · ${CFG.cargo}<br><br>${CFG.empresa} · ${CFG.contato} · ${CFG.data}</div>
 `, 'cover');
 
 const ordenados = [...lista].sort((a, b) => a.brl_por_m2 - b.brl_por_m2);
