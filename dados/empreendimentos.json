@@ -169,6 +169,18 @@
       "entrega_prevista": "30/03/2029",
       "fonte_drive": "12.2026 - PARQUE STUDIOS",
       "observacoes": "Unidades 35–66 m²."
+    },
+    {
+      "id": "brio-leopoldo",
+      "nome": "B.RIO Leopoldo Miguez",
+      "bairro": "(a confirmar)",
+      "marca": "Be in Rio",
+      "studio_a_partir_de_brl": 1250000,
+      "area_m2": 34.51,
+      "brl_por_m2": 36221,
+      "entrega_prevista": null,
+      "fonte_drive": "TABELA LEOPOLDO 11.2026 (imagem JPG)",
+      "observacoes": "Só 1 unidade na tabela (Studio 1001). Fluxo: sinal 10% + 30d 10% + 60d 10% + financiamento 69,9% em 31/01/2027 + 37ª parcela 05/11/2029. Prazo de entrega a confirmar."
     }
   ],
   "fora_do_comparativo": [
@@ -187,10 +199,6 @@
     {
       "nome": "Be in Rio Praia de Ipanema",
       "motivo": "Só cobertura de 184 m² (R$ 7,6 mi)."
-    },
-    {
-      "nome": "B.RIO Leopoldo Miguez",
-      "motivo": "Tabela é uma imagem (JPG) que não consegui ler; precisa ser vista ou reenviada."
     }
   ]
 }
