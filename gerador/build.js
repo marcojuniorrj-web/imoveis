@@ -12,7 +12,7 @@ const CFG = {
   cliente: 'Gonçalves',
   data: 'Dezembro de 2026',
   autor: 'Marco Junior',
-  cargo: 'Gerente Comercial · Especialista em Lançamentos Imobiliários',
+  cargo: 'Especialista em Imóveis no Rio de Janeiro',
   contato: 'Tel. (21) 99533-7162 · CRECI 45.374/RJ',
 };
 
