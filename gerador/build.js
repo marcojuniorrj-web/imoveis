@@ -123,7 +123,7 @@ table.cmp td.n, table.cmp th.n { text-align:right }
 .idx h3 { font-family:Georgia,serif; font-weight:400; color:var(--navy); font-size:13pt; margin:1mm 0 1.5mm }
 .idx h3 small { font-family:Helvetica,Arial,sans-serif; font-size:7.6pt; color:#6b7a82 }
 a.ilink { color:inherit; text-decoration:none; display:block }
-.irow { display:grid; grid-template-columns:7mm 1fr 9mm; align-items:center; gap:2mm; padding:1.9mm 2mm; border-bottom:1px solid var(--line); font-size:8.6pt }
+.irow { display:grid; grid-template-columns:7mm 1fr 9mm; align-items:center; gap:2mm; padding:1.15mm 2mm; border-bottom:1px solid var(--line); font-size:8.6pt }
 a.ilink:nth-child(even) .irow { background:var(--mist) }
 .irow .n { color:var(--gold); font-weight:700; font-family:Georgia,serif }
 .irow .nm b { display:block; color:var(--navy); font-size:8.6pt }
@@ -132,6 +132,8 @@ a.ilink:nth-child(even) .irow { background:var(--mist) }
 .irow .rt { font-weight:700 }
 .irow .pgn { text-align:center; background:var(--navy); color:var(--gold); border-radius:1mm; font-weight:700; padding:1mm 0 }
 .irow.s { grid-template-columns:1fr 9mm; padding:2.4mm 2mm }
+.idx .sub { margin:2.6mm 0 .8mm; color:var(--gold); font-size:8pt; letter-spacing:.2em; text-transform:uppercase; font-weight:700; border-bottom:.3mm solid var(--gold); padding-bottom:.8mm }
+.idx .sub:first-of-type { margin-top:0 }
 .how { margin-top:6mm; padding:4mm 5mm; background:var(--mist); border-left:1.2mm solid var(--gold) }
 .how h3 { margin-top:0 }
 .how ul { padding-left:4.5mm }
@@ -181,14 +183,15 @@ const ordenados = [...lista].sort((a, b) => a.brl_por_m2 - b.brl_por_m2);
 const N = ordenados.length;
 const pgDev = i => 3 + i;
 const pgTabela = 3 + N, pgGraf = 4 + N, pgDest = 5 + N, pgMeto = 6 + N;
+const bairrosOrd = [...new Set(ordenados.map(bairroTxt))].sort((a, b) => a.localeCompare(b, 'pt-BR'));
 const link = (id, inner) => `<a class="ilink" href="#${id}">${inner}</a>`;
 
 const indice = pg(`
   <div class="head"><div class="kicker">Navegação</div><h1 class="t">Índice</h1><div class="rule"></div></div>
   <div class="idx">
     <div>
-      <h3>Empreendimentos <small>(do menor para o maior R$/m²)</small></h3>
-      ${ordenados.map((e, i) => link('dev-' + e.id, `<div class="irow"><span class="n">${i + 1}</span><span class="nm"><b>${e.nome}</b></span><span class="pgn">${pgDev(i)}</span></div>`)).join('')}
+      <h3>Empreendimentos <small>(por bairro; o número é a posição no ranking de menor R$/m²)</small></h3>
+      ${bairrosOrd.map(b => `<div class="sub">${b}</div>` + ordenados.map((e, i) => [e, i]).filter(([e]) => bairroTxt(e) === b).map(([e, i]) => link('dev-' + e.id, `<div class="irow"><span class="n">${i + 1}</span><span class="nm"><b>${e.nome}</b></span><span class="pgn">${pgDev(i)}</span></div>`)).join('')).join('')}
     </div>
     <div>
       <h3>Análise e conclusões</h3>
