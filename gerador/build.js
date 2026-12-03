@@ -180,18 +180,19 @@ const capa = pg(`
 const ordenados = [...lista].sort((a, b) => a.brl_por_m2 - b.brl_por_m2);
 
 // ---------- numeração das seções (ordem fixa do documento) ----------
-const N = ordenados.length;
+const bairrosOrd = [...new Set(ordenados.map(bairroTxt))].sort((a, b) => a.localeCompare(b, 'pt-BR'));
+const ordem = bairrosOrd.flatMap(b => ordenados.filter(e => bairroTxt(e) === b)); // ordem da apresentação
+const N = ordem.length;
 const pgDev = i => 3 + i;
 const pgTabela = 3 + N, pgGraf = 4 + N, pgDest = 5 + N, pgMeto = 6 + N;
-const bairrosOrd = [...new Set(ordenados.map(bairroTxt))].sort((a, b) => a.localeCompare(b, 'pt-BR'));
 const link = (id, inner) => `<a class="ilink" href="#${id}">${inner}</a>`;
 
 const indice = pg(`
   <div class="head"><div class="kicker">Navegação</div><h1 class="t">Índice</h1><div class="rule"></div></div>
   <div class="idx">
     <div>
-      <h3>Empreendimentos <small>(por bairro, do menor para o maior R$/m²)</small></h3>
-      ${bairrosOrd.map(b => `<div class="sub">${b}</div>` + ordenados.map((e, i) => [e, i]).filter(([e]) => bairroTxt(e) === b).map(([e, i]) => link('dev-' + e.id, `<div class="irow"><span class="n">${i + 1}</span><span class="nm"><b>${e.nome}</b></span><span class="pgn">${pgDev(i)}</span></div>`)).join('')).join('')}
+      <h3>Empreendimentos <small>(por bairro, e dentro dele do menor para o maior R$/m²)</small></h3>
+      ${bairrosOrd.map(b => `<div class="sub">${b}</div>` + ordem.map((e, i) => [e, i]).filter(([e]) => bairroTxt(e) === b).map(([e, i]) => link('dev-' + e.id, `<div class="irow"><span class="n">${i + 1}</span><span class="nm"><b>${e.nome}</b></span><span class="pgn">${pgDev(i)}</span></div>`)).join('')).join('')}
     </div>
     <div>
       <h3>Análise e conclusões</h3>
@@ -200,14 +201,14 @@ const indice = pg(`
         <h3>Como ler este material</h3>
         <ul>
           <li>Cada página apresenta um empreendimento: <b>valor a partir de</b>, metragem de referência, <b>R$/m²</b>, entrega prevista e uma <b>estimativa</b> de renda com locação por temporada.</li>
-          <li>Os empreendimentos estão ordenados do <b>menor para o maior R$/m²</b>.</li>
+          <li>Os empreendimentos estão organizados <b>por bairro</b>, em ordem alfabética, e, dentro de cada bairro, do <b>menor para o maior R$/m²</b>.</li>
           <li>As linhas do índice são links: clique para ir à página. O rodapé de cada página volta ao índice.</li>
         </ul>
       </div>
     </div>
   </div>`, '', 'indice');
 
-const devPages = ordenados.map((e, i) => {
+const devPages = ordem.map((e, i) => {
   const f = foto(e.id);
   const f2 = foto(e.id, '-2');
   const est = e.est;
@@ -247,9 +248,9 @@ const tabela = pg(`
   <div class="head"><div class="kicker">Visão geral</div><h1 class="t">Comparativo dos 15 empreendimentos</h1><div class="rule"></div></div>
   <div style="padding:0 14mm">
   <table class="cmp"><thead><tr><th>#</th><th>Empreendimento</th><th>Bairro</th><th>Entrega</th><th class="n">m² (ref.)</th><th class="n">A partir de</th><th class="n">R$/m²</th><th class="n">Rent. líq. est.*</th></tr></thead><tbody>
-  ${ordenados.map((e, i) => `<tr><td>${i + 1}</td><td><b>${e.nome}</b></td><td>${bairroTxt(e)}</td><td>${e.entrega_prevista}</td><td class="n">${fmtNum(e.area_m2)}</td><td class="n">${fmtBRL(e.studio_a_partir_de_brl)}</td><td class="n">${fmtBRL(e.brl_por_m2)}</td><td class="n y">${fmtNum(e.est.yield * 100, 1)}% a.a.</td></tr>`).join('')}
+  ${ordenados.map(e => `<tr><td>${ordem.indexOf(e) + 1}</td><td><b>${e.nome}</b></td><td>${bairroTxt(e)}</td><td>${e.entrega_prevista}</td><td class="n">${fmtNum(e.area_m2)}</td><td class="n">${fmtBRL(e.studio_a_partir_de_brl)}</td><td class="n">${fmtBRL(e.brl_por_m2)}</td><td class="n y">${fmtNum(e.est.yield * 100, 1)}% a.a.</td></tr>`).join('')}
   </tbody></table>
-  <p style="font-size:7.6pt;color:#6b7a82;margin-top:3mm;line-height:1.45">Ordenado do menor para o maior R$/m². Valores de tabela de dez/2026, sujeitos a alteração sem aviso. m² (ref.) é a metragem da unidade usada no cálculo do “a partir de”. *Estimativa com premissas descritas no final do documento; não é garantia de retorno.</p>
+  <p style="font-size:7.6pt;color:#6b7a82;margin-top:3mm;line-height:1.45">Ordenado do menor para o maior R$/m²; o # é o número do empreendimento na apresentação. Valores de tabela de dez/2026, sujeitos a alteração sem aviso. m² (ref.) é a metragem da unidade usada no cálculo do “a partir de”. *Estimativa com premissas descritas no final do documento; não é garantia de retorno.</p>
   </div>`, '', 'tabela');
 
 const maxM2 = Math.max(...lista.map(e => e.brl_por_m2));
@@ -274,7 +275,7 @@ const dMaxY = [...lista].sort((a, b) => b.est.yield - a.est.yield)[0];
 const dMenorTicket = [...lista].sort((a, b) => a.studio_a_partir_de_brl - b.studio_a_partir_de_brl)[0];
 const dMenorM2 = ordenados[0];
 const dEntrega = [...lista].sort((a, b) => dataEntrega(a.entrega_prevista) - dataEntrega(b.entrega_prevista) || a.brl_por_m2 - b.brl_por_m2)[0];
-const cartao = (rotulo, e, destaque) => link('dev-' + e.id, `<div class="dcard"><div class="k">${rotulo}</div><h3>${e.nome}</h3><div class="where">${bairroTxt(e)} · entrega ${e.entrega_prevista}</div><div class="big">${destaque}</div><div class="mini"><span>A partir de <b>${fmtBRL(e.studio_a_partir_de_brl)}</b></span><span>${fmtNum(e.area_m2)} m² · <b>${fmtBRL(e.brl_por_m2)}</b>/m²</span><span>Rent. est. <b>${fmtNum(e.est.yield * 100, 1)}%</b> a.a.</span></div><div class="go">Ver página ${pgDev(ordenados.indexOf(ordenados.find(o => o.id === e.id)))} →</div></div>`);
+const cartao = (rotulo, e, destaque) => link('dev-' + e.id, `<div class="dcard"><div class="k">${rotulo}</div><h3>${e.nome}</h3><div class="where">${bairroTxt(e)} · entrega ${e.entrega_prevista}</div><div class="big">${destaque}</div><div class="mini"><span>A partir de <b>${fmtBRL(e.studio_a_partir_de_brl)}</b></span><span>${fmtNum(e.area_m2)} m² · <b>${fmtBRL(e.brl_por_m2)}</b>/m²</span><span>Rent. est. <b>${fmtNum(e.est.yield * 100, 1)}%</b> a.a.</span></div><div class="go">Ver página ${pgDev(ordem.findIndex(o => o.id === e.id))} →</div></div>`);
 const destaques = pg(`
   <div class="head"><div class="kicker">Conclusões</div><h1 class="t">Meus destaques</h1><div class="rule"></div></div>
   <div class="dwrap">
