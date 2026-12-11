@@ -222,12 +222,14 @@
      "obs": "Torre 6000"
     }
    ],
-   "avisos": []
+   "avisos": [
+    "Caderno de plantas da Fase Parque não traz data de entrega; a data do rascunho vem da tabela"
+   ]
   },
   {
    "id": "jardim-da-barra",
    "nome": "Jardim da Barra",
-   "bairro": "a confirmar (Estrada Coronel Pedro Correa)",
+   "bairro": "Barra da Tijuca",
    "tabela_validade": "dez/2026",
    "entrega": "Obra concluída nov/2026 (nota da tabela)",
    "fonte_drive": "Tabela Jardim da Barra - DEZEMBRO.26 - PROMOCIONAL (1IE2Q8NkAEB8repQtcTy9sicHuWWmunJr)",
@@ -259,8 +261,12 @@
    ],
    "avisos": [
     "Tabela PROMOCIONAL: publicar como condição, não como preço-base",
-    "Confirmar com a construtora se a tabela padrão do mês existe"
-   ]
+    "Confirmar com a construtora se a tabela padrão do mês existe",
+    "Book (2024) descreve obra por administração, a preço de custo: confirmar se o preço da tabela é fixo ou sujeito a reajuste de custo antes de publicar 'a partir de'",
+    "Não reproduzir no site as promessas do book ('até 30% mais barato', 'sem comprovação de renda') sem confirmação da incorporadora"
+   ],
+   "endereco": "Estrada Coronel Pedro Corrêa, s/nº (em frente ao Cidade Jardim)",
+   "fonte_bairro": "Book Jardim da Barra.pdf (12bSg6q3U_hKoInUCBHcCQC5iDAuD-1iE)"
   },
   {
    "id": "green-view",
@@ -343,7 +349,7 @@
   {
    "id": "sensia-barra",
    "nome": "Sensia Barra",
-   "bairro": "Barra",
+   "bairro": "Barra da Tijuca",
    "tabela_validade": "novembro/2026 (1 mês)",
    "entrega": null,
    "fonte_drive": "tabela novembro sensia barra 2026 (1ntWlkEuQ8YwS7XxWMTF2gLvLlaAkz0g6)",
@@ -375,8 +381,11 @@
    ],
    "avisos": [
     "Planilha de disponibilidade é de 04/12/2026, mais nova que a tabela",
-    "Seção de 1 quarto vazia"
-   ]
+    "Seção de 1 quarto vazia",
+    "Book é de 2023 (RI de 21/06/23) e não traz data de entrega; 12 torres, 288 unidades"
+   ],
+   "endereco": "Rua Rogério Jonas Zylbersztajn, s/nº (ao lado do Via Parque Shopping)",
+   "fonte_bairro": "BOOK P CLIENTES SENSIA BARRA.pdf (1antitrkrXjWvQLxGftWjY_oB3jvin_hP)"
   },
   {
    "id": "on-resort-cidade-jardim",
