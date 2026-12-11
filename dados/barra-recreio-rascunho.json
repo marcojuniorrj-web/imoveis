@@ -488,12 +488,13 @@
      "finalidade": "morar"
     },
     {
-     "tipologia": "Cobertura 4Q",
-     "quartos": "4q",
-     "area_m2": 253.7,
-     "a_partir_de_brl": 2349472,
-     "brl_por_m2": 9261,
-     "finalidade": "morar"
+     "tipologia": "5 quartos",
+     "quartos": "5q",
+     "area_m2": 254,
+     "a_partir_de_brl": 2379782,
+     "brl_por_m2": 9369,
+     "finalidade": "morar",
+     "obs": "área aproximada; conferir na tabela"
     }
    ],
    "avisos": [
