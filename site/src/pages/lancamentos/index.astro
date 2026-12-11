@@ -1,0 +1,46 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import EmpCard from '../../components/EmpCard.astro';
+import { GRUPOS } from '../../lib/empreendimentos';
+const todos = (await getCollection('empreendimentos')).sort((a, b) => a.data.nome.localeCompare(b.data.nome, 'pt-BR'));
+---
+<Base titulo="Lançamentos no Rio: Barra, Recreio, Zona Sul e Centro | Marco Junior" descricao="Lista de lançamentos com preço a partir de, entrega e tipologias, para morar ou investir." rascunho>
+  <div class="wrap">
+    <h1>Lançamentos</h1>
+    <div class="chips" data-filtro="finalidade" role="group" aria-label="Finalidade">
+      <button class="chip" aria-pressed="true" data-v="todas">Todas</button>
+      <button class="chip" aria-pressed="false" data-v="morar">Morar</button>
+      <button class="chip" aria-pressed="false" data-v="investir">Investir</button>
+    </div>
+    <div class="chips" data-filtro="grupo" role="group" aria-label="Região">
+      <button class="chip" aria-pressed="true" data-v="todas">Todas as regiões</button>
+      {Object.entries(GRUPOS).map(([k, v]) => <button class="chip" aria-pressed="false" data-v={k}>{v}</button>)}
+    </div>
+    <div class="grade" data-lista>{todos.map((e) => <EmpCard e={e} />)}</div>
+    <p class="fonte" data-vazio hidden>Nenhum lançamento com esse filtro.</p>
+  </div>
+</Base>
+<script>
+  const estado: Record<string, string> = { finalidade: 'todas', grupo: new URLSearchParams(location.search).get('grupo') ?? 'todas' };
+  const cards = [...document.querySelectorAll<HTMLElement>('[data-lista] .card')];
+  const vazio = document.querySelector<HTMLElement>('[data-vazio]')!;
+  function aplicar() {
+    let n = 0;
+    for (const c of cards) {
+      const okF = estado.finalidade === 'todas' || c.dataset[estado.finalidade] === 'true';
+      const okG = estado.grupo === 'todas' || c.dataset.grupo === estado.grupo;
+      c.classList.toggle('hidden', !(okF && okG));
+      if (okF && okG) n++;
+    }
+    vazio.hidden = n > 0;
+    document.querySelectorAll<HTMLElement>('[data-filtro]').forEach((g) =>
+      g.querySelectorAll<HTMLButtonElement>('button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.v === estado[g.dataset.filtro!]))));
+  }
+  document.querySelectorAll<HTMLElement>('[data-filtro]').forEach((g) =>
+    g.addEventListener('click', (ev) => {
+      const b = (ev.target as HTMLElement).closest<HTMLButtonElement>('button');
+      if (b) { estado[g.dataset.filtro!] = b.dataset.v!; aplicar(); }
+    }));
+  aplicar();
+</script>

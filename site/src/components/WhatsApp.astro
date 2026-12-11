@@ -1,0 +1,7 @@
+---
+interface Props { mensagem?: string; fixo?: boolean; texto?: string }
+const { mensagem = 'Olá, Marco! Vim pelo seu site e quero saber mais sobre lançamentos.', fixo = true, texto = 'WhatsApp' } = Astro.props;
+const fone = (import.meta.env.PUBLIC_WHATSAPP ?? '').replace(/\D/g, '');
+const href = fone ? `https://wa.me/${fone}?text=${encodeURIComponent(mensagem)}` : '/contato';
+---
+<a class:list={['btn', 'zap', fixo && 'zap-fixo']} href={href} rel="noopener">{texto}</a>

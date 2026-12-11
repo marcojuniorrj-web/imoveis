@@ -1,0 +1,11 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+const artigos = await getCollection('guia');
+---
+<Base titulo="Guia do comprador de imóveis no Rio | Marco Junior" descricao="Artigos para quem quer comprar para morar ou investir em lançamentos no Rio.">
+  <div class="wrap">
+    <h1>Guia</h1>
+    <ul>{artigos.map((a) => <li><a href={`/guia/${a.id}`}>{a.data.titulo}</a><br /><span class="fonte">{a.data.descricao}</span></li>)}</ul>
+  </div>
+</Base>

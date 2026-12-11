@@ -1,0 +1,75 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import LeadForm from '../../components/LeadForm.astro';
+import WhatsApp from '../../components/WhatsApp.astro';
+import Comparativo from '../../components/Comparativo.astro';
+import { GRUPOS, brl, num1, menorPreco, serveParaInvestir, finalidades } from '../../lib/empreendimentos';
+
+export async function getStaticPaths() {
+  const todos = await getCollection('empreendimentos');
+  return todos.map((e) => ({ params: { slug: e.id }, props: { e, todos } }));
+}
+const { e, todos } = Astro.props;
+const { Content } = await render(e);
+const d = e.data;
+const f = finalidades(e);
+const preco = menorPreco(e);
+const temInv = serveParaInvestir(e);
+const tem2q = d.tipologias.some((t) => t.quartos === '2q');
+const titulo = `${d.nome}: plantas, preço e entrega | ${d.bairro ?? GRUPOS[d.grupo]}`;
+const url = new URL(Astro.url.pathname, Astro.site).href;
+const jsonld: object[] = [{
+  '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Início', item: new URL('/', Astro.site).href },
+    { '@type': 'ListItem', position: 2, name: 'Lançamentos', item: new URL('/lancamentos', Astro.site).href },
+    { '@type': 'ListItem', position: 3, name: d.nome, item: url },
+  ],
+}];
+if (d.faq.length) jsonld.push({
+  '@context': 'https://schema.org', '@type': 'FAQPage',
+  mainEntity: d.faq.map((q) => ({ '@type': 'Question', name: q.pergunta, acceptedAnswer: { '@type': 'Answer', text: q.resposta } })),
+});
+---
+<Base titulo={titulo} descricao={`${d.nome}${d.bairro ? ' em ' + d.bairro : ''}: tipologias, preço a partir de e previsão de entrega.`} rascunho={d.rascunho} jsonld={jsonld}>
+  <div class="wrap">
+    <p class="fonte"><a href="/lancamentos">Lançamentos</a> › {d.nome}</p>
+    <h1>{d.nome}</h1>
+    <p>{d.construtora && <>{d.construtora} · </>}{d.bairro ?? 'Bairro a confirmar'}{d.endereco && <> · {d.endereco}</>}</p>
+    <div>{f.has('morar') && <span class="tag">Morar</span>} {f.has('investir') && <span class="tag inv">Investir</span>}</div>
+
+    <div class="quadro">
+      <div><span>A partir de</span><b>{preco != null ? brl(preco) : 'Consulte'}</b></div>
+      <div><span>Entrega</span><b>{d.entrega ?? 'A confirmar'}</b></div>
+      <div><span>Tabela</span><b>{d.atualizado_em ?? '—'}</b></div>
+    </div>
+
+    <h2>Tipologias</h2>
+    <div class="tabela-rolavel">
+      <table class="dados">
+        <thead><tr><th>Tipologia</th><th>Área (m²)</th><th>A partir de</th><th>R$/m²</th><th>Perfil</th></tr></thead>
+        <tbody>
+          {d.tipologias.map((t) => (
+            <tr><td>{t.nome}</td><td>{num1(t.area_m2)}</td><td>{brl(t.a_partir_de)}</td><td>{brl(t.brl_por_m2)}</td>
+            <td>{t.finalidade === 'ambos' ? 'Morar ou investir' : t.finalidade === 'investir' ? 'Investir' : 'Morar'}</td></tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p class="fonte">Valores de tabela de {d.fonte ? 'fonte: ' + d.fonte : 'incorporadora'}, em {d.atualizado_em ?? 'data a confirmar'}, sujeitos a alteração sem aviso. Imagens ilustrativas. Condições e tabela completa: fale comigo.</p>
+    {d.avisos.length > 0 && d.rascunho && <div class="aviso"><strong>Para conferir antes de publicar:</strong><ul>{d.avisos.map((a) => <li>{a}</li>)}</ul></div>}
+
+    <h2>Minha opinião</h2>
+    <Content />
+
+    {temInv && <Comparativo todos={todos} atual={e} faixa="compactas" />}
+    {temInv && tem2q && <Comparativo todos={todos} atual={e} faixa="2q" />}
+
+    {d.faq.length > 0 && (<><h2>Perguntas frequentes</h2>{d.faq.map((q) => <details><summary>{q.pergunta}</summary><p>{q.resposta}</p></details>)}</>)}
+
+    <h2>Quero saber mais sobre o {d.nome}</h2>
+    <p><WhatsApp fixo={false} texto="Chamar no WhatsApp" mensagem={`Olá, Marco! Quero saber mais sobre o ${d.nome}.`} /></p>
+    <LeadForm interessePadrao={f.has('investir') && !f.has('morar') ? 'Investir' : 'Comprar para morar'} />
+  </div>
+</Base>

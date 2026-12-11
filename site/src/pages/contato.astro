@@ -1,0 +1,12 @@
+---
+import Base from '../layouts/Base.astro';
+import LeadForm from '../components/LeadForm.astro';
+import WhatsApp from '../components/WhatsApp.astro';
+---
+<Base titulo="Contato | Marco Junior" descricao="Fale com o Marco Junior sobre lançamentos para morar ou investir no Rio.">
+  <div class="wrap">
+    <h1>Fale comigo</h1>
+    <p><WhatsApp fixo={false} texto="Chamar no WhatsApp" /></p>
+    <LeadForm />
+  </div>
+</Base>

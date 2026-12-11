@@ -1,0 +1,28 @@
+---
+import Base from '../../layouts/Base.astro';
+---
+<Base titulo="Como estimamos a rentabilidade | Marco Junior" descricao="Premissas e limites das estimativas de rentabilidade por locação por temporada usadas no comparativo de investimento.">
+  <div class="wrap">
+    <h1>Como estimamos a rentabilidade</h1>
+    <div class="aviso"><strong>Aviso importante:</strong> as informações vêm de tabelas de vendas e materiais das incorporadoras, sujeitas a alteração sem aviso prévio, e podem conter valores promocionais. Imagens são ilustrações artísticas. As rentabilidades são <strong>estimativas</strong> calculadas com as premissas abaixo e <strong>não constituem promessa ou garantia de retorno</strong>. O resultado real depende de ocupação, diárias, custos e regras do condomínio.</div>
+    <h2>Premissas (ajustáveis)</h2>
+    <table class="dados">
+      <tbody>
+        <tr><td>Diária — Flamengo</td><td>R$ 12,80 por m²</td></tr>
+        <tr><td>Diária — Copacabana</td><td>R$ 14,30 por m²</td></tr>
+        <tr><td>Diária — Ipanema</td><td>R$ 16,20 por m²</td></tr>
+        <tr><td>Diária — demais bairros</td><td>R$ 13,50 por m²</td></tr>
+        <tr><td>Ocupação média</td><td>75%</td></tr>
+        <tr><td>Operadora, plataformas, limpeza e outros</td><td>33% da receita</td></tr>
+      </tbody>
+    </table>
+    <p>As diárias por m² foram calibradas no estudo da operadora do MO.dO Santa Clara (diária de R$ 700 para cerca de 41 m², ocupação de 80%, rentabilidade líquida de 10,34% ao ano), usado como referência. Para os demais, adotamos ocupação mais conservadora e diária proporcional à metragem e ao bairro.</p>
+    <h2>Como o cálculo é feito</h2>
+    <ul>
+      <li><strong>Renda líquida</strong> = receita bruta de temporada menos custos de operação, condomínio e IPTU.</li>
+      <li>Não considera imposto de renda, financiamento nem mobília.</li>
+      <li>Onde não há premissa validada para a região (hoje, Barra, Recreio e Centro), o site <strong>não mostra rentabilidade</strong>: só preço, R$/m² e entrega.</li>
+      <li>Quando a própria incorporadora ou operadora divulga um estudo, o site o cita como tal, com a fonte.</li>
+    </ul>
+  </div>
+</Base>

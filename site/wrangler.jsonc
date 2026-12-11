@@ -1,0 +1,11 @@
+{
+  "name": "site-corretormarcojunior",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./dist", "binding": "ASSETS", "not_found_handling": "404-page" },
+  "vars": {
+    "ALLOWED_ORIGIN": "https://corretormarcojunior.com.br",
+    "CRM_URL": "COLOCAR_URL_DO_XAVECO_CRM"
+  }
+  // Segredos (nunca no arquivo): wrangler secret put CRM_TOKEN ; wrangler secret put TURNSTILE_SECRET
+}
