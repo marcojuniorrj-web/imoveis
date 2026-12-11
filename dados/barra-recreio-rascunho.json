@@ -296,7 +296,7 @@
    "id": "rg",
    "nome": "RG",
    "bairro": null,
-   "tabela_validade": "dez/2026 (nota diz 'válida para OUTUBRO/2026')",
+   "tabela_validade": "dezembro/2026 (confirmado pelo Marco)",
    "entrega": "abr/2028",
    "fonte_drive": "TABELA RG - 1 DEZEMBRO 2026 (1ghOnx0-7Ta3dCf31clxMeLSnDQDiVoiX)",
    "tipologias": [
@@ -334,7 +334,6 @@
     }
    ],
    "avisos": [
-    "Validade ambígua: título dezembro, nota outubro",
     "Bairro não consta"
    ]
   },
