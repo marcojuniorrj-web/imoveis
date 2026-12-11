@@ -8,7 +8,7 @@ O site não tem banco próprio. O conteúdo fica em arquivos versionados no repo
 |-------|------|-------------|------------|
 | nome, construtora | texto | sim | |
 | bairro | `barra` \| `recreio` \| `copacabana` \| `flamengo` \| `ipanema` (+ outros da Zona Sul) | sim | independente da finalidade |
-| finalidade | `morar` \| `investir` \| `ambos` | calculado | eixo próprio, não depende do bairro. Calculada **por tipologia** (quartos): studio e 1 quarto = `investir`; 2 quartos = `ambos`; 3 quartos ou mais = `morar`. Um empreendimento pode ter várias. O Marco pode sobrescrever por empreendimento |
+| finalidade | `morar` \| `investir` \| `ambos` | calculado | eixo próprio, não depende do bairro. Calculada **por tipologia**: studio, 1 quarto e flat = `investir`; 2 quartos = `ambos` (aparece como morar e como investir); 3 quartos ou mais = `morar`. Um empreendimento pode ter várias. O Marco pode sobrescrever por empreendimento |
 | sub_bairro | slug | sim | liga à página do sub-bairro |
 | status | `lancamento` \| `em_obras` \| `pronto` \| `vendido` | sim | |
 | tipologias | lista (quartos, m² mín./máx.) | sim | |
@@ -34,3 +34,13 @@ O site não tem banco próprio. O conteúdo fica em arquivos versionados no repo
 1. Preço só com tabela vigente; sem ela, "consulte".
 2. `atualizado_em` com mais de 60 dias gera aviso no build (o Marco revisa).
 3. Página de empreendimento vendido continua no ar (o SEO já conquistado não se perde).
+
+## Comparativo regional (produtos de investimento)
+Reaproveita o modelo do PDF (`dados/empreendimentos.json` e `gerador/build.js`): mesmos campos, mesma metodologia.
+| Campo | Observação |
+|-------|------------|
+| a_partir_de, area_m2, brl_por_m2 | valor ÷ área privativa |
+| entrega | previsão da tabela |
+| fonte_tabela, atualizado_em | obrigatórios; sem eles o produto não entra no comparativo |
+| estimativa_rentabilidade | % a.a. líquido **estimado**, com as premissas da página de metodologia (ocupação, diária por m², custos) |
+| grupo_comparacao | bairro + faixa de tipologia (ex.: "Barra · studio/1q"); o comparativo só mostra produtos do mesmo grupo |

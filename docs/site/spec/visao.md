@@ -3,7 +3,7 @@
 Rascunho para aprovação do Marco (2026-12-11). Itens marcados (assumido) foram deduzidos e precisam de OK.
 
 ## Objetivo da aplicação
-Site da imobiliária digital do Marco Junior, corretor autônomo, com **foco geográfico** em Barra da Tijuca e Recreio dos Bandeirantes, mais a Zona Sul onde houver produto de investimento, e **duas intenções de compra**: **morar** e **investir**. A intenção é definida pela **tipologia** do imóvel (studio e 1 quarto = investir; 2 quartos = ambos; 3 ou mais = morar), não pelo bairro: há produto de investimento na Barra e no Recreio também. Existe para **atrair compradores pelo Google e pelas redes sociais sem pagar por clique** e transformar visitas em **leads qualificados dentro do xaveco-crm**.
+Site da imobiliária digital do Marco Junior, corretor autônomo, com **foco geográfico** em Barra da Tijuca e Recreio dos Bandeirantes, mais a Zona Sul onde houver produto de investimento, e **duas intenções de compra**: **morar** e **investir**. A intenção é definida pela **tipologia** do imóvel (studio, 1 quarto e flat = investir; 2 quartos = ambos; 3 ou mais = morar), não pelo bairro: há produto de investimento na Barra e no Recreio também. Existe para **atrair compradores pelo Google e pelas redes sociais sem pagar por clique** e transformar visitas em **leads qualificados dentro do xaveco-crm**.
 
 ## Problema que resolve
 - Hoje o Marco depende de leads de terceiros (incorporadora, portais, imobiliária parceira). Sem canal próprio, não há carteira própria.
@@ -62,3 +62,4 @@ Site da imobiliária digital do Marco Junior, corretor autônomo, com **foco geo
 - Nada de "rentabilidade garantida", "retorno de X% ao ano" ou comparação com renda fixa sem premissas escritas, fonte e data. (assumido) Se o produto vender cota de renda de aluguel/administração, pode caracterizar oferta de contrato de investimento coletivo (CVM): validar com a incorporadora e com jurídico antes de publicar qualquer número de retorno.
 - Cada página de investimento mostra: preço, R$/m², tabela vigente, estimativa de diária/ocupação **com a fonte** e o aviso de que é estimativa.
 - Dois públicos, duas conversas: o lead de morar e o de investir entram no CRM com `interesse` distinto, para não receber o mesmo roteiro.
+- **Concorrente no comparativo:** só entra produto com tabela e data de fonte; se a construtora não autorizar o uso do nome ou da imagem, entra só o dado de tabela, sem imagem (assumido: validar).

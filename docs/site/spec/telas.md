@@ -41,3 +41,9 @@
 - Tipografia: serifada nos títulos, sem serifa no corpo.
 - Tom de voz: consultor experiente e direto. Primeira pessoa ("eu visitei", "na minha opinião"). Nada de "o melhor imóvel da sua vida".
 - Celular primeiro: 80%+ das visitas (assumido).
+
+## Bloco "Comparativo da região" (páginas de produto de investimento)
+- **Onde:** em toda página de empreendimento com `finalidade` investir ou ambos, e em `/investir`.
+- **Conteúdo:** tabela com o produto em destaque e os outros da mesma região e tipologia (nome, construtora, a partir de, m², R$/m², entrega, rentabilidade estimada), gráfico preço × retorno e 2 ou 3 destaques com a opinião do Marco.
+- **Regras:** todo número mostra fonte e data da tabela; rentabilidade sempre rotulada "estimativa, não garantia", com link para a página "Como estimamos"; o produto do Marco não aparece sempre em primeiro lugar (ordenar por R$/m²).
+- **Página `/investir/metodologia`:** premissas e aviso, no mesmo texto do PDF.
