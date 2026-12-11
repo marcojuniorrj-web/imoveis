@@ -375,6 +375,132 @@
     "Planilha de disponibilidade é de 04/12/2026, mais nova que a tabela",
     "Seção de 1 quarto vazia"
    ]
+  },
+  {
+   "id": "on-resort-cidade-jardim",
+   "nome": "On Resort Cidade Jardim",
+   "bairro": "a confirmar (Cidade Jardim)",
+   "tabela_validade": "dez/2026 (emitida 01/12/2026)",
+   "entrega": null,
+   "fonte_drive": "ON RESORT CIDADE JARDIM TABELA DEZ26.pdf (16C-B84c7abH9mtZ599RM0jHKQQlufmbu)",
+   "tipologias": [
+    {
+     "tipologia": "Studio",
+     "quartos": "studio",
+     "area_m2": 33.84,
+     "a_partir_de_brl": 397604,
+     "brl_por_m2": 11750,
+     "finalidade": "investir",
+     "obs": "474 unidades na tabela"
+    },
+    {
+     "tipologia": "1 quarto",
+     "quartos": "1q",
+     "area_m2": 39.23,
+     "a_partir_de_brl": 490428,
+     "brl_por_m2": 12501,
+     "finalidade": "investir"
+    },
+    {
+     "tipologia": "2 quartos",
+     "quartos": "2q",
+     "area_m2": 60.46,
+     "a_partir_de_brl": 695008,
+     "brl_por_m2": 11495,
+     "finalidade": "ambos"
+    },
+    {
+     "tipologia": "Garden 1Q",
+     "quartos": "1q",
+     "area_m2": 52.8,
+     "a_partir_de_brl": 550209,
+     "brl_por_m2": 10421,
+     "finalidade": "investir"
+    }
+   ],
+   "avisos": [
+    "Três edifícios (Caribe, Fiji, Polinésia): conferir qual vai ao site",
+    "Entrega não consta na tabela",
+    "Maior oferta de studios do conjunto: 474 unidades"
+   ]
+  },
+  {
+   "id": "astra",
+   "nome": "Astra (Selene, Luna e Gaia)",
+   "bairro": "a confirmar (Ilha Pura)",
+   "tabela_validade": "novembro/2026 (1 mês)",
+   "entrega": null,
+   "fonte_drive": "Astra - Tabela de Vendas - Padrao - Novembro 2026 e Fase 2 Gaia (1pCQBWrWIGF4r2im-mXJWRLt4cg9WRiy8, 1-rfc3LM2oSPyaovxFI-FBA4pTaYD4yD1)",
+   "tipologias": [
+    {
+     "tipologia": "Double suíte (Gaia)",
+     "quartos": "2q",
+     "area_m2": 86.89,
+     "a_partir_de_brl": 858344,
+     "brl_por_m2": 9879,
+     "finalidade": "ambos"
+    },
+    {
+     "tipologia": "2 quartos (Selene)",
+     "quartos": "2q",
+     "area_m2": 86.89,
+     "a_partir_de_brl": 872439,
+     "brl_por_m2": 10041,
+     "finalidade": "ambos"
+    },
+    {
+     "tipologia": "2 quartos (Luna)",
+     "quartos": "2q",
+     "area_m2": 93.61,
+     "a_partir_de_brl": 932278,
+     "brl_por_m2": 9959,
+     "finalidade": "ambos"
+    }
+   ],
+   "avisos": [
+    "Tabela com 1 mês: confirmar se segue vigente em dezembro",
+    "Entrega não consta na tabela",
+    "Só unidades de ~87 a 94 m², sem tipologia compacta"
+   ]
+  },
+  {
+   "id": "pura",
+   "nome": "Pura (Essência e Cor)",
+   "bairro": "a confirmar (Ilha Pura)",
+   "tabela_validade": "novembro/2026 (1 mês)",
+   "entrega": "Habite-se previsto mar/2027",
+   "fonte_drive": "Pura - Tabela de Vendas - Padrao - Novembro 2026 (1hmEwySEGgoXBQJRqAVMNLu_RzIE2C8uA)",
+   "tipologias": [
+    {
+     "tipologia": "3 quartos (Cor)",
+     "quartos": "3q",
+     "area_m2": 117.95,
+     "a_partir_de_brl": 1199000,
+     "brl_por_m2": 10165,
+     "finalidade": "morar"
+    },
+    {
+     "tipologia": "4 quartos (Cor)",
+     "quartos": "4q",
+     "area_m2": 125.63,
+     "a_partir_de_brl": 1280797,
+     "brl_por_m2": 10195,
+     "finalidade": "morar"
+    },
+    {
+     "tipologia": "Cobertura 4Q",
+     "quartos": "4q",
+     "area_m2": 253.7,
+     "a_partir_de_brl": 2349472,
+     "brl_por_m2": 9261,
+     "finalidade": "morar"
+    }
+   ],
+   "avisos": [
+    "Tabela com 1 mês: confirmar vigência",
+    "Há também tabelas com sinal de 10% e 20% e a pasta 'Tabelas Alma' (não lidas)",
+    "Produto de morar, sem finalidade de investimento"
+   ]
   }
  ]
 }
