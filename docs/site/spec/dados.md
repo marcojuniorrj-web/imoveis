@@ -43,7 +43,7 @@ Reaproveita o modelo do PDF (`dados/empreendimentos.json` e `gerador/build.js`):
 | entrega | previsão da tabela |
 | fonte_tabela, atualizado_em | obrigatórios; sem eles o produto não entra no comparativo |
 | estimativa_rentabilidade | % a.a. líquido **estimado**, com as premissas da página de metodologia (ocupação, diária por m², custos) |
-| grupo_comparacao | bairro + faixa de tipologia (ex.: "Barra · studio/1q"); o comparativo só mostra produtos do mesmo grupo |
+| grupo_comparacao | bairro + faixa de tipologia (ex.: "Barra · studio/1q"); o comparativo só mostra produtos do mesmo grupo. Grupo regional **Centro** (Porto Maravilha, São Cristóvão e Cidade Nova): entra no `/investir` e compara entre si por faixa de tipologia; dados em `dados/centro-rascunho.json` |
 
 ## Regras de publicação (imagens e preço)
 - **Imagens:** vêm só de material de divulgação liberado aos corretores. Ficam de fora: treinamento, pílulas de vendas, convenção, documentação, ranking de preços e qualquer arquivo interno.
