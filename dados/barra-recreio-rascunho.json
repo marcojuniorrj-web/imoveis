@@ -8,7 +8,7 @@
    "nome": "Américas 19",
    "bairro": "Recreio",
    "tabela_validade": "03/12/2026 a 04/01/2027",
-   "entrega": null,
+   "entrega": "fev/2027",
    "fonte_drive": "AMÉRICAS 19 - DEZEMBRO.pdf (1YQxvw2Sjx9uvbNa_WTLJS1AGdWelsxwS)",
    "tipologias": [
     {
@@ -46,8 +46,10 @@
    ],
    "avisos": [
     "Tabela 'Financiada Repasse Imediato': confirmar se a coluna é preço de venda",
-    "Entrega não consta na tabela"
-   ]
+    "Entrega não consta na tabela",
+    "Tabela de descontos interna traz 2Q suíte a R$ 441.634 e 3Q suíte a R$ 532.174, abaixo da tabela de venda (R$ 481.581 / R$ 554.651). Não publicar preço de documento interno; usar só a tabela de venda"
+   ],
+   "fonte_entrega": "TABELA DE DESCONTOS DEZEMBRO (Cury, documento interno)"
   },
   {
    "id": "arte-wood",
@@ -145,7 +147,7 @@
    "nome": "Metropolitan Dream",
    "bairro": "Barra Olímpica (pelo nome do masterplan)",
    "tabela_validade": "03/12/2026 a 04/01/2027",
-   "entrega": null,
+   "entrega": "out/2027",
    "fonte_drive": "METROPOLITAN DREAM - DEZEMBRO.pdf (1JV7wAqIJlg2iZdwNbRaX7RBsBrYoirfU)",
    "tipologias": [
     {
@@ -183,8 +185,10 @@
    ],
    "avisos": [
     "Entrega não consta na tabela",
-    "Tabela 'Financiada Repasse Imediato': confirmar coluna de preço"
-   ]
+    "Tabela 'Financiada Repasse Imediato': confirmar coluna de preço",
+    "Tabela de descontos interna traz valores diferentes da tabela de venda (ex.: 2Q suíte 54 m² R$ 513.060). Não publicar preço de documento interno"
+   ],
+   "fonte_entrega": "TABELA DE DESCONTOS DEZEMBRO (Cury, documento interno)"
   },
   {
    "id": "grand-quartier",
