@@ -7,7 +7,8 @@ O site não tem banco próprio. O conteúdo fica em arquivos versionados no repo
 | Campo | Tipo | Obrigatório | Observação |
 |-------|------|-------------|------------|
 | nome, construtora | texto | sim | |
-| bairro | `barra` \| `recreio` | sim | |
+| bairro | `barra` \| `recreio` \| `copacabana` \| `flamengo` \| `ipanema` (+ outros da Zona Sul) | sim | |
+| finalidade | `morar` \| `investir` | sim | define se aparece em /lancamentos ou /investir |
 | sub_bairro | slug | sim | liga à página do sub-bairro |
 | status | `lancamento` \| `em_obras` \| `pronto` \| `vendido` | sim | |
 | tipologias | lista (quartos, m² mín./máx.) | sim | |

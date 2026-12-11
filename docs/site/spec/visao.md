@@ -3,7 +3,7 @@
 Rascunho para aprovação do Marco (2026-12-11). Itens marcados (assumido) foram deduzidos e precisam de OK.
 
 ## Objetivo da aplicação
-Site da imobiliária digital do Marco Junior, corretor autônomo, com foco em **Barra da Tijuca e Recreio dos Bandeirantes**. Existe para **atrair compradores pelo Google e pelas redes sociais sem pagar por clique** e transformar visitas em **leads qualificados dentro do xaveco-crm**.
+Site da imobiliária digital do Marco Junior, corretor autônomo, com **duas frentes**: **morar** (Barra da Tijuca e Recreio dos Bandeirantes) e **investir** (produtos de investimento, como studios, na Zona Sul: Copacabana, Flamengo, Ipanema e outros a definir). Existe para **atrair compradores pelo Google e pelas redes sociais sem pagar por clique** e transformar visitas em **leads qualificados dentro do xaveco-crm**.
 
 ## Problema que resolve
 - Hoje o Marco depende de leads de terceiros (incorporadora, portais, imobiliária parceira). Sem canal próprio, não há carteira própria.
@@ -24,7 +24,8 @@ Site da imobiliária digital do Marco Junior, corretor autônomo, com foco em **
 
 ## Escopo do MVP
 - Home (quem é o Marco, bairros, lançamentos em destaque, contato).
-- **Páginas de empreendimento** (5 a 10 lançamentos da Barra e do Recreio).
+- **Páginas de empreendimento** (5 a 10 lançamentos da Barra e do Recreio para morar, mais os produtos de investimento da Zona Sul já em `dados/empreendimentos.json`).
+- **Seção /investir**: página própria para o investidor (studios na Zona Sul), separada da navegação de quem quer morar. A home tem duas entradas: "Morar na Barra e no Recreio" e "Investir na Zona Sul".
 - **Páginas de sub-bairro** (Jardim Oceânico, Península, Barra Bonita, Recreio Pontal, Recreio Shopping) (assumido: lista a validar).
 - **Guia/blog** com 3 artigos de estreia (ex.: "Comprar na planta na Barra: o que olhar no contrato", "Península ou Jardim Oceânico", "ITBI e custos de compra no Rio").
 - Formulário curto e botão de WhatsApp em todas as páginas, com lead indo para o xaveco-crm.
@@ -36,7 +37,7 @@ Site da imobiliária digital do Marco Junior, corretor autônomo, com foco em **
 - Revenda: cadastro de imóveis prontos com fotos (depende da fase 10 do xaveco-crm: prontos).
 - Página de **captação** ("Quero vender meu imóvel") com avaliação (assumido: V1.1, quando a revenda começar).
 - Simulador de financiamento.
-- Área de investidor (studios na Zona Sul: os dados já existem em `dados/empreendimentos.json`).
+- Simulador de rentabilidade do investidor (só depois de definir fonte e premissas; ver regra de comunicação abaixo).
 - Anúncio pago (Meta/Google) apontando para as páginas.
 - SDR no WhatsApp (sistema separado; V2).
 
@@ -56,3 +57,8 @@ Site da imobiliária digital do Marco Junior, corretor autônomo, com foco em **
 - **SEO é lento** (3 a 6 meses para ter volume). Mitigação: a Roleta e as redes geram conversa nesse meio-tempo.
 - **Conteúdo desatualizado** (preço e estoque mudam). Mitigação: toda página mostra "atualizado em" e a fonte; preço sempre "a partir de".
 - **Imagens das incorporadoras:** uso só com autorização; registrar a fonte.
+
+## Regra de comunicação de investimento
+- Nada de "rentabilidade garantida", "retorno de X% ao ano" ou comparação com renda fixa sem premissas escritas, fonte e data. (assumido) Se o produto vender cota de renda de aluguel/administração, pode caracterizar oferta de contrato de investimento coletivo (CVM): validar com a incorporadora e com jurídico antes de publicar qualquer número de retorno.
+- Cada página de investimento mostra: preço, R$/m², tabela vigente, estimativa de diária/ocupação **com a fonte** e o aviso de que é estimativa.
+- Dois públicos, duas conversas: o lead de morar e o de investir entram no CRM com `interesse` distinto, para não receber o mesmo roteiro.
