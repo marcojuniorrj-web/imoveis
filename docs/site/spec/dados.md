@@ -8,7 +8,7 @@ O site não tem banco próprio. O conteúdo fica em arquivos versionados no repo
 |-------|------|-------------|------------|
 | nome, construtora | texto | sim | |
 | bairro | `barra` \| `recreio` \| `copacabana` \| `flamengo` \| `ipanema` (+ outros da Zona Sul) | sim | independente da finalidade |
-| finalidade | `morar` \| `investir` \| `ambos` | sim | eixo próprio, não depende do bairro. Regra inicial (assumido): studio e compacto até ~35 m² = `investir`; o Marco pode sobrescrever. `ambos` aparece nas duas listas |
+| finalidade | `morar` \| `investir` \| `ambos` | calculado | eixo próprio, não depende do bairro. Calculada **por tipologia** (quartos): studio e 1 quarto = `investir`; 2 quartos = `ambos`; 3 quartos ou mais = `morar`. Um empreendimento pode ter várias. O Marco pode sobrescrever por empreendimento |
 | sub_bairro | slug | sim | liga à página do sub-bairro |
 | status | `lancamento` \| `em_obras` \| `pronto` \| `vendido` | sim | |
 | tipologias | lista (quartos, m² mín./máx.) | sim | |

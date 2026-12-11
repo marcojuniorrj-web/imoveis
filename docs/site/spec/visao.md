@@ -3,7 +3,7 @@
 Rascunho para aprovação do Marco (2026-12-11). Itens marcados (assumido) foram deduzidos e precisam de OK.
 
 ## Objetivo da aplicação
-Site da imobiliária digital do Marco Junior, corretor autônomo, com **foco geográfico** em Barra da Tijuca e Recreio dos Bandeirantes, mais a Zona Sul onde houver produto de investimento, e **duas intenções de compra**: **morar** e **investir**. A intenção é definida pela **tipologia** do imóvel (studios, compactos, flats), não pelo bairro: há produto de investimento na Barra e no Recreio também. Existe para **atrair compradores pelo Google e pelas redes sociais sem pagar por clique** e transformar visitas em **leads qualificados dentro do xaveco-crm**.
+Site da imobiliária digital do Marco Junior, corretor autônomo, com **foco geográfico** em Barra da Tijuca e Recreio dos Bandeirantes, mais a Zona Sul onde houver produto de investimento, e **duas intenções de compra**: **morar** e **investir**. A intenção é definida pela **tipologia** do imóvel (studio e 1 quarto = investir; 2 quartos = ambos; 3 ou mais = morar), não pelo bairro: há produto de investimento na Barra e no Recreio também. Existe para **atrair compradores pelo Google e pelas redes sociais sem pagar por clique** e transformar visitas em **leads qualificados dentro do xaveco-crm**.
 
 ## Problema que resolve
 - Hoje o Marco depende de leads de terceiros (incorporadora, portais, imobiliária parceira). Sem canal próprio, não há carteira própria.
