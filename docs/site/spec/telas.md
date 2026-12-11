@@ -3,8 +3,8 @@
 ## Mapa de navegação
 ```
 /                          Home
-/lancamentos               Lista de lançamentos para morar (filtro por bairro)
-/investir                  Produtos de investimento na Zona Sul (filtro por bairro)
+/lancamentos               Lista de lançamentos (filtro por bairro e finalidade)
+/investir                  Produtos de investimento de todos os bairros (filtro por bairro e tipologia)
 /lancamentos/<slug>        Página do empreendimento
 /bairros/<slug>            Página do sub-bairro
 /guia                      Lista de artigos
@@ -17,7 +17,7 @@
 
 ## Telas
 ### Home
-- **Objetivo:** em 5 segundos, dizer quem é e o que faz ("Lançamentos na Barra e no Recreio para morar, e na Zona Sul para investir, com quem acompanha esse mercado há 15 anos").
+- **Objetivo:** em 5 segundos, dizer quem é e o que faz ("Lançamentos para morar e para investir na Barra, no Recreio e na Zona Sul, com quem acompanha esse mercado há 15 anos").
 - **Elementos:** headline, foto do Marco, 3 lançamentos em destaque, chips dos sub-bairros, 2 artigos, prova social (1º lugar em vendas na Lopes, 15 anos), contato.
 - **Ações:** WhatsApp (fixo no rodapé no celular), ver lançamento, ver bairro.
 

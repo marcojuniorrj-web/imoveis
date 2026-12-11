@@ -3,7 +3,7 @@
 Rascunho para aprovação do Marco (2026-12-11). Itens marcados (assumido) foram deduzidos e precisam de OK.
 
 ## Objetivo da aplicação
-Site da imobiliária digital do Marco Junior, corretor autônomo, com **duas frentes**: **morar** (Barra da Tijuca e Recreio dos Bandeirantes) e **investir** (produtos de investimento, como studios, na Zona Sul: Copacabana, Flamengo, Ipanema e outros a definir). Existe para **atrair compradores pelo Google e pelas redes sociais sem pagar por clique** e transformar visitas em **leads qualificados dentro do xaveco-crm**.
+Site da imobiliária digital do Marco Junior, corretor autônomo, com **foco geográfico** em Barra da Tijuca e Recreio dos Bandeirantes, mais a Zona Sul onde houver produto de investimento, e **duas intenções de compra**: **morar** e **investir**. A intenção é definida pela **tipologia** do imóvel (studios, compactos, flats), não pelo bairro: há produto de investimento na Barra e no Recreio também. Existe para **atrair compradores pelo Google e pelas redes sociais sem pagar por clique** e transformar visitas em **leads qualificados dentro do xaveco-crm**.
 
 ## Problema que resolve
 - Hoje o Marco depende de leads de terceiros (incorporadora, portais, imobiliária parceira). Sem canal próprio, não há carteira própria.
@@ -24,8 +24,8 @@ Site da imobiliária digital do Marco Junior, corretor autônomo, com **duas fre
 
 ## Escopo do MVP
 - Home (quem é o Marco, bairros, lançamentos em destaque, contato).
-- **Páginas de empreendimento** (5 a 10 lançamentos da Barra e do Recreio para morar, mais os produtos de investimento da Zona Sul já em `dados/empreendimentos.json`).
-- **Seção /investir**: página própria para o investidor (studios na Zona Sul), separada da navegação de quem quer morar. A home tem duas entradas: "Morar na Barra e no Recreio" e "Investir na Zona Sul".
+- **Páginas de empreendimento** (5 a 10 lançamentos da Barra e do Recreio, mais os studios da Zona Sul já em `dados/empreendimentos.json`; cada um marcado como morar ou investir).
+- **Seção /investir**: página própria para o investidor, que reúne os produtos de investimento (studios, compactos) de **todos os bairros**, com filtro por bairro. A home tem duas entradas: "Quero morar" e "Quero investir".
 - **Páginas de sub-bairro** (Jardim Oceânico, Península, Barra Bonita, Recreio Pontal, Recreio Shopping) (assumido: lista a validar).
 - **Guia/blog** com 3 artigos de estreia (ex.: "Comprar na planta na Barra: o que olhar no contrato", "Península ou Jardim Oceânico", "ITBI e custos de compra no Rio").
 - Formulário curto e botão de WhatsApp em todas as páginas, com lead indo para o xaveco-crm.
