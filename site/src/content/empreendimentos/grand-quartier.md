@@ -1,9 +1,9 @@
 ---
 {
   "nome": "Grand Quartier",
-  "grupo": "barra",
-  "bairro": "Barra",
-  "endereco": "Rua Franz Weissman 660, Rio 2",
+  "grupo": "barra-olimpica",
+  "bairro": "Barra Olímpica",
+  "endereco": "Rua Franz Weissman, 660 (Rio 2)",
   "tipologias": [
     {
       "nome": "2 quartos",

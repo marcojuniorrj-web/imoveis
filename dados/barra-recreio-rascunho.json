@@ -196,7 +196,7 @@
     {
       "id": "grand-quartier",
       "nome": "Grand Quartier",
-      "bairro": "Barra (Rua Franz Weissman 660, Rio 2)",
+      "bairro": "Barra Olímpica",
       "tabela_validade": "dez/2026 (até 31/12/2026)",
       "entrega": "Torres 1000-4000: mai/2027; Torres 5000-8000: jul/2028",
       "fonte_drive": "Compilado GQ Dez.26 (1aGqwwINkg1rzHInNgKKkprmTB1HrfTse)",
@@ -231,7 +231,9 @@
       ],
       "avisos": [
         "Caderno de plantas da Fase Parque não traz data de entrega; a data do rascunho vem da tabela"
-      ]
+      ],
+      "bairro_fonte": "Marco (2026-12-12)",
+      "endereco": "Rua Franz Weissman, 660 (Rio 2)"
     },
     {
       "id": "jardim-da-barra",
