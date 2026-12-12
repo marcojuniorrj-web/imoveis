@@ -1,7 +1,8 @@
 ---
 {
   "nome": "FEEL Nature",
-  "grupo": "a-confirmar",
+  "grupo": "recreio",
+  "bairro": "Recreio",
   "tipologias": [
     {
       "nome": "Studio",
@@ -31,7 +32,7 @@
   "fonte": "FEEL NATURE - TABELA DE VENDAS - DEZEMBRO.26 (1FVNGexFEIx8ooyzCfbiRYFAq1rK74CVx)",
   "atualizado_em": "dez/2026 (10/12/2026)",
   "avisos": [
-    "Bairro e entrega não constam na tabela (última parcela set/2030)"
+    "Entrega não consta na tabela (última parcela set/2030)"
   ],
   "rascunho": true
 }

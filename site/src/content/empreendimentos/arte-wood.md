@@ -1,7 +1,8 @@
 ---
 {
   "nome": "Arte Wood",
-  "grupo": "a-confirmar",
+  "grupo": "barra",
+  "bairro": "Barra Olímpica",
   "tipologias": [
     {
       "nome": "Studio",
@@ -47,8 +48,8 @@
   "fonte": "ARTE WOOD - TABELA DE VENDAS - DEZEMBRO.26 (1rH-NpGEBvBjflAy1EauX1OoFKNNgebWO)",
   "atualizado_em": "dez/2026 (07/12/2026)",
   "avisos": [
-    "Bairro e entrega não constam na tabela (última parcela fev/2030)",
-    "Mix com lojas, que ficam fora do site"
+    "Mix com lojas, que ficam fora do site",
+    "Entrega não consta na tabela (última parcela fev/2030)"
   ],
   "rascunho": true
 }

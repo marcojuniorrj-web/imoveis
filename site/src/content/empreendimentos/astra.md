@@ -1,7 +1,8 @@
 ---
 {
   "nome": "Astra (Selene, Luna e Gaia)",
-  "grupo": "a-confirmar",
+  "grupo": "barra",
+  "bairro": "Barra Olímpica",
   "tipologias": [
     {
       "nome": "Double suíte (Gaia)",

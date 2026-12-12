@@ -1,525 +1,530 @@
 {
- "referencia": "Tabelas de nov/dez 2026 no Drive do Marco",
- "status": "RASCUNHO — conferir antes de publicar",
- "finalidade_regra": "studio/loft/flat/1q = investir; 2q = ambos; 3q+ = morar",
- "empreendimentos": [
-  {
-   "id": "americas-19",
-   "nome": "Américas 19",
-   "bairro": "Recreio",
-   "tabela_validade": "03/12/2026 a 04/01/2027",
-   "entrega": "fev/2027",
-   "fonte_drive": "AMÉRICAS 19 - DEZEMBRO.pdf (1YQxvw2Sjx9uvbNa_WTLJS1AGdWelsxwS)",
-   "tipologias": [
+  "referencia": "Tabelas de nov/dez 2026 no Drive do Marco",
+  "status": "RASCUNHO — conferir antes de publicar",
+  "finalidade_regra": "studio/loft/flat/1q = investir; 2q = ambos; 3q+ = morar",
+  "empreendimentos": [
     {
-     "tipologia": "2Q suíte",
-     "quartos": "2q",
-     "area_m2": 53.32,
-     "a_partir_de_brl": 481582,
-     "brl_por_m2": 9032,
-     "finalidade": "ambos"
+      "id": "americas-19",
+      "nome": "Américas 19",
+      "bairro": "Recreio",
+      "tabela_validade": "03/12/2026 a 04/01/2027",
+      "entrega": "fev/2027",
+      "fonte_drive": "AMÉRICAS 19 - DEZEMBRO.pdf (1YQxvw2Sjx9uvbNa_WTLJS1AGdWelsxwS)",
+      "tipologias": [
+        {
+          "tipologia": "2Q suíte",
+          "quartos": "2q",
+          "area_m2": 53.32,
+          "a_partir_de_brl": 481582,
+          "brl_por_m2": 9032,
+          "finalidade": "ambos"
+        },
+        {
+          "tipologia": "3Q suíte",
+          "quartos": "3q",
+          "area_m2": 64.58,
+          "a_partir_de_brl": 554652,
+          "brl_por_m2": 8589,
+          "finalidade": "morar"
+        },
+        {
+          "tipologia": "Garden 2Q suíte",
+          "quartos": "2q",
+          "area_m2": 86.54,
+          "a_partir_de_brl": 604163,
+          "brl_por_m2": 6981,
+          "finalidade": "ambos"
+        },
+        {
+          "tipologia": "Cobertura 3Q suíte",
+          "quartos": "3q",
+          "area_m2": 136.25,
+          "a_partir_de_brl": 965896,
+          "brl_por_m2": 7089,
+          "finalidade": "morar"
+        }
+      ],
+      "avisos": [
+        "Tabela 'Financiada Repasse Imediato': confirmar se a coluna é preço de venda",
+        "Entrega não consta na tabela",
+        "Tabela de descontos interna traz 2Q suíte a R$ 441.634 e 3Q suíte a R$ 532.174, abaixo da tabela de venda (R$ 481.581 / R$ 554.651). Não publicar preço de documento interno; usar só a tabela de venda"
+      ],
+      "fonte_entrega": "TABELA DE DESCONTOS DEZEMBRO (Cury, documento interno)"
     },
     {
-     "tipologia": "3Q suíte",
-     "quartos": "3q",
-     "area_m2": 64.58,
-     "a_partir_de_brl": 554652,
-     "brl_por_m2": 8589,
-     "finalidade": "morar"
+      "id": "arte-wood",
+      "nome": "Arte Wood",
+      "bairro": "Barra Olímpica",
+      "tabela_validade": "dez/2026 (07/12/2026)",
+      "entrega": null,
+      "fonte_drive": "ARTE WOOD - TABELA DE VENDAS - DEZEMBRO.26 (1rH-NpGEBvBjflAy1EauX1OoFKNNgebWO)",
+      "tipologias": [
+        {
+          "tipologia": "Studio",
+          "quartos": "studio",
+          "area_m2": 29.92,
+          "a_partir_de_brl": 331376,
+          "brl_por_m2": 11075,
+          "finalidade": "investir"
+        },
+        {
+          "tipologia": "Double suítes",
+          "quartos": "flat",
+          "area_m2": 35.61,
+          "a_partir_de_brl": 457783,
+          "brl_por_m2": 12855,
+          "finalidade": "investir"
+        },
+        {
+          "tipologia": "Studio Up Garden",
+          "quartos": "studio",
+          "area_m2": 54.7,
+          "a_partir_de_brl": 454611,
+          "brl_por_m2": 8311,
+          "finalidade": "investir"
+        },
+        {
+          "tipologia": "2 quartos",
+          "quartos": "2q",
+          "area_m2": 53.84,
+          "a_partir_de_brl": 481748,
+          "brl_por_m2": 8948,
+          "finalidade": "ambos"
+        },
+        {
+          "tipologia": "3 quartos",
+          "quartos": "3q",
+          "area_m2": 63.96,
+          "a_partir_de_brl": 665308,
+          "brl_por_m2": 10402,
+          "finalidade": "morar"
+        }
+      ],
+      "avisos": [
+        "Mix com lojas, que ficam fora do site",
+        "Entrega não consta na tabela (última parcela fev/2030)"
+      ],
+      "bairro_fonte": "Marco (2026-12-12)"
     },
     {
-     "tipologia": "Garden 2Q suíte",
-     "quartos": "2q",
-     "area_m2": 86.54,
-     "a_partir_de_brl": 604163,
-     "brl_por_m2": 6981,
-     "finalidade": "ambos"
+      "id": "feel-nature",
+      "nome": "FEEL Nature",
+      "bairro": "Recreio",
+      "tabela_validade": "dez/2026 (10/12/2026)",
+      "entrega": null,
+      "fonte_drive": "FEEL NATURE - TABELA DE VENDAS - DEZEMBRO.26 (1FVNGexFEIx8ooyzCfbiRYFAq1rK74CVx)",
+      "tipologias": [
+        {
+          "tipologia": "Studio",
+          "quartos": "studio",
+          "area_m2": 32.83,
+          "a_partir_de_brl": 279326,
+          "brl_por_m2": 8508,
+          "finalidade": "investir"
+        },
+        {
+          "tipologia": "Studio Garden",
+          "quartos": "studio",
+          "area_m2": 40.24,
+          "a_partir_de_brl": 320848,
+          "brl_por_m2": 7973,
+          "finalidade": "investir"
+        },
+        {
+          "tipologia": "Studio Cobertura",
+          "quartos": "studio",
+          "area_m2": 56.37,
+          "a_partir_de_brl": 359671,
+          "brl_por_m2": 6381,
+          "finalidade": "investir"
+        }
+      ],
+      "avisos": [
+        "Entrega não consta na tabela (última parcela set/2030)"
+      ],
+      "bairro_fonte": "Marco (2026-12-12)"
     },
     {
-     "tipologia": "Cobertura 3Q suíte",
-     "quartos": "3q",
-     "area_m2": 136.25,
-     "a_partir_de_brl": 965896,
-     "brl_por_m2": 7089,
-     "finalidade": "morar"
+      "id": "metropolitan-dream",
+      "nome": "Metropolitan Dream",
+      "bairro": "Barra Olímpica (pelo nome do masterplan)",
+      "tabela_validade": "03/12/2026 a 04/01/2027",
+      "entrega": "out/2027",
+      "fonte_drive": "METROPOLITAN DREAM - DEZEMBRO.pdf (1JV7wAqIJlg2iZdwNbRaX7RBsBrYoirfU)",
+      "tipologias": [
+        {
+          "tipologia": "Loft sem vaga",
+          "quartos": "loft",
+          "area_m2": 31.0,
+          "a_partir_de_brl": 443717,
+          "brl_por_m2": 14313,
+          "finalidade": "investir"
+        },
+        {
+          "tipologia": "1 quarto sem vaga",
+          "quartos": "1q",
+          "area_m2": 32.0,
+          "a_partir_de_brl": 396893,
+          "brl_por_m2": 12403,
+          "finalidade": "investir"
+        },
+        {
+          "tipologia": "2Q suíte c/ vaga",
+          "quartos": "2q",
+          "area_m2": 54.5,
+          "a_partir_de_brl": 565793,
+          "brl_por_m2": 10382,
+          "finalidade": "ambos"
+        },
+        {
+          "tipologia": "3Q suíte c/ vaga",
+          "quartos": "3q",
+          "area_m2": 64.65,
+          "a_partir_de_brl": 705058,
+          "brl_por_m2": 10906,
+          "finalidade": "morar"
+        }
+      ],
+      "avisos": [
+        "Entrega não consta na tabela",
+        "Tabela 'Financiada Repasse Imediato': confirmar coluna de preço",
+        "Tabela de descontos interna traz valores diferentes da tabela de venda (ex.: 2Q suíte 54 m² R$ 513.060). Não publicar preço de documento interno"
+      ],
+      "fonte_entrega": "TABELA DE DESCONTOS DEZEMBRO (Cury, documento interno)"
+    },
+    {
+      "id": "grand-quartier",
+      "nome": "Grand Quartier",
+      "bairro": "Barra (Rua Franz Weissman 660, Rio 2)",
+      "tabela_validade": "dez/2026 (até 31/12/2026)",
+      "entrega": "Torres 1000-4000: mai/2027; Torres 5000-8000: jul/2028",
+      "fonte_drive": "Compilado GQ Dez.26 (1aGqwwINkg1rzHInNgKKkprmTB1HrfTse)",
+      "tipologias": [
+        {
+          "tipologia": "2 quartos",
+          "quartos": "2q",
+          "area_m2": 66.22,
+          "a_partir_de_brl": 843099,
+          "brl_por_m2": 12732,
+          "finalidade": "ambos",
+          "obs": "Torre 5000, entrega jul/2028"
+        },
+        {
+          "tipologia": "3 suítes",
+          "quartos": "3q",
+          "area_m2": 88.36,
+          "a_partir_de_brl": 1140685,
+          "brl_por_m2": 12910,
+          "finalidade": "morar",
+          "obs": "Torre 5000"
+        },
+        {
+          "tipologia": "4 suítes",
+          "quartos": "4q",
+          "area_m2": 131.42,
+          "a_partir_de_brl": 1697390,
+          "brl_por_m2": 12916,
+          "finalidade": "morar",
+          "obs": "Torre 6000"
+        }
+      ],
+      "avisos": [
+        "Caderno de plantas da Fase Parque não traz data de entrega; a data do rascunho vem da tabela"
+      ]
+    },
+    {
+      "id": "jardim-da-barra",
+      "nome": "Jardim da Barra",
+      "bairro": "Barra da Tijuca",
+      "tabela_validade": "dez/2026",
+      "entrega": "Obra concluída nov/2026 (nota da tabela)",
+      "fonte_drive": "Tabela Jardim da Barra - DEZEMBRO.26 - PROMOCIONAL (1IE2Q8NkAEB8repQtcTy9sicHuWWmunJr)",
+      "tipologias": [
+        {
+          "tipologia": "2Q c/ suíte",
+          "quartos": "2q",
+          "area_m2": 60.99,
+          "a_partir_de_brl": 703900,
+          "brl_por_m2": 11541,
+          "finalidade": "ambos"
+        },
+        {
+          "tipologia": "3Q c/ suíte",
+          "quartos": "3q",
+          "area_m2": 72.52,
+          "a_partir_de_brl": 719900,
+          "brl_por_m2": 9927,
+          "finalidade": "morar"
+        },
+        {
+          "tipologia": "Cobertura duplex 4Q",
+          "quartos": "4q",
+          "area_m2": 154.4,
+          "a_partir_de_brl": 1364900,
+          "brl_por_m2": 8840,
+          "finalidade": "morar"
+        }
+      ],
+      "avisos": [
+        "Tabela PROMOCIONAL: publicar como condição, não como preço-base",
+        "Confirmar com a construtora se a tabela padrão do mês existe",
+        "Book (2024) descreve obra por administração, a preço de custo: confirmar se o preço da tabela é fixo ou sujeito a reajuste de custo antes de publicar 'a partir de'",
+        "Não reproduzir no site as promessas do book ('até 30% mais barato', 'sem comprovação de renda') sem confirmação da incorporadora"
+      ],
+      "endereco": "Estrada Coronel Pedro Corrêa, s/nº (em frente ao Cidade Jardim)",
+      "fonte_bairro": "Book Jardim da Barra.pdf (12bSg6q3U_hKoInUCBHcCQC5iDAuD-1iE)"
+    },
+    {
+      "id": "green-view",
+      "nome": "Green View",
+      "bairro": "Barra da Tijuca",
+      "tabela_validade": "01/12/2026 a 31/12/2026",
+      "entrega": "Habite-se previsto 30/09/2028",
+      "fonte_drive": "Tabela Green View 09_12_26 (1zBv-tZzNDnP74KoS_jZvJg5h1VWTgfvz)",
+      "tipologias": [
+        {
+          "tipologia": "2 quartos",
+          "quartos": "2q",
+          "area_m2": 67.1,
+          "a_partir_de_brl": 1242800,
+          "brl_por_m2": 18522,
+          "finalidade": "ambos"
+        },
+        {
+          "tipologia": "3 quartos",
+          "quartos": "3q",
+          "area_m2": 101.4,
+          "a_partir_de_brl": 1864000,
+          "brl_por_m2": 18383,
+          "finalidade": "morar"
+        }
+      ],
+      "avisos": [
+        "R$/m² muito acima dos demais, conferir",
+        "Tabela tem status Disponível/Em negociação"
+      ],
+      "bairro_fonte": "Marco (2026-12-12)"
+    },
+    {
+      "id": "rg",
+      "nome": "RG",
+      "bairro": "Recreio dos Bandeirantes (Recanto do Recreio)",
+      "tabela_validade": "dezembro/2026 (confirmado pelo Marco)",
+      "entrega": "abr/2028",
+      "fonte_drive": "TABELA RG - 1 DEZEMBRO 2026 (1ghOnx0-7Ta3dCf31clxMeLSnDQDiVoiX)",
+      "tipologias": [
+        {
+          "tipologia": "2 quartos",
+          "quartos": "2q",
+          "area_m2": 67.95,
+          "a_partir_de_brl": 637625,
+          "brl_por_m2": 9384,
+          "finalidade": "ambos"
+        },
+        {
+          "tipologia": "3 quartos",
+          "quartos": "3q",
+          "area_m2": 91.05,
+          "a_partir_de_brl": 773000,
+          "brl_por_m2": 8490,
+          "finalidade": "morar"
+        },
+        {
+          "tipologia": "Garden 2Q",
+          "quartos": "2q",
+          "area_m2": 86.58,
+          "a_partir_de_brl": 800177,
+          "brl_por_m2": 9242,
+          "finalidade": "ambos"
+        },
+        {
+          "tipologia": "Cobertura 3Q",
+          "quartos": "3q",
+          "area_m2": 125.87,
+          "a_partir_de_brl": 1086025,
+          "brl_por_m2": 8628,
+          "finalidade": "morar"
+        }
+      ],
+      "avisos": [
+        "Bairro não consta",
+        "Book não traz data de entrega; só cláusula de prorrogação de até 180 dias. Entrega vem da tabela (abr/2028)"
+      ],
+      "endereco": "Av. Tim Maia, 7.095",
+      "fonte_bairro": "book_digital_RG.pdf (1lhic6cNMczQbBxnI2S8QN4_XN0FM2MwA)"
+    },
+    {
+      "id": "sensia-barra",
+      "nome": "Sensia Barra",
+      "bairro": "Barra da Tijuca",
+      "tabela_validade": "novembro/2026 (1 mês)",
+      "entrega": null,
+      "fonte_drive": "tabela novembro sensia barra 2026 (1ntWlkEuQ8YwS7XxWMTF2gLvLlaAkz0g6)",
+      "tipologias": [
+        {
+          "tipologia": "2Q suíte",
+          "quartos": "2q",
+          "area_m2": 67.09,
+          "a_partir_de_brl": 877990,
+          "brl_por_m2": 13087,
+          "finalidade": "ambos"
+        },
+        {
+          "tipologia": "3Q suíte",
+          "quartos": "3q",
+          "area_m2": 73.26,
+          "a_partir_de_brl": 1001990,
+          "brl_por_m2": 13677,
+          "finalidade": "morar"
+        },
+        {
+          "tipologia": "Garden 3Q",
+          "quartos": "3q",
+          "area_m2": 96.58,
+          "a_partir_de_brl": 1062990,
+          "brl_por_m2": 11006,
+          "finalidade": "morar"
+        }
+      ],
+      "avisos": [
+        "Planilha de disponibilidade é de 04/12/2026, mais nova que a tabela",
+        "Seção de 1 quarto vazia",
+        "Book é de 2023 (RI de 21/06/23) e não traz data de entrega; 12 torres, 288 unidades"
+      ],
+      "endereco": "Rua Rogério Jonas Zylbersztajn, s/nº (ao lado do Via Parque Shopping)",
+      "fonte_bairro": "BOOK P CLIENTES SENSIA BARRA.pdf (1antitrkrXjWvQLxGftWjY_oB3jvin_hP)"
+    },
+    {
+      "id": "on-resort-cidade-jardim",
+      "nome": "On Resort Cidade Jardim",
+      "bairro": "Barra Olímpica",
+      "tabela_validade": "dez/2026 (emitida 01/12/2026)",
+      "entrega": null,
+      "fonte_drive": "ON RESORT CIDADE JARDIM TABELA DEZ26.pdf (16C-B84c7abH9mtZ599RM0jHKQQlufmbu)",
+      "tipologias": [
+        {
+          "tipologia": "Studio",
+          "quartos": "studio",
+          "area_m2": 33.84,
+          "a_partir_de_brl": 397604,
+          "brl_por_m2": 11750,
+          "finalidade": "investir",
+          "obs": "474 unidades na tabela"
+        },
+        {
+          "tipologia": "1 quarto",
+          "quartos": "1q",
+          "area_m2": 39.23,
+          "a_partir_de_brl": 490428,
+          "brl_por_m2": 12501,
+          "finalidade": "investir"
+        },
+        {
+          "tipologia": "2 quartos",
+          "quartos": "2q",
+          "area_m2": 60.46,
+          "a_partir_de_brl": 695008,
+          "brl_por_m2": 11495,
+          "finalidade": "ambos"
+        },
+        {
+          "tipologia": "Garden 1Q",
+          "quartos": "1q",
+          "area_m2": 52.8,
+          "a_partir_de_brl": 550209,
+          "brl_por_m2": 10421,
+          "finalidade": "investir"
+        }
+      ],
+      "avisos": [
+        "Três edifícios (Caribe, Fiji, Polinésia): conferir qual vai ao site",
+        "Entrega não consta na tabela",
+        "Maior oferta de studios do conjunto: 474 unidades"
+      ],
+      "bairro_fonte": "Marco (2026-12-12)"
+    },
+    {
+      "id": "astra",
+      "nome": "Astra (Selene, Luna e Gaia)",
+      "bairro": "Barra Olímpica",
+      "tabela_validade": "novembro/2026 (1 mês)",
+      "entrega": null,
+      "fonte_drive": "Astra - Tabela de Vendas - Padrao - Novembro 2026 e Fase 2 Gaia (1pCQBWrWIGF4r2im-mXJWRLt4cg9WRiy8, 1-rfc3LM2oSPyaovxFI-FBA4pTaYD4yD1)",
+      "tipologias": [
+        {
+          "tipologia": "Double suíte (Gaia)",
+          "quartos": "2q",
+          "area_m2": 86.89,
+          "a_partir_de_brl": 858344,
+          "brl_por_m2": 9879,
+          "finalidade": "ambos"
+        },
+        {
+          "tipologia": "2 quartos (Selene)",
+          "quartos": "2q",
+          "area_m2": 86.89,
+          "a_partir_de_brl": 872439,
+          "brl_por_m2": 10041,
+          "finalidade": "ambos"
+        },
+        {
+          "tipologia": "2 quartos (Luna)",
+          "quartos": "2q",
+          "area_m2": 93.61,
+          "a_partir_de_brl": 932278,
+          "brl_por_m2": 9959,
+          "finalidade": "ambos"
+        }
+      ],
+      "avisos": [
+        "Tabela com 1 mês: confirmar se segue vigente em dezembro",
+        "Entrega não consta na tabela",
+        "Só unidades de ~87 a 94 m², sem tipologia compacta"
+      ],
+      "bairro_fonte": "Marco (2026-12-12)"
+    },
+    {
+      "id": "pura",
+      "nome": "Pura (Essência e Cor)",
+      "bairro": "Barra da Tijuca (Ilha Pura)",
+      "tabela_validade": "novembro/2026 (1 mês)",
+      "entrega": "Habite-se previsto mar/2027",
+      "fonte_drive": "Pura - Tabela de Vendas - Padrao - Novembro 2026 (1hmEwySEGgoXBQJRqAVMNLu_RzIE2C8uA)",
+      "tipologias": [
+        {
+          "tipologia": "3 quartos (Cor)",
+          "quartos": "3q",
+          "area_m2": 117.95,
+          "a_partir_de_brl": 1199000,
+          "brl_por_m2": 10165,
+          "finalidade": "morar"
+        },
+        {
+          "tipologia": "4 quartos (Cor)",
+          "quartos": "4q",
+          "area_m2": 125.63,
+          "a_partir_de_brl": 1280797,
+          "brl_por_m2": 10195,
+          "finalidade": "morar"
+        },
+        {
+          "tipologia": "5 quartos",
+          "quartos": "5q",
+          "area_m2": 253.93,
+          "a_partir_de_brl": 2379782,
+          "brl_por_m2": 9372,
+          "finalidade": "morar",
+          "obs": "cobertura duplex, área total 253,93 m² (book)"
+        }
+      ],
+      "avisos": [
+        "Tabela com 1 mês: confirmar vigência",
+        "Há também tabelas com sinal de 10% e 20% e a pasta 'Tabelas Alma' (não lidas)",
+        "Produto de morar, sem finalidade de investimento",
+        "Book marca o projeto como pré-lançamento sujeito a alterações; sem data de entrega no book"
+      ],
+      "endereco": "Rua Escritor Rodrigo Melo Franco, 830",
+      "fonte_bairro": "Cópia de Pura_BOOK_24x33_v5_261015_122000.pdf (126Aloql2FKoMQGNFNakwtT3jTdhCO6sJ)"
     }
-   ],
-   "avisos": [
-    "Tabela 'Financiada Repasse Imediato': confirmar se a coluna é preço de venda",
-    "Entrega não consta na tabela",
-    "Tabela de descontos interna traz 2Q suíte a R$ 441.634 e 3Q suíte a R$ 532.174, abaixo da tabela de venda (R$ 481.581 / R$ 554.651). Não publicar preço de documento interno; usar só a tabela de venda"
-   ],
-   "fonte_entrega": "TABELA DE DESCONTOS DEZEMBRO (Cury, documento interno)"
-  },
-  {
-   "id": "arte-wood",
-   "nome": "Arte Wood",
-   "bairro": null,
-   "tabela_validade": "dez/2026 (07/12/2026)",
-   "entrega": null,
-   "fonte_drive": "ARTE WOOD - TABELA DE VENDAS - DEZEMBRO.26 (1rH-NpGEBvBjflAy1EauX1OoFKNNgebWO)",
-   "tipologias": [
-    {
-     "tipologia": "Studio",
-     "quartos": "studio",
-     "area_m2": 29.92,
-     "a_partir_de_brl": 331376,
-     "brl_por_m2": 11075,
-     "finalidade": "investir"
-    },
-    {
-     "tipologia": "Double suítes",
-     "quartos": "flat",
-     "area_m2": 35.61,
-     "a_partir_de_brl": 457783,
-     "brl_por_m2": 12855,
-     "finalidade": "investir"
-    },
-    {
-     "tipologia": "Studio Up Garden",
-     "quartos": "studio",
-     "area_m2": 54.7,
-     "a_partir_de_brl": 454611,
-     "brl_por_m2": 8311,
-     "finalidade": "investir"
-    },
-    {
-     "tipologia": "2 quartos",
-     "quartos": "2q",
-     "area_m2": 53.84,
-     "a_partir_de_brl": 481748,
-     "brl_por_m2": 8948,
-     "finalidade": "ambos"
-    },
-    {
-     "tipologia": "3 quartos",
-     "quartos": "3q",
-     "area_m2": 63.96,
-     "a_partir_de_brl": 665308,
-     "brl_por_m2": 10402,
-     "finalidade": "morar"
-    }
-   ],
-   "avisos": [
-    "Bairro e entrega não constam na tabela (última parcela fev/2030)",
-    "Mix com lojas, que ficam fora do site"
-   ]
-  },
-  {
-   "id": "feel-nature",
-   "nome": "FEEL Nature",
-   "bairro": null,
-   "tabela_validade": "dez/2026 (10/12/2026)",
-   "entrega": null,
-   "fonte_drive": "FEEL NATURE - TABELA DE VENDAS - DEZEMBRO.26 (1FVNGexFEIx8ooyzCfbiRYFAq1rK74CVx)",
-   "tipologias": [
-    {
-     "tipologia": "Studio",
-     "quartos": "studio",
-     "area_m2": 32.83,
-     "a_partir_de_brl": 279326,
-     "brl_por_m2": 8508,
-     "finalidade": "investir"
-    },
-    {
-     "tipologia": "Studio Garden",
-     "quartos": "studio",
-     "area_m2": 40.24,
-     "a_partir_de_brl": 320848,
-     "brl_por_m2": 7973,
-     "finalidade": "investir"
-    },
-    {
-     "tipologia": "Studio Cobertura",
-     "quartos": "studio",
-     "area_m2": 56.37,
-     "a_partir_de_brl": 359671,
-     "brl_por_m2": 6381,
-     "finalidade": "investir"
-    }
-   ],
-   "avisos": [
-    "Bairro e entrega não constam na tabela (última parcela set/2030)"
-   ]
-  },
-  {
-   "id": "metropolitan-dream",
-   "nome": "Metropolitan Dream",
-   "bairro": "Barra Olímpica (pelo nome do masterplan)",
-   "tabela_validade": "03/12/2026 a 04/01/2027",
-   "entrega": "out/2027",
-   "fonte_drive": "METROPOLITAN DREAM - DEZEMBRO.pdf (1JV7wAqIJlg2iZdwNbRaX7RBsBrYoirfU)",
-   "tipologias": [
-    {
-     "tipologia": "Loft sem vaga",
-     "quartos": "loft",
-     "area_m2": 31.0,
-     "a_partir_de_brl": 443717,
-     "brl_por_m2": 14313,
-     "finalidade": "investir"
-    },
-    {
-     "tipologia": "1 quarto sem vaga",
-     "quartos": "1q",
-     "area_m2": 32.0,
-     "a_partir_de_brl": 396893,
-     "brl_por_m2": 12403,
-     "finalidade": "investir"
-    },
-    {
-     "tipologia": "2Q suíte c/ vaga",
-     "quartos": "2q",
-     "area_m2": 54.5,
-     "a_partir_de_brl": 565793,
-     "brl_por_m2": 10382,
-     "finalidade": "ambos"
-    },
-    {
-     "tipologia": "3Q suíte c/ vaga",
-     "quartos": "3q",
-     "area_m2": 64.65,
-     "a_partir_de_brl": 705058,
-     "brl_por_m2": 10906,
-     "finalidade": "morar"
-    }
-   ],
-   "avisos": [
-    "Entrega não consta na tabela",
-    "Tabela 'Financiada Repasse Imediato': confirmar coluna de preço",
-    "Tabela de descontos interna traz valores diferentes da tabela de venda (ex.: 2Q suíte 54 m² R$ 513.060). Não publicar preço de documento interno"
-   ],
-   "fonte_entrega": "TABELA DE DESCONTOS DEZEMBRO (Cury, documento interno)"
-  },
-  {
-   "id": "grand-quartier",
-   "nome": "Grand Quartier",
-   "bairro": "Barra (Rua Franz Weissman 660, Rio 2)",
-   "tabela_validade": "dez/2026 (até 31/12/2026)",
-   "entrega": "Torres 1000-4000: mai/2027; Torres 5000-8000: jul/2028",
-   "fonte_drive": "Compilado GQ Dez.26 (1aGqwwINkg1rzHInNgKKkprmTB1HrfTse)",
-   "tipologias": [
-    {
-     "tipologia": "2 quartos",
-     "quartos": "2q",
-     "area_m2": 66.22,
-     "a_partir_de_brl": 843099,
-     "brl_por_m2": 12732,
-     "finalidade": "ambos",
-     "obs": "Torre 5000, entrega jul/2028"
-    },
-    {
-     "tipologia": "3 suítes",
-     "quartos": "3q",
-     "area_m2": 88.36,
-     "a_partir_de_brl": 1140685,
-     "brl_por_m2": 12910,
-     "finalidade": "morar",
-     "obs": "Torre 5000"
-    },
-    {
-     "tipologia": "4 suítes",
-     "quartos": "4q",
-     "area_m2": 131.42,
-     "a_partir_de_brl": 1697390,
-     "brl_por_m2": 12916,
-     "finalidade": "morar",
-     "obs": "Torre 6000"
-    }
-   ],
-   "avisos": [
-    "Caderno de plantas da Fase Parque não traz data de entrega; a data do rascunho vem da tabela"
-   ]
-  },
-  {
-   "id": "jardim-da-barra",
-   "nome": "Jardim da Barra",
-   "bairro": "Barra da Tijuca",
-   "tabela_validade": "dez/2026",
-   "entrega": "Obra concluída nov/2026 (nota da tabela)",
-   "fonte_drive": "Tabela Jardim da Barra - DEZEMBRO.26 - PROMOCIONAL (1IE2Q8NkAEB8repQtcTy9sicHuWWmunJr)",
-   "tipologias": [
-    {
-     "tipologia": "2Q c/ suíte",
-     "quartos": "2q",
-     "area_m2": 60.99,
-     "a_partir_de_brl": 703900,
-     "brl_por_m2": 11541,
-     "finalidade": "ambos"
-    },
-    {
-     "tipologia": "3Q c/ suíte",
-     "quartos": "3q",
-     "area_m2": 72.52,
-     "a_partir_de_brl": 719900,
-     "brl_por_m2": 9927,
-     "finalidade": "morar"
-    },
-    {
-     "tipologia": "Cobertura duplex 4Q",
-     "quartos": "4q",
-     "area_m2": 154.4,
-     "a_partir_de_brl": 1364900,
-     "brl_por_m2": 8840,
-     "finalidade": "morar"
-    }
-   ],
-   "avisos": [
-    "Tabela PROMOCIONAL: publicar como condição, não como preço-base",
-    "Confirmar com a construtora se a tabela padrão do mês existe",
-    "Book (2024) descreve obra por administração, a preço de custo: confirmar se o preço da tabela é fixo ou sujeito a reajuste de custo antes de publicar 'a partir de'",
-    "Não reproduzir no site as promessas do book ('até 30% mais barato', 'sem comprovação de renda') sem confirmação da incorporadora"
-   ],
-   "endereco": "Estrada Coronel Pedro Corrêa, s/nº (em frente ao Cidade Jardim)",
-   "fonte_bairro": "Book Jardim da Barra.pdf (12bSg6q3U_hKoInUCBHcCQC5iDAuD-1iE)"
-  },
-  {
-   "id": "green-view",
-   "nome": "Green View",
-   "bairro": null,
-   "tabela_validade": "01/12/2026 a 31/12/2026",
-   "entrega": "Habite-se previsto 30/09/2028",
-   "fonte_drive": "Tabela Green View 09_12_26 (1zBv-tZzNDnP74KoS_jZvJg5h1VWTgfvz)",
-   "tipologias": [
-    {
-     "tipologia": "2 quartos",
-     "quartos": "2q",
-     "area_m2": 67.1,
-     "a_partir_de_brl": 1242800,
-     "brl_por_m2": 18522,
-     "finalidade": "ambos"
-    },
-    {
-     "tipologia": "3 quartos",
-     "quartos": "3q",
-     "area_m2": 101.4,
-     "a_partir_de_brl": 1864000,
-     "brl_por_m2": 18383,
-     "finalidade": "morar"
-    }
-   ],
-   "avisos": [
-    "Bairro não consta; R$/m² muito acima dos demais, conferir",
-    "Tabela tem status Disponível/Em negociação"
-   ]
-  },
-  {
-   "id": "rg",
-   "nome": "RG",
-   "bairro": "Recreio dos Bandeirantes (Recanto do Recreio)",
-   "tabela_validade": "dezembro/2026 (confirmado pelo Marco)",
-   "entrega": "abr/2028",
-   "fonte_drive": "TABELA RG - 1 DEZEMBRO 2026 (1ghOnx0-7Ta3dCf31clxMeLSnDQDiVoiX)",
-   "tipologias": [
-    {
-     "tipologia": "2 quartos",
-     "quartos": "2q",
-     "area_m2": 67.95,
-     "a_partir_de_brl": 637625,
-     "brl_por_m2": 9384,
-     "finalidade": "ambos"
-    },
-    {
-     "tipologia": "3 quartos",
-     "quartos": "3q",
-     "area_m2": 91.05,
-     "a_partir_de_brl": 773000,
-     "brl_por_m2": 8490,
-     "finalidade": "morar"
-    },
-    {
-     "tipologia": "Garden 2Q",
-     "quartos": "2q",
-     "area_m2": 86.58,
-     "a_partir_de_brl": 800177,
-     "brl_por_m2": 9242,
-     "finalidade": "ambos"
-    },
-    {
-     "tipologia": "Cobertura 3Q",
-     "quartos": "3q",
-     "area_m2": 125.87,
-     "a_partir_de_brl": 1086025,
-     "brl_por_m2": 8628,
-     "finalidade": "morar"
-    }
-   ],
-   "avisos": [
-    "Bairro não consta",
-    "Book não traz data de entrega; só cláusula de prorrogação de até 180 dias. Entrega vem da tabela (abr/2028)"
-   ],
-   "endereco": "Av. Tim Maia, 7.095",
-   "fonte_bairro": "book_digital_RG.pdf (1lhic6cNMczQbBxnI2S8QN4_XN0FM2MwA)"
-  },
-  {
-   "id": "sensia-barra",
-   "nome": "Sensia Barra",
-   "bairro": "Barra da Tijuca",
-   "tabela_validade": "novembro/2026 (1 mês)",
-   "entrega": null,
-   "fonte_drive": "tabela novembro sensia barra 2026 (1ntWlkEuQ8YwS7XxWMTF2gLvLlaAkz0g6)",
-   "tipologias": [
-    {
-     "tipologia": "2Q suíte",
-     "quartos": "2q",
-     "area_m2": 67.09,
-     "a_partir_de_brl": 877990,
-     "brl_por_m2": 13087,
-     "finalidade": "ambos"
-    },
-    {
-     "tipologia": "3Q suíte",
-     "quartos": "3q",
-     "area_m2": 73.26,
-     "a_partir_de_brl": 1001990,
-     "brl_por_m2": 13677,
-     "finalidade": "morar"
-    },
-    {
-     "tipologia": "Garden 3Q",
-     "quartos": "3q",
-     "area_m2": 96.58,
-     "a_partir_de_brl": 1062990,
-     "brl_por_m2": 11006,
-     "finalidade": "morar"
-    }
-   ],
-   "avisos": [
-    "Planilha de disponibilidade é de 04/12/2026, mais nova que a tabela",
-    "Seção de 1 quarto vazia",
-    "Book é de 2023 (RI de 21/06/23) e não traz data de entrega; 12 torres, 288 unidades"
-   ],
-   "endereco": "Rua Rogério Jonas Zylbersztajn, s/nº (ao lado do Via Parque Shopping)",
-   "fonte_bairro": "BOOK P CLIENTES SENSIA BARRA.pdf (1antitrkrXjWvQLxGftWjY_oB3jvin_hP)"
-  },
-  {
-   "id": "on-resort-cidade-jardim",
-   "nome": "On Resort Cidade Jardim",
-   "bairro": "a confirmar (Cidade Jardim)",
-   "tabela_validade": "dez/2026 (emitida 01/12/2026)",
-   "entrega": null,
-   "fonte_drive": "ON RESORT CIDADE JARDIM TABELA DEZ26.pdf (16C-B84c7abH9mtZ599RM0jHKQQlufmbu)",
-   "tipologias": [
-    {
-     "tipologia": "Studio",
-     "quartos": "studio",
-     "area_m2": 33.84,
-     "a_partir_de_brl": 397604,
-     "brl_por_m2": 11750,
-     "finalidade": "investir",
-     "obs": "474 unidades na tabela"
-    },
-    {
-     "tipologia": "1 quarto",
-     "quartos": "1q",
-     "area_m2": 39.23,
-     "a_partir_de_brl": 490428,
-     "brl_por_m2": 12501,
-     "finalidade": "investir"
-    },
-    {
-     "tipologia": "2 quartos",
-     "quartos": "2q",
-     "area_m2": 60.46,
-     "a_partir_de_brl": 695008,
-     "brl_por_m2": 11495,
-     "finalidade": "ambos"
-    },
-    {
-     "tipologia": "Garden 1Q",
-     "quartos": "1q",
-     "area_m2": 52.8,
-     "a_partir_de_brl": 550209,
-     "brl_por_m2": 10421,
-     "finalidade": "investir"
-    }
-   ],
-   "avisos": [
-    "Três edifícios (Caribe, Fiji, Polinésia): conferir qual vai ao site",
-    "Entrega não consta na tabela",
-    "Maior oferta de studios do conjunto: 474 unidades"
-   ]
-  },
-  {
-   "id": "astra",
-   "nome": "Astra (Selene, Luna e Gaia)",
-   "bairro": "a confirmar (Ilha Pura)",
-   "tabela_validade": "novembro/2026 (1 mês)",
-   "entrega": null,
-   "fonte_drive": "Astra - Tabela de Vendas - Padrao - Novembro 2026 e Fase 2 Gaia (1pCQBWrWIGF4r2im-mXJWRLt4cg9WRiy8, 1-rfc3LM2oSPyaovxFI-FBA4pTaYD4yD1)",
-   "tipologias": [
-    {
-     "tipologia": "Double suíte (Gaia)",
-     "quartos": "2q",
-     "area_m2": 86.89,
-     "a_partir_de_brl": 858344,
-     "brl_por_m2": 9879,
-     "finalidade": "ambos"
-    },
-    {
-     "tipologia": "2 quartos (Selene)",
-     "quartos": "2q",
-     "area_m2": 86.89,
-     "a_partir_de_brl": 872439,
-     "brl_por_m2": 10041,
-     "finalidade": "ambos"
-    },
-    {
-     "tipologia": "2 quartos (Luna)",
-     "quartos": "2q",
-     "area_m2": 93.61,
-     "a_partir_de_brl": 932278,
-     "brl_por_m2": 9959,
-     "finalidade": "ambos"
-    }
-   ],
-   "avisos": [
-    "Tabela com 1 mês: confirmar se segue vigente em dezembro",
-    "Entrega não consta na tabela",
-    "Só unidades de ~87 a 94 m², sem tipologia compacta"
-   ]
-  },
-  {
-   "id": "pura",
-   "nome": "Pura (Essência e Cor)",
-   "bairro": "Barra da Tijuca (Ilha Pura)",
-   "tabela_validade": "novembro/2026 (1 mês)",
-   "entrega": "Habite-se previsto mar/2027",
-   "fonte_drive": "Pura - Tabela de Vendas - Padrao - Novembro 2026 (1hmEwySEGgoXBQJRqAVMNLu_RzIE2C8uA)",
-   "tipologias": [
-    {
-     "tipologia": "3 quartos (Cor)",
-     "quartos": "3q",
-     "area_m2": 117.95,
-     "a_partir_de_brl": 1199000,
-     "brl_por_m2": 10165,
-     "finalidade": "morar"
-    },
-    {
-     "tipologia": "4 quartos (Cor)",
-     "quartos": "4q",
-     "area_m2": 125.63,
-     "a_partir_de_brl": 1280797,
-     "brl_por_m2": 10195,
-     "finalidade": "morar"
-    },
-    {
-     "tipologia": "5 quartos",
-     "quartos": "5q",
-     "area_m2": 253.93,
-     "a_partir_de_brl": 2379782,
-     "brl_por_m2": 9372,
-     "finalidade": "morar",
-     "obs": "cobertura duplex, área total 253,93 m² (book)"
-    }
-   ],
-   "avisos": [
-    "Tabela com 1 mês: confirmar vigência",
-    "Há também tabelas com sinal de 10% e 20% e a pasta 'Tabelas Alma' (não lidas)",
-    "Produto de morar, sem finalidade de investimento",
-    "Book marca o projeto como pré-lançamento sujeito a alterações; sem data de entrega no book"
-   ],
-   "endereco": "Rua Escritor Rodrigo Melo Franco, 830",
-   "fonte_bairro": "Cópia de Pura_BOOK_24x33_v5_261015_122000.pdf (126Aloql2FKoMQGNFNakwtT3jTdhCO6sJ)"
-  }
- ]
+  ]
 }

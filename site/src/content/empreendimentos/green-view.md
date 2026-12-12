@@ -1,7 +1,8 @@
 ---
 {
   "nome": "Green View",
-  "grupo": "a-confirmar",
+  "grupo": "barra",
+  "bairro": "Barra da Tijuca",
   "tipologias": [
     {
       "nome": "2 quartos",
@@ -24,7 +25,7 @@
   "fonte": "Tabela Green View 09_12_26 (1zBv-tZzNDnP74KoS_jZvJg5h1VWTgfvz)",
   "atualizado_em": "01/12/2026 a 31/12/2026",
   "avisos": [
-    "Bairro não consta; R$/m² muito acima dos demais, conferir",
+    "R$/m² muito acima dos demais, conferir",
     "Tabela tem status Disponível/Em negociação"
   ],
   "rascunho": true
