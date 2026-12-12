@@ -30,6 +30,7 @@
     }
   ],
   "entrega": "set/2030",
+  "fases": [],
   "fonte": "FEEL NATURE - TABELA DE VENDAS - DEZEMBRO.26 (1FVNGexFEIx8ooyzCfbiRYFAq1rK74CVx)",
   "atualizado_em": "dez/2026 (10/12/2026)",
   "avisos": [],

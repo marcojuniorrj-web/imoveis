@@ -38,6 +38,7 @@
     }
   ],
   "entrega": "out/2029",
+  "fases": [],
   "fonte": "ON RESORT CIDADE JARDIM TABELA DEZ26.pdf (16C-B84c7abH9mtZ599RM0jHKQQlufmbu)",
   "atualizado_em": "dez/2026 (emitida 01/12/2026)",
   "avisos": [

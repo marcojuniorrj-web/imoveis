@@ -1,5 +1,5 @@
 ---
-import { type Emp, GRUPOS, brl, menorPreco, finalidades } from '../lib/empreendimentos';
+import { type Emp, GRUPOS, brl, menorPreco, finalidades, entregaResumo } from '../lib/empreendimentos';
 interface Props { e: Emp }
 const { e } = Astro.props;
 const f = finalidades(e);
@@ -7,7 +7,7 @@ const preco = menorPreco(e);
 ---
 <article class="card" data-grupo={e.data.grupo} data-morar={String(f.has('morar'))} data-investir={String(f.has('investir'))}>
   <h3><a href={`/lancamentos/${e.id}`}>{e.data.nome}</a></h3>
-  <div class="meta">{e.data.bairro ?? GRUPOS[e.data.grupo]}{e.data.entrega && <> · entrega {e.data.entrega}</>}</div>
+  <div class="meta">{e.data.bairro ?? GRUPOS[e.data.grupo]}{entregaResumo(e) && <> · entrega {entregaResumo(e)}</>}</div>
   <div style="margin:.4rem 0">
     {f.has('morar') && <span class="tag">Morar</span>}
     {f.has('investir') && <span class="tag inv">Investir</span>}

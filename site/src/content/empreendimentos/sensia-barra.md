@@ -31,6 +31,7 @@
     }
   ],
   "entrega": "jul/2027",
+  "fases": [],
   "fonte": "tabela novembro sensia barra 2026 (1ntWlkEuQ8YwS7XxWMTF2gLvLlaAkz0g6)",
   "atualizado_em": "novembro/2026 (1 mês)",
   "avisos": [

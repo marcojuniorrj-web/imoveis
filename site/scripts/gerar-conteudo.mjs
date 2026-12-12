@@ -53,8 +53,9 @@ for (const e of br.empreendimentos) {
         nome: t.tipologia, quartos: String(t.quartos).toLowerCase(), area_m2: num(t.area_m2),
         a_partir_de: num(t.a_partir_de_brl), brl_por_m2: num(t.brl_por_m2),
         finalidade: t.finalidade ?? finalidadeDe(String(t.quartos).toLowerCase()),
+        fase: t.fase ?? undefined, entrega: t.entrega ?? undefined,
       })),
-      entrega: e.entrega ?? undefined, fonte: e.fonte_drive, atualizado_em: e.tabela_validade,
+      entrega: e.entrega ?? undefined, fases: e.fases ?? [], fonte: e.fonte_drive, atualizado_em: e.tabela_validade,
       avisos: [...avisosBairro, ...(e.avisos ?? [])],
     },
   });

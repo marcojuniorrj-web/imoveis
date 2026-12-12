@@ -38,6 +38,7 @@
     }
   ],
   "entrega": "out/2027",
+  "fases": [],
   "fonte": "METROPOLITAN DREAM - DEZEMBRO.pdf (1JV7wAqIJlg2iZdwNbRaX7RBsBrYoirfU)",
   "atualizado_em": "03/12/2026 a 04/01/2027",
   "avisos": [

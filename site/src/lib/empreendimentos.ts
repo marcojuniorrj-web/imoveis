@@ -67,3 +67,9 @@ export function comparativo(todos: Emp[], atual: Emp, faixa: 'compactas' | '2q')
     temM2 ? (a.t.brl_por_m2 as number) - (b.t.brl_por_m2 as number) : (a.t.a_partir_de as number) - (b.t.a_partir_de as number));
   return { linhas, temM2 };
 }
+
+/** Entrega de uma tipologia: a da fase dela, senão a geral do empreendimento. */
+export const entregaDe = (e: Emp, t?: Emp['data']['tipologias'][number]) => t?.entrega ?? e.data.entrega;
+/** Texto curto da entrega do empreendimento, citando o intervalo quando há fases. */
+export const entregaResumo = (e: Emp) =>
+  e.data.fases.length > 1 ? e.data.fases.map((f) => `${f.nome}: ${f.entrega}`).join(' · ') : e.data.entrega;

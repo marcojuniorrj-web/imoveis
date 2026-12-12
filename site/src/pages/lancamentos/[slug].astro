@@ -4,7 +4,7 @@ import Base from '../../layouts/Base.astro';
 import LeadForm from '../../components/LeadForm.astro';
 import WhatsApp from '../../components/WhatsApp.astro';
 import Comparativo from '../../components/Comparativo.astro';
-import { GRUPOS, brl, num1, menorPreco, serveParaInvestir, finalidades } from '../../lib/empreendimentos';
+import { GRUPOS, brl, num1, menorPreco, serveParaInvestir, finalidades, entregaResumo } from '../../lib/empreendimentos';
 
 export async function getStaticPaths() {
   const todos = await getCollection('empreendimentos');
@@ -42,17 +42,25 @@ if (d.faq.length) jsonld.push({
 
     <div class="quadro">
       <div><span>A partir de</span><b>{preco != null ? brl(preco) : 'Consulte'}</b></div>
-      <div><span>Entrega</span><b>{d.entrega ?? 'A confirmar'}</b></div>
+      <div><span>Entrega</span><b>{d.fases.length > 1 ? `${d.fases.length} fases` : (d.entrega ?? 'A confirmar')}</b></div>
       <div><span>Tabela</span><b>{d.atualizado_em ?? '—'}</b></div>
     </div>
+
+    {d.fases.length > 1 && (
+      <>
+        <h2>Entrega por fase</h2>
+        <ul class="fases">{d.fases.map((fs) => <li><b>{fs.nome}</b>: {fs.entrega}{fs.detalhe && <> · {fs.detalhe}</>}</li>)}</ul>
+        <p class="fonte">Previsão das incorporadoras, sujeita a alteração. Cada fase é entregue em data diferente.</p>
+      </>
+    )}
 
     <h2>Tipologias</h2>
     <div class="tabela-rolavel">
       <table class="dados">
-        <thead><tr><th>Tipologia</th><th>Área (m²)</th><th>A partir de</th><th>R$/m²</th><th>Perfil</th></tr></thead>
+        <thead><tr><th>Tipologia</th>{d.fases.length > 1 && <th>Fase · entrega</th>}<th>Área (m²)</th><th>A partir de</th><th>R$/m²</th><th>Perfil</th></tr></thead>
         <tbody>
           {d.tipologias.map((t) => (
-            <tr><td>{t.nome}</td><td>{num1(t.area_m2)}</td><td>{brl(t.a_partir_de)}</td><td>{brl(t.brl_por_m2)}</td>
+            <tr><td>{t.nome}</td>{d.fases.length > 1 && <td>{t.fase ?? '—'}{(t.entrega ?? d.entrega) && <> · {t.entrega ?? d.entrega}</>}</td>}<td>{num1(t.area_m2)}</td><td>{brl(t.a_partir_de)}</td><td>{brl(t.brl_por_m2)}</td>
             <td>{t.finalidade === 'ambos' ? 'Morar ou investir' : t.finalidade === 'investir' ? 'Investir' : 'Morar'}</td></tr>
           ))}
         </tbody>

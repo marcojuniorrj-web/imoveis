@@ -31,6 +31,7 @@
     }
   ],
   "entrega": "Pronto (obra concluída nov/2026)",
+  "fases": [],
   "fonte": "Tabela Jardim da Barra - DEZEMBRO.26 - PROMOCIONAL (1IE2Q8NkAEB8repQtcTy9sicHuWWmunJr)",
   "atualizado_em": "dez/2026",
   "avisos": [

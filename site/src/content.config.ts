@@ -9,7 +9,11 @@ const tipologia = z.object({
   a_partir_de: z.number().optional(),
   brl_por_m2: z.number().optional(),
   finalidade: z.enum(['morar', 'investir', 'ambos']),
+  fase: z.string().optional(), // nome da fase/torre/bloco, quando o empreendimento tem entregas diferentes
+  entrega: z.string().optional(), // sobrepõe a entrega geral para esta tipologia
 });
+
+const fase = z.object({ nome: z.string(), entrega: z.string(), detalhe: z.string().optional() });
 
 const empreendimentos = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/empreendimentos' }),
@@ -22,6 +26,7 @@ const empreendimentos = defineCollection({
     status: z.enum(['lancamento', 'em_obras', 'pronto', 'vendido']).default('lancamento'),
     tipologias: z.array(tipologia),
     entrega: z.string().optional(),
+    fases: z.array(fase).default([]), // entregas por fase; quando há, a página mostra cada uma
     fonte: z.string().optional(),
     atualizado_em: z.string().optional(),
     estimativa_rentabilidade: z.number().optional(),

@@ -38,6 +38,7 @@
     }
   ],
   "entrega": "fev/2027",
+  "fases": [],
   "fonte": "AMÉRICAS 19 - DEZEMBRO.pdf (1YQxvw2Sjx9uvbNa_WTLJS1AGdWelsxwS)",
   "atualizado_em": "03/12/2026 a 04/01/2027",
   "avisos": [

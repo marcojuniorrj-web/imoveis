@@ -39,6 +39,7 @@
     }
   ],
   "entrega": "abr/2028",
+  "fases": [],
   "fonte": "TABELA RG - 1 DEZEMBRO 2026 (1ghOnx0-7Ta3dCf31clxMeLSnDQDiVoiX)",
   "atualizado_em": "dezembro/2026 (confirmado pelo Marco)",
   "avisos": [

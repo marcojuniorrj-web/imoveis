@@ -46,6 +46,7 @@
     }
   ],
   "entrega": "fev/2030",
+  "fases": [],
   "fonte": "ARTE WOOD - TABELA DE VENDAS - DEZEMBRO.26 (1rH-NpGEBvBjflAy1EauX1OoFKNNgebWO)",
   "atualizado_em": "dez/2026 (07/12/2026)",
   "avisos": [

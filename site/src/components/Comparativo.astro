@@ -1,5 +1,5 @@
 ---
-import { type Emp, brl, num1, comparativo, GRUPOS } from '../lib/empreendimentos';
+import { type Emp, brl, num1, comparativo, entregaDe, GRUPOS } from '../lib/empreendimentos';
 interface Props { todos: Emp[]; atual?: Emp; grupo?: keyof typeof GRUPOS; faixa: 'compactas' | '2q' }
 const { todos, atual, grupo, faixa } = Astro.props;
 const base = atual ?? todos.find((e) => e.data.grupo === grupo)!;
@@ -20,7 +20,7 @@ const rotulo = faixa === 'compactas' ? 'studio / 1 quarto / flat' : '2 quartos';
               <td>{brl(t.a_partir_de)}</td>
               {temM2 && <td>{num1(t.area_m2)}</td>}
               {temM2 && <td>{brl(t.brl_por_m2)}</td>}
-              <td>{e.data.entrega ?? '—'}</td>
+              <td>{entregaDe(e, t) ?? '—'}{t.fase && <small> ({t.fase})</small>}</td>
               <td>{e.data.atualizado_em}</td>
             </tr>
           ))}

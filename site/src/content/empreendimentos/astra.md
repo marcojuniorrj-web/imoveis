@@ -30,6 +30,7 @@
     }
   ],
   "entrega": "mar/2027",
+  "fases": [],
   "fonte": "Astra - Tabela de Vendas - Padrao - Novembro 2026 e Fase 2 Gaia (1pCQBWrWIGF4r2im-mXJWRLt4cg9WRiy8, 1-rfc3LM2oSPyaovxFI-FBA4pTaYD4yD1)",
   "atualizado_em": "novembro/2026 (1 mês)",
   "avisos": [

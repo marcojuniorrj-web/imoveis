@@ -197,9 +197,42 @@
       "nome": "Grand Quartier",
       "bairro": "Barra Olímpica",
       "tabela_validade": "dez/2026 (até 31/12/2026)",
-      "entrega": "Torres 1000-4000: mai/2027; Torres 5000-8000: jul/2028",
+      "entrega": null,
       "fonte_drive": "Compilado GQ Dez.26 (1aGqwwINkg1rzHInNgKKkprmTB1HrfTse)",
       "tipologias": [
+        {
+          "tipologia": "2 quartos",
+          "quartos": "2q",
+          "area_m2": 68.49,
+          "a_partir_de_brl": 886298,
+          "brl_por_m2": 12941,
+          "finalidade": "ambos",
+          "fase": "Fase 1",
+          "entrega": "mai/2027",
+          "obs": "Torre 1000, un. 111"
+        },
+        {
+          "tipologia": "3 suítes",
+          "quartos": "3q",
+          "area_m2": 88.36,
+          "a_partir_de_brl": 1254320,
+          "brl_por_m2": 14195,
+          "finalidade": "morar",
+          "fase": "Fase 1",
+          "entrega": "mai/2027",
+          "obs": "Torre 1000, un. 602"
+        },
+        {
+          "tipologia": "4 suítes",
+          "quartos": "4q",
+          "area_m2": 131.42,
+          "a_partir_de_brl": 1751870,
+          "brl_por_m2": 13330,
+          "finalidade": "morar",
+          "fase": "Fase 1",
+          "entrega": "mai/2027",
+          "obs": "Torre 2000, un. 203"
+        },
         {
           "tipologia": "2 quartos",
           "quartos": "2q",
@@ -207,7 +240,9 @@
           "a_partir_de_brl": 843099,
           "brl_por_m2": 12732,
           "finalidade": "ambos",
-          "obs": "Torre 5000, entrega jul/2028"
+          "obs": "Torre 5000, entrega jul/2028",
+          "fase": "Fase 2",
+          "entrega": "jul/2028"
         },
         {
           "tipologia": "3 suítes",
@@ -216,7 +251,9 @@
           "a_partir_de_brl": 1140685,
           "brl_por_m2": 12910,
           "finalidade": "morar",
-          "obs": "Torre 5000"
+          "obs": "Torre 5000",
+          "fase": "Fase 2",
+          "entrega": "jul/2028"
         },
         {
           "tipologia": "4 suítes",
@@ -225,14 +262,28 @@
           "a_partir_de_brl": 1697390,
           "brl_por_m2": 12916,
           "finalidade": "morar",
-          "obs": "Torre 6000"
+          "obs": "Torre 6000",
+          "fase": "Fase 2",
+          "entrega": "jul/2028"
         }
       ],
       "avisos": [
-        "Caderno de plantas da Fase Parque não traz data de entrega; a data do rascunho vem da tabela"
+        "Fase 1: preços lidos das torres 1000 e 2000 (as demais torres não apareceram na leitura); o 'a partir de' da Fase 1 pode ser menor",
+        "'MASTERPLAN - INCC CONGELADO' é tabela de 'Melhores oportunidades' com desconto: não usar como preço público"
       ],
       "bairro_fonte": "Marco (2026-12-12)",
-      "endereco": "Rua Franz Weissman, 660 (Rio 2)"
+      "endereco": "Rua Franz Weissman, 660 (Rio 2)",
+      "fases": [
+        {
+          "nome": "Fase 1 (torres 1000 a 4000)",
+          "entrega": "mai/2027"
+        },
+        {
+          "nome": "Fase 2 (torres 5000 a 8000)",
+          "entrega": "jul/2028"
+        }
+      ],
+      "entrega_fonte": "Masterplan INCC congelado e Compilado GQ Dez.26 (pasta do Marco)"
     },
     {
       "id": "jardim-da-barra",
@@ -495,7 +546,7 @@
       "nome": "Pura (Essência e Cor)",
       "bairro": "Barra Olímpica (Ilha Pura)",
       "tabela_validade": "novembro/2026 (1 mês)",
-      "entrega": "Habite-se previsto mar/2027",
+      "entrega": null,
       "fonte_drive": "Pura - Tabela de Vendas - Padrao - Novembro 2026 (1hmEwySEGgoXBQJRqAVMNLu_RzIE2C8uA) + Pura_Tabela Padrão.pdf Alma (1WSs4vMJABIYxrDImmOtQYHj1kCzfNv4o)",
       "tipologias": [
         {
@@ -505,7 +556,9 @@
           "a_partir_de_brl": 1299000,
           "brl_por_m2": 9987,
           "finalidade": "morar",
-          "obs": "tabela Pura Fase II – Alma, nov/26; habite-se previsto 30/07/2027"
+          "obs": "tabela Pura Fase II – Alma, nov/26; habite-se previsto 30/07/2027",
+          "fase": "Alma",
+          "entrega": "30/07/2027"
         },
         {
           "tipologia": "3 quartos (Cor)",
@@ -513,7 +566,9 @@
           "area_m2": 117.95,
           "a_partir_de_brl": 1199000,
           "brl_por_m2": 10165,
-          "finalidade": "morar"
+          "finalidade": "morar",
+          "fase": "Essência e Cor",
+          "entrega": "mar/2027"
         },
         {
           "tipologia": "4 quartos (Cor)",
@@ -521,7 +576,9 @@
           "area_m2": 125.63,
           "a_partir_de_brl": 1280797,
           "brl_por_m2": 10195,
-          "finalidade": "morar"
+          "finalidade": "morar",
+          "fase": "Essência e Cor",
+          "entrega": "mar/2027"
         },
         {
           "tipologia": "5 quartos",
@@ -530,7 +587,9 @@
           "a_partir_de_brl": 2379782,
           "brl_por_m2": 9372,
           "finalidade": "morar",
-          "obs": "cobertura duplex, área total 253,93 m² (book)"
+          "obs": "cobertura duplex, área total 253,93 m² (book)",
+          "fase": "Essência e Cor",
+          "entrega": "mar/2027"
         }
       ],
       "avisos": [
@@ -541,14 +600,26 @@
       ],
       "endereco": "Rua Escritor Rodrigo Melo Franco, 830",
       "fonte_bairro": "Cópia de Pura_BOOK_24x33_v5_261015_122000.pdf (126Aloql2FKoMQGNFNakwtT3jTdhCO6sJ)",
-      "bairro_fonte": "Marco (2026-12-12)"
+      "bairro_fonte": "Marco (2026-12-12)",
+      "fases": [
+        {
+          "nome": "Essência e Cor",
+          "entrega": "mar/2027",
+          "detalhe": "habite-se previsto"
+        },
+        {
+          "nome": "Alma (Fase II)",
+          "entrega": "30/07/2027",
+          "detalhe": "habite-se previsto"
+        }
+      ]
     },
     {
       "id": "latitud",
       "nome": "Latitud",
-      "bairro": null,
+      "bairro": "Barra da Tijuca",
       "tabela_validade": "dez/2026 (emitida 01/12/2026)",
-      "entrega": null,
+      "entrega": "Pronto",
       "fonte_drive": "LATITUD TABELA DEZ26.pdf (15suCw3SSfReH8rUBiyGuAxJWc66b0FgB)",
       "tipologias": [
         {
@@ -557,7 +628,8 @@
           "area_m2": 120.75,
           "a_partir_de_brl": 1905876,
           "brl_por_m2": 15784,
-          "finalidade": "morar"
+          "finalidade": "morar",
+          "entrega": "Pronto"
         },
         {
           "tipologia": "4 quartos (Ed. West)",
@@ -565,15 +637,19 @@
           "area_m2": 184.93,
           "a_partir_de_brl": 2821275,
           "brl_por_m2": 15256,
-          "finalidade": "morar"
+          "finalidade": "morar",
+          "entrega": "Pronto"
         }
       ],
       "avisos": [
-        "Leitura parcial: li os edifícios North, East e West; o texto de 4 páginas e do edifício 02 não saiu do PDF, então o 'a partir de' pode estar acima do real",
-        "Bairro e entrega não constam na tabela",
-        "Entrada 25% (dez/2026) e financiamento 75% (mar/2027)",
+        "Tabela completa lida (páginas 1 a 4 são capas): só 7 unidades disponíveis (North 2, East 1, West 4); o edifício 02 não consta",
+        "Estoque restrito: o 'a partir de' vale para poucas unidades",
+        "Entrada 25% (dez/2026) e financiamento 75% (mar/2027), banco financiador Itaú",
         "Unidade 101 (East) marcada com asterisco: ver condição"
-      ]
+      ],
+      "bairro_fonte": "Marco (2026-12-12)",
+      "entrega_fonte": "Marco (2026-12-12)",
+      "construtora": "Cyrela (RJZ Cyrela)"
     }
   ]
 }
