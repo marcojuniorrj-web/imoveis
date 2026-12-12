@@ -1,7 +1,7 @@
 ---
 {
   "nome": "Green View",
-  "grupo": "barra-recreio",
+  "grupo": "a-confirmar",
   "tipologias": [
     {
       "nome": "2 quartos",
@@ -31,4 +31,4 @@
 }
 ---
 
-<!-- Minha opinião: para quem serve, pontos de atenção. Escrever em primeira pessoa. -->
+<!-- Bizu do corretor: para quem serve, pontos de atenção. Escrever em primeira pessoa. -->

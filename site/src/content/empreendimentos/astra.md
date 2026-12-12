@@ -1,7 +1,7 @@
 ---
 {
   "nome": "Astra (Selene, Luna e Gaia)",
-  "grupo": "barra-recreio",
+  "grupo": "a-confirmar",
   "tipologias": [
     {
       "nome": "Double suíte (Gaia)",
@@ -39,4 +39,4 @@
 }
 ---
 
-<!-- Minha opinião: para quem serve, pontos de atenção. Escrever em primeira pessoa. -->
+<!-- Bizu do corretor: para quem serve, pontos de atenção. Escrever em primeira pessoa. -->

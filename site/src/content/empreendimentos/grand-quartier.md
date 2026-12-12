@@ -1,8 +1,9 @@
 ---
 {
   "nome": "Grand Quartier",
-  "grupo": "barra-recreio",
-  "bairro": "Barra (Rua Franz Weissman 660, Rio 2)",
+  "grupo": "barra",
+  "bairro": "Barra",
+  "endereco": "Rua Franz Weissman 660, Rio 2",
   "tipologias": [
     {
       "nome": "2 quartos",
@@ -39,4 +40,4 @@
 }
 ---
 
-<!-- Minha opinião: para quem serve, pontos de atenção. Escrever em primeira pessoa. -->
+<!-- Bizu do corretor: para quem serve, pontos de atenção. Escrever em primeira pessoa. -->

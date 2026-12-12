@@ -1,8 +1,8 @@
 ---
 {
   "nome": "Pura (Essência e Cor)",
-  "grupo": "barra-recreio",
-  "bairro": "Barra da Tijuca (Ilha Pura)",
+  "grupo": "barra",
+  "bairro": "Barra da Tijuca",
   "endereco": "Rua Escritor Rodrigo Melo Franco, 830",
   "tipologias": [
     {
@@ -43,4 +43,4 @@
 }
 ---
 
-<!-- Minha opinião: para quem serve, pontos de atenção. Escrever em primeira pessoa. -->
+<!-- Bizu do corretor: para quem serve, pontos de atenção. Escrever em primeira pessoa. -->

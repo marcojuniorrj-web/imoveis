@@ -1,4 +1,5 @@
 import { validarLead, corpoCRM } from './validar.ts';
+import { dentroDoLimite, type Limitador } from './limite.ts';
 
 interface Env {
   ASSETS: { fetch(req: Request): Promise<Response> };
@@ -6,6 +7,7 @@ interface Env {
   CRM_TOKEN: string;          // segredo: token do webhook "Site corretormarcojunior"
   TURNSTILE_SECRET: string;   // segredo
   ALLOWED_ORIGIN: string;     // var: https://corretormarcojunior.com.br
+  LEAD_LIMITER?: Limitador;   // binding de rate limiting (wrangler.jsonc)
 }
 
 const json = (corpo: unknown, status = 200) =>
@@ -26,6 +28,11 @@ async function tratarLead(req: Request, env: Env): Promise<Response> {
   const origem = req.headers.get('origin');
   if (!origem || origem !== env.ALLOWED_ORIGIN) return json({ erro: 'origem' }, 403);
 
+  // Limite por IP (antes de ler o corpo, Turnstile ou CRM)
+  if (!(await dentroDoLimite(env.LEAD_LIMITER, req.headers.get('cf-connecting-ip')))) {
+    return new Response(JSON.stringify({ erro: 'muitas-tentativas' }), { status: 429, headers: { 'content-type': 'application/json; charset=utf-8', 'retry-after': '60' } });
+  }
+
   const ct = req.headers.get('content-type') ?? '';
   let campos: Record<string, unknown>;
   try {
@@ -45,11 +52,16 @@ async function tratarLead(req: Request, env: Env): Promise<Response> {
     }
   }
 
-  const r = await fetch(`${env.CRM_URL}/api/entrada/webhook/${env.CRM_TOKEN}`, {
-    method: 'POST',
-    headers: { 'content-type': 'application/json' },
-    body: JSON.stringify(corpoCRM(v.lead, new Date().toISOString())),
-  });
+  let r: Response;
+  try {
+    r = await fetch(`${env.CRM_URL}/api/entrada/webhook/${env.CRM_TOKEN}`, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify(corpoCRM(v.lead, new Date().toISOString())),
+    });
+  } catch {
+    return json({ erro: 'crm' }, 502); // CRM fora do ar ou CRM_URL inválida
+  }
   // Nenhum dado do lead em log
   if (!r.ok) return json({ erro: 'crm' }, 502);
   return json({ ok: true });

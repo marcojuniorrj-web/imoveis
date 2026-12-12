@@ -22,7 +22,7 @@
 - **Ações:** WhatsApp (fixo no rodapé no celular), ver lançamento, ver bairro.
 
 ### Empreendimento
-- **Elementos:** nome, construtora, bairro e sub-bairro; galeria (fachada, áreas comuns, plantas); quadro rápido (tipologias, m², a partir de, R$/m², entrega, vagas); localização (mapa estático + tempo até praia, metrô, shopping); **"Minha opinião"** (parágrafo assinado: para quem serve, pontos de atenção); FAQ (3 a 5 perguntas); "atualizado em" e fonte; formulário + WhatsApp com mensagem pronta.
+- **Elementos:** nome, construtora, bairro e sub-bairro; galeria (fachada, áreas comuns, plantas); quadro rápido (tipologias, m², a partir de, R$/m², entrega, vagas); localização (mapa estático + tempo até praia, metrô, shopping); **"Bizu do corretor"** (parágrafo assinado: para quem serve, pontos de atenção); FAQ (3 a 5 perguntas); "atualizado em" e fonte; formulário + WhatsApp com mensagem pronta.
 - **Estados:** "Vendido" ou "Últimas unidades" quando aplicável (a página continua no ar e aponta para similares).
 - **SEO:** título "Nome do empreendimento: plantas, preço e entrega | Barra da Tijuca"; schema `Residence`/`Product` + `FAQPage` + `BreadcrumbList`.
 

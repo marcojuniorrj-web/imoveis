@@ -1,5 +1,5 @@
 // Gera src/content/empreendimentos/<slug>.md a partir dos JSONs em ../dados.
-// Os campos de dados são sempre regravados; o corpo (a "Minha opinião") é preservado se o arquivo já existe.
+// Os campos de dados são sempre regravados; o corpo (a "Bizu do corretor") é preservado se o arquivo já existe.
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -22,21 +22,39 @@ const limpa = (o) => JSON.parse(JSON.stringify(o)); // remove undefined
 
 const itens = [];
 
+// Barra e Recreio são públicos distintos. Sem bairro confirmado, o produto fica em 'a-confirmar' e fora de qualquer comparativo.
+function grupoBR(bairro = '') {
+  if (/confirmar/i.test(bairro) || !bairro) return 'a-confirmar';
+  if (/recreio/i.test(bairro)) return 'recreio';
+  if (/barra/i.test(bairro)) return 'barra';
+  return 'a-confirmar';
+}
+// "Barra (Rua X, 1)" → bairro "Barra", endereço "Rua X, 1"; remove "(pelo nome do masterplan)".
+function separaBairro(bairro = '', endereco) {
+  if (/confirmar/i.test(bairro) || !bairro) return { bairro: undefined, endereco };
+  const inferido = /pelo nome/i.test(bairro);
+  const m = bairro.match(/^([^(]+?)\s*\((.*)\)\s*$/);
+  if (!m) return { bairro, endereco };
+  return { bairro: m[1].trim(), endereco: endereco ?? (inferido || /^(Ilha Pura|Recanto)/i.test(m[2]) ? undefined : m[2]), inferido };
+}
+
 // Barra e Recreio (rascunho de tabelas)
 const br = ler('barra-recreio-rascunho.json');
 for (const e of br.empreendimentos) {
-  const nomeBairro = /confirmar/i.test(e.bairro ?? '') || !e.bairro ? undefined : e.bairro;
+  const grupo = grupoBR(e.bairro);
+  const sep = separaBairro(e.bairro, e.endereco);
+  const avisosBairro = sep.inferido ? ['Bairro inferido pelo nome do masterplan; confirmar'] : [];
   itens.push({
     slug: e.id,
     fm: {
-      nome: e.nome, grupo: 'barra-recreio', bairro: nomeBairro, endereco: e.endereco,
+      nome: e.nome, grupo, bairro: sep.bairro, endereco: sep.endereco,
       tipologias: e.tipologias.map((t) => ({
         nome: t.tipologia, quartos: String(t.quartos).toLowerCase(), area_m2: num(t.area_m2),
         a_partir_de: num(t.a_partir_de_brl), brl_por_m2: num(t.brl_por_m2),
         finalidade: t.finalidade ?? finalidadeDe(String(t.quartos).toLowerCase()),
       })),
       entrega: e.entrega ?? undefined, fonte: e.fonte_drive, atualizado_em: e.tabela_validade,
-      avisos: e.avisos ?? [],
+      avisos: [...avisosBairro, ...(e.avisos ?? [])],
     },
   });
 }
@@ -70,7 +88,7 @@ for (const e of zs.empreendimentos) {
   });
 }
 
-const corpoPadrao = '\n<!-- Minha opinião: para quem serve, pontos de atenção. Escrever em primeira pessoa. -->\n';
+const corpoPadrao = '\n<!-- Bizu do corretor: para quem serve, pontos de atenção. Escrever em primeira pessoa. -->\n';
 let n = 0;
 for (const { slug, fm } of itens) {
   const arq = join(saida, `${slug}.md`);

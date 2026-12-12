@@ -1,8 +1,8 @@
 ---
 {
   "nome": "RG",
-  "grupo": "barra-recreio",
-  "bairro": "Recreio dos Bandeirantes (Recanto do Recreio)",
+  "grupo": "recreio",
+  "bairro": "Recreio dos Bandeirantes",
   "endereco": "Av. Tim Maia, 7.095",
   "tipologias": [
     {
@@ -49,4 +49,4 @@
 }
 ---
 
-<!-- Minha opinião: para quem serve, pontos de atenção. Escrever em primeira pessoa. -->
+<!-- Bizu do corretor: para quem serve, pontos de atenção. Escrever em primeira pessoa. -->

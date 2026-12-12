@@ -1,7 +1,7 @@
 ---
 {
   "nome": "Jardim da Barra",
-  "grupo": "barra-recreio",
+  "grupo": "barra",
   "bairro": "Barra da Tijuca",
   "endereco": "Estrada Coronel Pedro Corrêa, s/nº (em frente ao Cidade Jardim)",
   "tipologias": [
@@ -43,4 +43,4 @@
 }
 ---
 
-<!-- Minha opinião: para quem serve, pontos de atenção. Escrever em primeira pessoa. -->
+<!-- Bizu do corretor: para quem serve, pontos de atenção. Escrever em primeira pessoa. -->

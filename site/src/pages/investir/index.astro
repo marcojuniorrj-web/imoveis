@@ -2,10 +2,11 @@
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Comparativo from '../../components/Comparativo.astro';
-import { GRUPOS, serveParaInvestir, type Grupo } from '../../lib/empreendimentos';
+import { GRUPOS, GRUPOS_COMPARAVEIS, serveParaInvestir, type Grupo } from '../../lib/empreendimentos';
 
 const todos = (await getCollection('empreendimentos')).filter(serveParaInvestir);
-const grupos = (Object.keys(GRUPOS) as Grupo[]).filter((g) => todos.some((e) => e.data.grupo === g));
+const grupos = GRUPOS_COMPARAVEIS.filter((g) => todos.some((e) => e.data.grupo === g));
+const semBairro = todos.filter((e) => e.data.grupo === 'a-confirmar');
 ---
 <Base titulo="Imóveis para investir no Rio: comparativo por região | Marco Junior" descricao="Studios, 1 quarto e 2 quartos para investir na Barra, no Recreio, na Zona Sul e no Centro do Rio, comparados por preço, R$/m² e entrega." rascunho>
   <div class="wrap">
@@ -21,6 +22,9 @@ const grupos = (Object.keys(GRUPOS) as Grupo[]).filter((g) => todos.some((e) => 
         <Comparativo todos={todos} grupo={g} faixa="2q" />
       </section>
     ))}
+    {semBairro.length > 0 && (
+      <p class="fonte">Fora do comparativo até o bairro ser confirmado: {semBairro.map((e) => e.data.nome).join(', ')}.</p>
+    )}
   </div>
 </Base>
 <script>

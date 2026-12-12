@@ -1,7 +1,7 @@
 ---
 {
   "nome": "Américas 19",
-  "grupo": "barra-recreio",
+  "grupo": "recreio",
   "bairro": "Recreio",
   "tipologias": [
     {
@@ -49,4 +49,4 @@
 }
 ---
 
-<!-- Minha opinião: para quem serve, pontos de atenção. Escrever em primeira pessoa. -->
+<!-- Bizu do corretor: para quem serve, pontos de atenção. Escrever em primeira pessoa. -->

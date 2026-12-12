@@ -1,7 +1,7 @@
 ---
 {
   "nome": "On Resort Cidade Jardim",
-  "grupo": "barra-recreio",
+  "grupo": "a-confirmar",
   "tipologias": [
     {
       "nome": "Studio",
@@ -47,4 +47,4 @@
 }
 ---
 
-<!-- Minha opinião: para quem serve, pontos de atenção. Escrever em primeira pessoa. -->
+<!-- Bizu do corretor: para quem serve, pontos de atenção. Escrever em primeira pessoa. -->

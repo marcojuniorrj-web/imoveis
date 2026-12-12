@@ -1,8 +1,8 @@
 ---
 {
   "nome": "Metropolitan Dream",
-  "grupo": "barra-recreio",
-  "bairro": "Barra Olímpica (pelo nome do masterplan)",
+  "grupo": "barra",
+  "bairro": "Barra Olímpica",
   "tipologias": [
     {
       "nome": "Loft sem vaga",
@@ -41,6 +41,7 @@
   "fonte": "METROPOLITAN DREAM - DEZEMBRO.pdf (1JV7wAqIJlg2iZdwNbRaX7RBsBrYoirfU)",
   "atualizado_em": "03/12/2026 a 04/01/2027",
   "avisos": [
+    "Bairro inferido pelo nome do masterplan; confirmar",
     "Entrega não consta na tabela",
     "Tabela 'Financiada Repasse Imediato': confirmar coluna de preço",
     "Tabela de descontos interna traz valores diferentes da tabela de venda (ex.: 2Q suíte 54 m² R$ 513.060). Não publicar preço de documento interno"
@@ -49,4 +50,4 @@
 }
 ---
 
-<!-- Minha opinião: para quem serve, pontos de atenção. Escrever em primeira pessoa. -->
+<!-- Bizu do corretor: para quem serve, pontos de atenção. Escrever em primeira pessoa. -->

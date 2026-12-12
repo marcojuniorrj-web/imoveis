@@ -22,7 +22,7 @@ const guias = (await getCollection('guia')).slice(0, 2);
     <h2>Em destaque</h2>
     <div class="grade">{destaques.map((e) => <EmpCard e={e} />)}</div>
     <h2>Por região</h2>
-    <div class="chips">{Object.entries(GRUPOS).map(([k, v]) => <a class="chip" href={`/lancamentos?grupo=${k}`}>{v}</a>)}</div>
+    <div class="chips">{Object.entries(GRUPOS).filter(([k]) => k !== 'a-confirmar').map(([k, v]) => <a class="chip" href={`/lancamentos?grupo=${k}`}>{v}</a>)}</div>
     {guias.length > 0 && (<>
       <h2>No guia</h2>
       <ul>{guias.map((g) => <li><a href={`/guia/${g.id}`}>{g.data.titulo}</a></li>)}</ul>

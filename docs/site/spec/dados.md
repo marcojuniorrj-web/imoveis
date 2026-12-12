@@ -17,7 +17,7 @@ O site não tem banco próprio. O conteúdo fica em arquivos versionados no repo
 | fonte, atualizado_em | texto, data | sim | aparecem na página |
 | imagens | lista (arquivo, legenda, fonte) | sim | material de divulgação liberado aos corretores (declarado pelo Marco em 11/12/2026); só de pastas de Imagens, Book, Decorado e Vídeos |
 | faq | lista (pergunta, resposta) | não | |
-| corpo | Markdown | sim | "Minha opinião" e detalhes |
+| corpo | Markdown | sim | "Bizu do corretor" e detalhes |
 
 `conteudo/bairros/<slug>.md` e `conteudo/guia/<slug>.md` seguem o mesmo padrão (título, descrição, data, corpo, FAQ).
 

@@ -1,7 +1,7 @@
 ---
 {
   "nome": "Sensia Barra",
-  "grupo": "barra-recreio",
+  "grupo": "barra",
   "bairro": "Barra da Tijuca",
   "endereco": "Rua Rogério Jonas Zylbersztajn, s/nº (ao lado do Via Parque Shopping)",
   "tipologias": [
@@ -41,4 +41,4 @@
 }
 ---
 
-<!-- Minha opinião: para quem serve, pontos de atenção. Escrever em primeira pessoa. -->
+<!-- Bizu do corretor: para quem serve, pontos de atenção. Escrever em primeira pessoa. -->

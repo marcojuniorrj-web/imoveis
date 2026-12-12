@@ -12,6 +12,7 @@ export async function getStaticPaths() {
 }
 const { e, todos } = Astro.props;
 const { Content } = await render(e);
+const temBizu = (e.body ?? '').replace(/<!--[\s\S]*?-->/g, '').trim().length > 0;
 const d = e.data;
 const f = finalidades(e);
 const preco = menorPreco(e);
@@ -60,8 +61,7 @@ if (d.faq.length) jsonld.push({
     <p class="fonte">Valores de tabela de {d.fonte ? 'fonte: ' + d.fonte : 'incorporadora'}, em {d.atualizado_em ?? 'data a confirmar'}, sujeitos a alteração sem aviso. Imagens ilustrativas. Condições e tabela completa: fale comigo.</p>
     {d.avisos.length > 0 && d.rascunho && <div class="aviso"><strong>Para conferir antes de publicar:</strong><ul>{d.avisos.map((a) => <li>{a}</li>)}</ul></div>}
 
-    <h2>Minha opinião</h2>
-    <Content />
+    {temBizu ? (<><h2>Bizu do corretor</h2><Content /></>) : d.rascunho && <div class="aviso"><strong>Bizu do corretor:</strong> a escrever (para quem serve, pontos de atenção).</div>}
 
     {temInv && <Comparativo todos={todos} atual={e} faixa="compactas" />}
     {temInv && tem2q && <Comparativo todos={todos} atual={e} faixa="2q" />}
