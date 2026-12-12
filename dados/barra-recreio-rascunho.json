@@ -396,7 +396,8 @@
         "Book é de 2023 (RI de 21/06/23) e não traz data de entrega; 12 torres, 288 unidades"
       ],
       "endereco": "Rua Rogério Jonas Zylbersztajn, s/nº (ao lado do Via Parque Shopping)",
-      "fonte_bairro": "BOOK P CLIENTES SENSIA BARRA.pdf (1antitrkrXjWvQLxGftWjY_oB3jvin_hP)"
+      "fonte_bairro": "BOOK P CLIENTES SENSIA BARRA.pdf (1antitrkrXjWvQLxGftWjY_oB3jvin_hP)",
+      "bairro_fonte": "Marco (2026-12-12)"
     },
     {
       "id": "on-resort-cidade-jardim",
