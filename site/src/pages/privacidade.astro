@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+const email = import.meta.env.PUBLIC_EMAIL;
 ---
 <Base titulo="Política de privacidade | Marco Junior" noindex>
   <div class="wrap">
@@ -14,7 +15,7 @@ import Base from '../layouts/Base.astro';
     <h2>Com quem compartilhamos</h2>
     <p>Os dados ficam no sistema de atendimento do corretor (CRM). Não são vendidos nem compartilhados com terceiros para publicidade.</p>
     <h2>Seus direitos</h2>
-    <p>Você pode pedir acesso, correção ou exclusão dos seus dados a qualquer momento pelo WhatsApp ou pelo formulário de contato.</p>
+    <p>Você pode pedir acesso, correção ou exclusão dos seus dados a qualquer momento pelo WhatsApp, pelo formulário de contato{email && <> ou pelo e-mail <a href={`mailto:${email}`}>{email}</a></>}.</p>
     <h2>Métricas</h2>
     <p>O site usa estatísticas sem cookies. Não há rastreamento de publicidade.</p>
   </div>
