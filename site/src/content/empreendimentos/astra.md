@@ -10,7 +10,9 @@
       "area_m2": 86.89,
       "a_partir_de": 858344,
       "brl_por_m2": 9879,
-      "finalidade": "ambos"
+      "finalidade": "ambos",
+      "fase": "Gaia",
+      "entrega": "mar/2027"
     },
     {
       "nome": "2 quartos (Selene)",
@@ -18,7 +20,9 @@
       "area_m2": 86.89,
       "a_partir_de": 872439,
       "brl_por_m2": 10041,
-      "finalidade": "ambos"
+      "finalidade": "ambos",
+      "fase": "Selene e Luna",
+      "entrega": "Pronto"
     },
     {
       "nome": "2 quartos (Luna)",
@@ -26,11 +30,22 @@
       "area_m2": 93.61,
       "a_partir_de": 932278,
       "brl_por_m2": 9959,
-      "finalidade": "ambos"
+      "finalidade": "ambos",
+      "fase": "Selene e Luna",
+      "entrega": "Pronto"
     }
   ],
-  "entrega": "mar/2027",
-  "fases": [],
+  "fases": [
+    {
+      "nome": "Selene e Luna",
+      "entrega": "Pronto",
+      "detalhe": "já entregues"
+    },
+    {
+      "nome": "Gaia",
+      "entrega": "mar/2027"
+    }
+  ],
   "fonte": "Astra - Tabela de Vendas - Padrao - Novembro 2026 e Fase 2 Gaia (1pCQBWrWIGF4r2im-mXJWRLt4cg9WRiy8, 1-rfc3LM2oSPyaovxFI-FBA4pTaYD4yD1)",
   "atualizado_em": "novembro/2026 (1 mês)",
   "avisos": [
