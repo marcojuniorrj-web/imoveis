@@ -16,7 +16,7 @@ const empreendimentos = defineCollection({
   schema: z.object({
     nome: z.string(),
     construtora: z.string().optional(),
-    grupo: z.enum(['barra', 'recreio', 'zona-sul', 'centro', 'a-confirmar']),
+    grupo: z.enum(['barra', 'barra-olimpica', 'recreio', 'zona-sul', 'centro', 'a-confirmar']),
     bairro: z.string().optional(), // texto de exibição; vazio = a confirmar
     endereco: z.string().optional(),
     status: z.enum(['lancamento', 'em_obras', 'pronto', 'vendido']).default('lancamento'),
@@ -41,7 +41,7 @@ const textoSimples = z.object({
 
 const bairros = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/bairros' }),
-  schema: textoSimples.extend({ grupo: z.enum(['barra', 'recreio', 'zona-sul', 'centro', 'a-confirmar']) }),
+  schema: textoSimples.extend({ grupo: z.enum(['barra', 'barra-olimpica', 'recreio', 'zona-sul', 'centro', 'a-confirmar']) }),
 });
 
 const guia = defineCollection({

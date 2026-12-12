@@ -25,6 +25,7 @@ const itens = [];
 // Barra e Recreio são públicos distintos. Sem bairro confirmado, o produto fica em 'a-confirmar' e fora de qualquer comparativo.
 function grupoBR(bairro = '') {
   if (/confirmar/i.test(bairro) || !bairro) return 'a-confirmar';
+  if (/ol[ií]mpica/i.test(bairro)) return 'barra-olimpica';
   if (/recreio/i.test(bairro)) return 'recreio';
   if (/barra/i.test(bairro)) return 'barra';
   return 'a-confirmar';

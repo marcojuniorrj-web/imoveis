@@ -1,17 +1,18 @@
 import type { CollectionEntry } from 'astro:content';
 
 export type Emp = CollectionEntry<'empreendimentos'>;
-export type Grupo = 'barra' | 'recreio' | 'zona-sul' | 'centro' | 'a-confirmar';
+export type Grupo = 'barra' | 'barra-olimpica' | 'recreio' | 'zona-sul' | 'centro' | 'a-confirmar';
 
 export const GRUPOS: Record<Grupo, string> = {
   'barra': 'Barra da Tijuca',
+  'barra-olimpica': 'Barra Olímpica',
   'recreio': 'Recreio',
   'zona-sul': 'Zona Sul',
   'centro': 'Centro',
   'a-confirmar': 'Bairro a confirmar',
 };
 /** Grupos que formam comparativo. Produto sem bairro confirmado nunca entra na comparação de outro. */
-export const GRUPOS_COMPARAVEIS: Grupo[] = ['barra', 'recreio', 'zona-sul', 'centro'];
+export const GRUPOS_COMPARAVEIS: Grupo[] = ['barra', 'barra-olimpica', 'recreio', 'zona-sul', 'centro'];
 
 export const brl = (v?: number) =>
   v == null ? '—' : v.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL', maximumFractionDigits: 0 });

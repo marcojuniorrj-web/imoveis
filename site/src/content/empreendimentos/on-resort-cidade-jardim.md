@@ -1,7 +1,7 @@
 ---
 {
   "nome": "On Resort Cidade Jardim",
-  "grupo": "barra",
+  "grupo": "barra-olimpica",
   "bairro": "Barra Olímpica",
   "tipologias": [
     {

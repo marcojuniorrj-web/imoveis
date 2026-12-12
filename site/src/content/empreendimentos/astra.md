@@ -1,7 +1,7 @@
 ---
 {
   "nome": "Astra (Selene, Luna e Gaia)",
-  "grupo": "barra",
+  "grupo": "barra-olimpica",
   "bairro": "Barra Olímpica",
   "tipologias": [
     {

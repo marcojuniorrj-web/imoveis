@@ -5,7 +5,7 @@ import EmpCard from '../../components/EmpCard.astro';
 import { GRUPOS } from '../../lib/empreendimentos';
 const todos = (await getCollection('empreendimentos')).sort((a, b) => a.data.nome.localeCompare(b.data.nome, 'pt-BR'));
 ---
-<Base titulo="Lançamentos no Rio: Barra, Recreio, Zona Sul e Centro | Marco Junior" descricao="Lista de lançamentos com preço a partir de, entrega e tipologias, para morar ou investir." rascunho>
+<Base titulo="Lançamentos no Rio: Barra, Barra Olímpica, Recreio, Zona Sul e Centro | Marco Junior" descricao="Lista de lançamentos com preço a partir de, entrega e tipologias, para morar ou investir." rascunho>
   <div class="wrap">
     <h1>Lançamentos</h1>
     <div class="chips" data-filtro="finalidade" role="group" aria-label="Finalidade">

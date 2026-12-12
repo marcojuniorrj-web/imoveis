@@ -5,7 +5,7 @@ import Footer from '../components/Footer.astro';
 import WhatsApp from '../components/WhatsApp.astro';
 
 interface Props { titulo: string; descricao?: string; noindex?: boolean; rascunho?: boolean; jsonld?: object[]; }
-const { titulo, descricao = 'Lançamentos para morar e para investir na Barra, no Recreio, na Zona Sul e no Centro do Rio, com quem acompanha esse mercado há 15 anos.', noindex = false, rascunho = false, jsonld = [] } = Astro.props;
+const { titulo, descricao = 'Lançamentos para morar e para investir na Barra, na Barra Olímpica, no Recreio, na Zona Sul e no Centro do Rio, com quem acompanha esse mercado há 15 anos.', noindex = false, rascunho = false, jsonld = [] } = Astro.props;
 const publicado = import.meta.env.PUBLIC_PUBLICAR === 'true';
 const url = new URL(Astro.url.pathname, Astro.site).href;
 ---

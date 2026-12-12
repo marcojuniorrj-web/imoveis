@@ -8,7 +8,7 @@ const todos = (await getCollection('empreendimentos')).filter(serveParaInvestir)
 const grupos = GRUPOS_COMPARAVEIS.filter((g) => todos.some((e) => e.data.grupo === g));
 const semBairro = todos.filter((e) => e.data.grupo === 'a-confirmar');
 ---
-<Base titulo="Imóveis para investir no Rio: comparativo por região | Marco Junior" descricao="Studios, 1 quarto e 2 quartos para investir na Barra, no Recreio, na Zona Sul e no Centro do Rio, comparados por preço, R$/m² e entrega." rascunho>
+<Base titulo="Imóveis para investir no Rio: comparativo por região | Marco Junior" descricao="Studios, 1 quarto e 2 quartos para investir na Barra, na Barra Olímpica, no Recreio, na Zona Sul e no Centro do Rio, comparados por preço, R$/m² e entrega." rascunho>
   <div class="wrap">
     <h1>Imóveis para investir</h1>
     <p>Comparo só produtos da mesma região e da mesma faixa de tipologia, com o valor de tabela e a data. Rentabilidade é estimativa, não garantia: veja <a href="/investir/metodologia">como estimamos</a>.</p>

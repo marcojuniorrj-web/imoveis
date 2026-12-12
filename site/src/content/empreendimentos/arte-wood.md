@@ -1,7 +1,7 @@
 ---
 {
   "nome": "Arte Wood",
-  "grupo": "barra",
+  "grupo": "barra-olimpica",
   "bairro": "Barra Olímpica",
   "tipologias": [
     {

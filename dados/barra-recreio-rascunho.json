@@ -147,7 +147,7 @@
     {
       "id": "metropolitan-dream",
       "nome": "Metropolitan Dream",
-      "bairro": "Barra Olímpica (pelo nome do masterplan)",
+      "bairro": "Barra Olímpica",
       "tabela_validade": "03/12/2026 a 04/01/2027",
       "entrega": "out/2027",
       "fonte_drive": "METROPOLITAN DREAM - DEZEMBRO.pdf (1JV7wAqIJlg2iZdwNbRaX7RBsBrYoirfU)",
@@ -190,7 +190,8 @@
         "Tabela 'Financiada Repasse Imediato': confirmar coluna de preço",
         "Tabela de descontos interna traz valores diferentes da tabela de venda (ex.: 2Q suíte 54 m² R$ 513.060). Não publicar preço de documento interno"
       ],
-      "fonte_entrega": "TABELA DE DESCONTOS DEZEMBRO (Cury, documento interno)"
+      "fonte_entrega": "TABELA DE DESCONTOS DEZEMBRO (Cury, documento interno)",
+      "bairro_fonte": "Marco (2026-12-12)"
     },
     {
       "id": "grand-quartier",
