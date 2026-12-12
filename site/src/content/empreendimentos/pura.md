@@ -1,8 +1,8 @@
 ---
 {
   "nome": "Pura (Essência e Cor)",
-  "grupo": "barra",
-  "bairro": "Barra da Tijuca",
+  "grupo": "barra-olimpica",
+  "bairro": "Barra Olímpica",
   "endereco": "Rua Escritor Rodrigo Melo Franco, 830",
   "tipologias": [
     {

@@ -236,7 +236,7 @@
     {
       "id": "jardim-da-barra",
       "nome": "Jardim da Barra",
-      "bairro": "Barra da Tijuca",
+      "bairro": "Barra Olímpica",
       "tabela_validade": "dez/2026",
       "entrega": "Obra concluída nov/2026 (nota da tabela)",
       "fonte_drive": "Tabela Jardim da Barra - DEZEMBRO.26 - PROMOCIONAL (1IE2Q8NkAEB8repQtcTy9sicHuWWmunJr)",
@@ -273,7 +273,8 @@
         "Não reproduzir no site as promessas do book ('até 30% mais barato', 'sem comprovação de renda') sem confirmação da incorporadora"
       ],
       "endereco": "Estrada Coronel Pedro Corrêa, s/nº (em frente ao Cidade Jardim)",
-      "fonte_bairro": "Book Jardim da Barra.pdf (12bSg6q3U_hKoInUCBHcCQC5iDAuD-1iE)"
+      "fonte_bairro": "Book Jardim da Barra.pdf (12bSg6q3U_hKoInUCBHcCQC5iDAuD-1iE)",
+      "bairro_fonte": "Marco (2026-12-12)"
     },
     {
       "id": "green-view",
@@ -487,7 +488,7 @@
     {
       "id": "pura",
       "nome": "Pura (Essência e Cor)",
-      "bairro": "Barra da Tijuca (Ilha Pura)",
+      "bairro": "Barra Olímpica (Ilha Pura)",
       "tabela_validade": "novembro/2026 (1 mês)",
       "entrega": "Habite-se previsto mar/2027",
       "fonte_drive": "Pura - Tabela de Vendas - Padrao - Novembro 2026 (1hmEwySEGgoXBQJRqAVMNLu_RzIE2C8uA)",
@@ -525,7 +526,8 @@
         "Book marca o projeto como pré-lançamento sujeito a alterações; sem data de entrega no book"
       ],
       "endereco": "Rua Escritor Rodrigo Melo Franco, 830",
-      "fonte_bairro": "Cópia de Pura_BOOK_24x33_v5_261015_122000.pdf (126Aloql2FKoMQGNFNakwtT3jTdhCO6sJ)"
+      "fonte_bairro": "Cópia de Pura_BOOK_24x33_v5_261015_122000.pdf (126Aloql2FKoMQGNFNakwtT3jTdhCO6sJ)",
+      "bairro_fonte": "Marco (2026-12-12)"
     }
   ]
 }

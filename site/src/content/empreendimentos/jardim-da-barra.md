@@ -1,8 +1,8 @@
 ---
 {
   "nome": "Jardim da Barra",
-  "grupo": "barra",
-  "bairro": "Barra da Tijuca",
+  "grupo": "barra-olimpica",
+  "bairro": "Barra Olímpica",
   "endereco": "Estrada Coronel Pedro Corrêa, s/nº (em frente ao Cidade Jardim)",
   "tipologias": [
     {
