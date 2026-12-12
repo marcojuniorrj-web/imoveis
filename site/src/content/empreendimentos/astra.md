@@ -29,11 +29,11 @@
       "finalidade": "ambos"
     }
   ],
+  "entrega": "mar/2027",
   "fonte": "Astra - Tabela de Vendas - Padrao - Novembro 2026 e Fase 2 Gaia (1pCQBWrWIGF4r2im-mXJWRLt4cg9WRiy8, 1-rfc3LM2oSPyaovxFI-FBA4pTaYD4yD1)",
   "atualizado_em": "novembro/2026 (1 mês)",
   "avisos": [
     "Tabela com 1 mês: confirmar se segue vigente em dezembro",
-    "Entrega não consta na tabela",
     "Só unidades de ~87 a 94 m², sem tipologia compacta"
   ],
   "rascunho": true

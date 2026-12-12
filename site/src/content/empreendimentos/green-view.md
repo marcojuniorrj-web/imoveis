@@ -21,11 +21,10 @@
       "finalidade": "morar"
     }
   ],
-  "entrega": "Habite-se previsto 30/09/2028",
+  "entrega": "set/2028",
   "fonte": "Tabela Green View 09_12_26 (1zBv-tZzNDnP74KoS_jZvJg5h1VWTgfvz)",
   "atualizado_em": "01/12/2026 a 31/12/2026",
   "avisos": [
-    "R$/m² muito acima dos demais, conferir",
     "Tabela tem status Disponível/Em negociação"
   ],
   "rascunho": true

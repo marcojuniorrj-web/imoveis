@@ -29,11 +29,10 @@
       "finalidade": "investir"
     }
   ],
+  "entrega": "set/2030",
   "fonte": "FEEL NATURE - TABELA DE VENDAS - DEZEMBRO.26 (1FVNGexFEIx8ooyzCfbiRYFAq1rK74CVx)",
   "atualizado_em": "dez/2026 (10/12/2026)",
-  "avisos": [
-    "Entrega não consta na tabela (última parcela set/2030)"
-  ],
+  "avisos": [],
   "rascunho": true
 }
 ---

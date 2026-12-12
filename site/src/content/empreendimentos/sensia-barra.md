@@ -30,12 +30,13 @@
       "finalidade": "morar"
     }
   ],
+  "entrega": "jul/2027",
   "fonte": "tabela novembro sensia barra 2026 (1ntWlkEuQ8YwS7XxWMTF2gLvLlaAkz0g6)",
   "atualizado_em": "novembro/2026 (1 mês)",
   "avisos": [
     "Planilha de disponibilidade é de 04/12/2026, mais nova que a tabela",
     "Seção de 1 quarto vazia",
-    "Book é de 2023 (RI de 21/06/23) e não traz data de entrega; 12 torres, 288 unidades"
+    "Book é de 2023 (RI de 21/06/23); entrega jul/2027 informada pelo Marco; 12 torres, 288 unidades"
   ],
   "rascunho": true
 }

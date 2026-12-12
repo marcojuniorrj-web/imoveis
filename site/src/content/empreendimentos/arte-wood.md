@@ -45,11 +45,11 @@
       "finalidade": "morar"
     }
   ],
+  "entrega": "fev/2030",
   "fonte": "ARTE WOOD - TABELA DE VENDAS - DEZEMBRO.26 (1rH-NpGEBvBjflAy1EauX1OoFKNNgebWO)",
   "atualizado_em": "dez/2026 (07/12/2026)",
   "avisos": [
-    "Mix com lojas, que ficam fora do site",
-    "Entrega não consta na tabela (última parcela fev/2030)"
+    "Mix com lojas, que ficam fora do site"
   ],
   "rascunho": true
 }

@@ -30,14 +30,14 @@
       "finalidade": "morar"
     }
   ],
-  "entrega": "Obra concluída nov/2026 (nota da tabela)",
+  "entrega": "Pronto (obra concluída nov/2026)",
   "fonte": "Tabela Jardim da Barra - DEZEMBRO.26 - PROMOCIONAL (1IE2Q8NkAEB8repQtcTy9sicHuWWmunJr)",
   "atualizado_em": "dez/2026",
   "avisos": [
     "Tabela PROMOCIONAL: publicar como condição, não como preço-base",
     "Confirmar com a construtora se a tabela padrão do mês existe",
-    "Book (2024) descreve obra por administração, a preço de custo: confirmar se o preço da tabela é fixo ou sujeito a reajuste de custo antes de publicar 'a partir de'",
-    "Não reproduzir no site as promessas do book ('até 30% mais barato', 'sem comprovação de renda') sem confirmação da incorporadora"
+    "Não reproduzir no site as promessas do book ('até 30% mais barato', 'sem comprovação de renda') sem confirmação da incorporadora",
+    "Book (2024) fala em obra por administração a preço de custo; obra concluída, então o preço da tabela é de unidade pronta (Marco: \"está pronto\")"
   ],
   "rascunho": true
 }

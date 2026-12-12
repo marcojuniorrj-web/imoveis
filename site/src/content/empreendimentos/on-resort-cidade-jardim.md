@@ -37,11 +37,11 @@
       "finalidade": "investir"
     }
   ],
+  "entrega": "out/2029",
   "fonte": "ON RESORT CIDADE JARDIM TABELA DEZ26.pdf (16C-B84c7abH9mtZ599RM0jHKQQlufmbu)",
   "atualizado_em": "dez/2026 (emitida 01/12/2026)",
   "avisos": [
     "Três edifícios (Caribe, Fiji, Polinésia): conferir qual vai ao site",
-    "Entrega não consta na tabela",
     "Maior oferta de studios do conjunto: 474 unidades"
   ],
   "rascunho": true

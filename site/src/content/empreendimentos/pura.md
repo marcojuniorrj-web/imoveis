@@ -6,6 +6,14 @@
   "endereco": "Rua Escritor Rodrigo Melo Franco, 830",
   "tipologias": [
     {
+      "nome": "3 quartos (Alma, Fase II)",
+      "quartos": "3q",
+      "area_m2": 130.08,
+      "a_partir_de": 1299000,
+      "brl_por_m2": 9987,
+      "finalidade": "morar"
+    },
+    {
       "nome": "3 quartos (Cor)",
       "quartos": "3q",
       "area_m2": 117.95,
@@ -31,13 +39,13 @@
     }
   ],
   "entrega": "Habite-se previsto mar/2027",
-  "fonte": "Pura - Tabela de Vendas - Padrao - Novembro 2026 (1hmEwySEGgoXBQJRqAVMNLu_RzIE2C8uA)",
+  "fonte": "Pura - Tabela de Vendas - Padrao - Novembro 2026 (1hmEwySEGgoXBQJRqAVMNLu_RzIE2C8uA) + Pura_Tabela Padrão.pdf Alma (1WSs4vMJABIYxrDImmOtQYHj1kCzfNv4o)",
   "atualizado_em": "novembro/2026 (1 mês)",
   "avisos": [
     "Tabela com 1 mês: confirmar vigência",
-    "Há também tabelas com sinal de 10% e 20% e a pasta 'Tabelas Alma' (não lidas)",
     "Produto de morar, sem finalidade de investimento",
-    "Book marca o projeto como pré-lançamento sujeito a alterações; sem data de entrega no book"
+    "Book marca o projeto como pré-lançamento sujeito a alterações; sem data de entrega no book",
+    "Alma (Fase II, tabela nov/26, habite-se previsto 30/07/2027): lida em parte (andares 1 a 4); Essência e Cor mantêm habite-se previsto mar/2027"
   ],
   "rascunho": true
 }
