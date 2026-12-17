@@ -541,7 +541,6 @@
         }
       ],
       "avisos": [
-        "Tabela com 1 mês: confirmar se segue vigente em dezembro",
         "Só unidades de ~87 a 94 m², sem tipologia compacta"
       ],
       "bairro_fonte": "Marco (2026-12-12)",
@@ -556,7 +555,10 @@
           "nome": "Gaia",
           "entrega": "mar/2027"
         }
-      ]
+      ],
+      "construtora": "BTG Pactual / Enforce (incorporação)",
+      "construtora_fonte": "Marco (2026-12-17)",
+      "tabela_fonte_vigencia": "Marco (2026-12-17): seguir com a tabela de novembro/2026 como está"
     },
     {
       "id": "pura",
@@ -610,7 +612,6 @@
         }
       ],
       "avisos": [
-        "Tabela com 1 mês: confirmar vigência",
         "Produto de morar, sem finalidade de investimento",
         "Book marca o projeto como pré-lançamento sujeito a alterações; sem data de entrega no book",
         "Alma (Fase II, tabela nov/26, habite-se previsto 30/07/2027): lida em parte (andares 1 a 4); Essência e Cor mantêm habite-se previsto mar/2027"
@@ -629,7 +630,10 @@
           "entrega": "30/07/2027",
           "detalhe": "habite-se previsto"
         }
-      ]
+      ],
+      "construtora": "BTG Pactual / Enforce (incorporação)",
+      "construtora_fonte": "Marco (2026-12-17)",
+      "tabela_fonte_vigencia": "Marco (2026-12-17): seguir com a tabela de novembro/2026 como está"
     },
     {
       "id": "latitud",

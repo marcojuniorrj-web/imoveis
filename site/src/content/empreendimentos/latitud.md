@@ -1,6 +1,7 @@
 ---
 {
   "nome": "Latitud",
+  "construtora": "Cyrela (RJZ Cyrela)",
   "grupo": "barra",
   "bairro": "Barra da Tijuca",
   "tipologias": [

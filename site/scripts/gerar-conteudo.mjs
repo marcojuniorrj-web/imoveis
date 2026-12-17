@@ -48,7 +48,7 @@ for (const e of br.empreendimentos) {
   itens.push({
     slug: e.id,
     fm: {
-      nome: e.nome, grupo, bairro: sep.bairro, endereco: sep.endereco,
+      nome: e.nome, construtora: e.construtora ?? undefined, grupo, bairro: sep.bairro, endereco: sep.endereco,
       tipologias: e.tipologias.map((t) => ({
         nome: t.tipologia, quartos: String(t.quartos).toLowerCase(), area_m2: num(t.area_m2),
         a_partir_de: num(t.a_partir_de_brl), brl_por_m2: num(t.brl_por_m2),

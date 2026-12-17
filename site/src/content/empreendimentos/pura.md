@@ -1,6 +1,7 @@
 ---
 {
   "nome": "Pura (Essência e Cor)",
+  "construtora": "BTG Pactual / Enforce (incorporação)",
   "grupo": "barra-olimpica",
   "bairro": "Barra Olímpica",
   "endereco": "Rua Escritor Rodrigo Melo Franco, 830",
@@ -61,7 +62,6 @@
   "fonte": "Pura - Tabela de Vendas - Padrao - Novembro 2026 (1hmEwySEGgoXBQJRqAVMNLu_RzIE2C8uA) + Pura_Tabela Padrão.pdf Alma (1WSs4vMJABIYxrDImmOtQYHj1kCzfNv4o)",
   "atualizado_em": "novembro/2026 (1 mês)",
   "avisos": [
-    "Tabela com 1 mês: confirmar vigência",
     "Produto de morar, sem finalidade de investimento",
     "Book marca o projeto como pré-lançamento sujeito a alterações; sem data de entrega no book",
     "Alma (Fase II, tabela nov/26, habite-se previsto 30/07/2027): lida em parte (andares 1 a 4); Essência e Cor mantêm habite-se previsto mar/2027"
