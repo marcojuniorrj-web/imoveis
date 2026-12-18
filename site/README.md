@@ -24,7 +24,7 @@ Enquanto `PUBLIC_PUBLICAR` não for `true`, o site inteiro sai com `noindex`, `r
 - Anúncios: use sempre `utm_source`, `utm_medium=cpc` e `utm_campaign` nos links (Google com auto-tagging já manda gclid).
 
 ## Antes de ir ao ar (pendências)
-1. Turnstile: criar o widget no painel Cloudflare para corretormarcojunior.com.br; sitekey em `PUBLIC_TURNSTILE_SITEKEY` (`.env`) e `wrangler secret put TURNSTILE_SECRET`. **Sem o segredo, `/api/lead` responde 503** (de propósito). Na sua máquina, `.dev.vars` com `TURNSTILE_OPCIONAL=1`.
+1. Turnstile: widget criado (sitekey já no `.env`). Falta `wrangler secret put TURNSTILE_SECRET`. **Sem o segredo, `/api/lead` responde 503** (de propósito). Na sua máquina, `.dev.vars` com `TURNSTILE_OPCIONAL=1`.
 2. CRM: no repo xaveco-crm, aplicar a migração 0022 e rodar `node scripts/criar-token-entrada.mjs --empresa "Equipe MJ" --nome "Site corretormarcojunior" --origem site`; gravar o token com `wrangler secret put CRM_TOKEN`. `CRM_URL` já aponta para `https://app.xavecocrm.com.br`.
 3. Domínio: `routes` em `wrangler.jsonc` liga `corretormarcojunior.com.br` e `www` ao Worker no deploy. A zona precisa estar na mesma conta Cloudflare (se o domínio está em outro provedor, trocar os nameservers no Registro.br primeiro). www redireciona para o domínio principal.
 4. Conferir os números de cada empreendimento, bairro, entrega e textos "Bizu do corretor" (`rascunho: false` só depois).
