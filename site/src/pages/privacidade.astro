@@ -1,0 +1,24 @@
+---
+import Base from '../layouts/Base.astro';
+const email = import.meta.env.PUBLIC_EMAIL;
+---
+<Base titulo="Política de privacidade | Marco Junior" noindex>
+  <div class="wrap">
+    <h1>Política de privacidade</h1>
+    <div class="aviso">Texto-base. Revisar com assessoria jurídica antes de publicar.</div>
+    <h2>Quais dados coletamos</h2>
+    <p>Nome, celular e o tipo de interesse informados no formulário, além da página de onde o formulário foi enviado.</p>
+    <h2>Para quê</h2>
+    <p>Retornar o contato sobre o assunto solicitado, por WhatsApp ou telefone.</p>
+    <h2>Base legal</h2>
+    <p>Consentimento, dado ao marcar a caixa no formulário.</p>
+    <h2>Com quem compartilhamos</h2>
+    <p>Os dados ficam no sistema de atendimento do corretor (CRM). Não são vendidos nem compartilhados com terceiros para publicidade.</p>
+    <h2>Seus direitos</h2>
+    <p>Você pode pedir acesso, correção ou exclusão dos seus dados a qualquer momento pelo WhatsApp, pelo formulário de contato{email && <> ou pelo e-mail <a href={`mailto:${email}`}>{email}</a></>}.</p>
+    <h2>Métricas</h2>
+    <p>O site usa estatísticas sem cookies.</p>
+    <h2>Origem da visita</h2>
+    <p>Para saber quais anúncios e canais funcionam, o site guarda no seu navegador, por até 90 dias, de onde veio a sua visita (por exemplo: o nome da campanha, o identificador do clique no anúncio ou o site que trouxe você). Esse registro não tem nome nem telefone e só é enviado ao CRM junto com o formulário ou quando você clica no botão do WhatsApp. No clique do WhatsApp, a mensagem pronta leva um código curto (ref.) que liga a conversa a essa origem.</p>
+  </div>
+</Base>

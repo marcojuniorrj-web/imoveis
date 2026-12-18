@@ -1,0 +1,49 @@
+:root { --azul: #022B3A; --dourado: #BFA58A; --branco: #fff; --cinza: #5b6b73; --linha: #e3e7e9; --fundo: #f7f8f8; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; color: #1c2a31; line-height: 1.6; background: var(--branco); }
+h1, h2, h3 { font-family: Georgia, 'Times New Roman', serif; color: var(--azul); line-height: 1.2; }
+h1 { font-size: clamp(1.8rem, 5vw, 2.8rem); margin: 0 0 .5rem; }
+h2 { font-size: clamp(1.35rem, 3.5vw, 1.9rem); margin: 2rem 0 .75rem; }
+a { color: var(--azul); }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 1.1rem; }
+.btn { display: inline-block; background: var(--azul); color: var(--branco); padding: .75rem 1.25rem; border-radius: 6px; text-decoration: none; border: 0; font-size: 1rem; cursor: pointer; }
+.btn.ouro { background: var(--dourado); color: var(--azul); }
+.btn.zap { background: #1f8f4e; }
+header.topo { background: var(--azul); color: var(--branco); }
+header.topo .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-top: .8rem; padding-bottom: .8rem; flex-wrap: wrap; }
+header.topo a { color: var(--branco); text-decoration: none; }
+header.topo .marca { font-family: Georgia, serif; font-size: 1.15rem; color: var(--dourado); }
+header.topo nav { display: flex; gap: 1rem; flex-wrap: wrap; font-size: .95rem; }
+footer.rodape { background: var(--azul); color: #cfd8dc; margin-top: 3rem; padding: 2rem 0 5rem; font-size: .9rem; }
+footer.rodape a { color: var(--dourado); }
+.hero { background: var(--azul); color: var(--branco); padding: 3rem 0; }
+.hero h1 { color: var(--branco); }
+.hero p { max-width: 640px; color: #dbe4e8; }
+.chips { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0; }
+.chip { border: 1px solid var(--azul); border-radius: 999px; padding: .3rem .9rem; background: var(--branco); color: var(--azul); cursor: pointer; font-size: .9rem; }
+.chip[aria-pressed="true"] { background: var(--azul); color: var(--branco); }
+.grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1rem; }
+.card { border: 1px solid var(--linha); border-radius: 8px; padding: 1rem; background: var(--branco); }
+.card h3 { margin: 0 0 .25rem; font-size: 1.1rem; }
+.card .meta { color: var(--cinza); font-size: .88rem; }
+.card .preco { font-weight: 600; color: var(--azul); margin-top: .5rem; }
+.tag { display: inline-block; font-size: .72rem; padding: .1rem .5rem; border-radius: 4px; background: var(--fundo); border: 1px solid var(--linha); margin-right: .25rem; }
+.tag.inv { background: #fbf6ee; border-color: var(--dourado); }
+.aviso { background: #fff8e5; border: 1px solid #ecd48a; padding: .75rem 1rem; border-radius: 6px; font-size: .9rem; margin: 1rem 0; }
+.rascunho-banner { background: #b3261e; color: #fff; text-align: center; padding: .4rem; font-size: .85rem; }
+table.dados { width: 100%; border-collapse: collapse; font-size: .92rem; }
+table.dados th { background: var(--azul); color: var(--branco); text-align: left; padding: .5rem; font-weight: 600; }
+table.dados td { padding: .5rem; border-bottom: 1px solid var(--linha); }
+table.dados tr.atual td { background: #fbf6ee; font-weight: 600; }
+.tabela-rolavel { overflow-x: auto; }
+.fonte { color: var(--cinza); font-size: .8rem; }
+form.lead { background: var(--fundo); border: 1px solid var(--linha); border-radius: 8px; padding: 1.25rem; display: grid; gap: .75rem; max-width: 520px; }
+form.lead label { display: grid; gap: .25rem; font-size: .92rem; }
+form.lead input, form.lead select { padding: .65rem; border: 1px solid #b9c3c8; border-radius: 6px; font-size: 1rem; }
+form.lead .hp { position: absolute; left: -9999px; }
+.zap-fixo { position: fixed; right: 1rem; bottom: 1rem; z-index: 20; box-shadow: 0 4px 14px rgba(0,0,0,.25); }
+.quadro { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: .75rem; margin: 1rem 0; }
+.quadro div { border: 1px solid var(--linha); border-radius: 6px; padding: .6rem .8rem; }
+.quadro b { display: block; color: var(--azul); font-size: 1.05rem; }
+.hidden { display: none !important; }

@@ -1,0 +1,32 @@
+---
+import { type Emp, brl, num1, comparativo, entregaDe, GRUPOS } from '../lib/empreendimentos';
+interface Props { todos: Emp[]; atual?: Emp; grupo?: keyof typeof GRUPOS; faixa: 'compactas' | '2q' }
+const { todos, atual, grupo, faixa } = Astro.props;
+const base = atual ?? todos.find((e) => e.data.grupo === grupo)!;
+const { linhas, temM2 } = comparativo(todos, base, faixa);
+const rotulo = faixa === 'compactas' ? 'studio / 1 quarto / flat' : '2 quartos';
+---
+{linhas.length >= 2 && (
+  <section>
+    <h2>Comparativo da região · {GRUPOS[base.data.grupo]} · {rotulo}</h2>
+    <div class="tabela-rolavel">
+      <table class="dados">
+        <thead><tr><th>Empreendimento</th><th>Tipologia</th><th>A partir de</th>{temM2 && <th>m²</th>}{temM2 && <th>R$/m²</th>}<th>Entrega</th><th>Tabela</th></tr></thead>
+        <tbody>
+          {linhas.map(({ e, t }) => (
+            <tr class={atual && e.id === atual.id ? 'atual' : ''}>
+              <td><a href={`/lancamentos/${e.id}`}>{e.data.nome}</a></td>
+              <td>{t.nome}</td>
+              <td>{brl(t.a_partir_de)}</td>
+              {temM2 && <td>{num1(t.area_m2)}</td>}
+              {temM2 && <td>{brl(t.brl_por_m2)}</td>}
+              <td>{entregaDe(e, t) ?? '—'}{t.fase && <small> ({t.fase})</small>}</td>
+              <td>{e.data.atualizado_em}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p class="fonte">Ordenado por {temM2 ? 'R$/m²' : 'preço'}, do menor para o maior. Valores de tabela das incorporadoras na data indicada, sujeitos a alteração. {!temM2 && 'Sem metragem disponível para calcular R$/m².'} Rentabilidade: estimativa, não garantia — <a href="/investir/metodologia">como estimamos</a>.</p>
+  </section>
+)}

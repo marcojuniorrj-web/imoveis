@@ -1,0 +1,22 @@
+---
+interface Props { mensagem?: string; fixo?: boolean; texto?: string }
+const { mensagem = 'Olá, Marco! Vim pelo seu site e quero saber mais sobre lançamentos.', fixo = true, texto = 'WhatsApp' } = Astro.props;
+const fone = (import.meta.env.PUBLIC_WHATSAPP ?? '').replace(/\D/g, '');
+const href = fone ? `https://wa.me/${fone}?text=${encodeURIComponent(mensagem)}` : '/contato';
+---
+<a class:list={['btn', 'zap', fixo && 'zap-fixo']} href={href} rel="noopener" data-zap={fone ? mensagem : undefined}>{texto}</a>
+<script>
+  // Clique no WhatsApp: põe um código ref. na mensagem e avisa o CRM (canal, campanha e página; sem dado pessoal).
+  // O corretor digita o código ao cadastrar o cliente e o lead herda a origem do clique.
+  import { origemGuardada, novoRef } from '../lib/origem';
+  document.querySelectorAll<HTMLAnchorElement>('a[data-zap]').forEach((a) => {
+    a.addEventListener('click', () => {
+      const ref = novoRef();
+      const url = new URL(a.href);
+      url.searchParams.set('text', `${a.dataset.zap} (ref. ${ref})`);
+      a.href = url.toString();
+      const corpo = JSON.stringify({ ref, pagina: location.pathname, ...origemGuardada() });
+      try { navigator.sendBeacon('/api/clique', new Blob([corpo], { type: 'application/json' })); } catch { /* não atrapalha o clique */ }
+    });
+  });
+</script>

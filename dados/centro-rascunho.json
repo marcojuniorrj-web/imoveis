@@ -1,0 +1,317 @@
+{
+ "status": "RASCUNHO — conferir antes de publicar",
+ "grupo": "Centro",
+ "incorporadora": "Cury",
+ "fonte": "Imagem de divulgação 'Empreendimentos Cury – Porto Maravilha · Centro · São Cristóvão', dez/2026 (enviada pelo Marco)",
+ "regra": "Preços 'a partir de' vêm só da imagem de divulgação. Tabela de descontos interna NÃO é fonte de preço. Sem m² nem R$/m² até haver tabela de venda por unidade.",
+ "empreendimentos": [
+  {
+   "id": "heitor-dos-prazeres-pierrot",
+   "nome": "Heitor dos Prazeres – Condomínio Pierrot",
+   "grupo": "Centro",
+   "bairro": "Porto Maravilha",
+   "endereco": "Rua General Luís Mendes de Morais, 355",
+   "entrega": "08/2027",
+   "tabela_validade": "dezembro/2026 (a confirmar)",
+   "tipologias": [
+    {
+     "tipologia": "2 quartos sem vaga",
+     "quartos": "2q",
+     "a_partir_de_brl": 394000,
+     "finalidade": "ambos"
+    },
+    {
+     "tipologia": "2 quartos suíte com vaga",
+     "quartos": "2q",
+     "a_partir_de_brl": 538000,
+     "finalidade": "ambos"
+    }
+   ],
+   "avisos": [
+    "Tabela de descontos traz entrega abr/2027",
+    "Sem área (m²) no material de divulgação"
+   ]
+  },
+  {
+   "id": "ciata-residencial",
+   "nome": "Ciata Residencial",
+   "grupo": "Centro",
+   "bairro": "Porto Maravilha",
+   "endereco": "Av. Cidade de Lima, 340",
+   "entrega": "01/2028",
+   "tabela_validade": "dezembro/2026 (a confirmar)",
+   "tipologias": [
+    {
+     "tipologia": "Studio",
+     "quartos": "studio",
+     "a_partir_de_brl": 312000,
+     "finalidade": "investir"
+    }
+   ],
+   "avisos": [
+    "Sem área (m²) no material de divulgação"
+   ]
+  },
+  {
+   "id": "arcos-do-porto",
+   "nome": "Arcos do Porto",
+   "grupo": "Centro",
+   "bairro": "Porto Maravilha",
+   "endereco": "Rua Cordeiro da Graça, 364",
+   "entrega": "02/2028",
+   "tabela_validade": "dezembro/2026 (a confirmar)",
+   "tipologias": [
+    {
+     "tipologia": "Studio",
+     "quartos": "studio",
+     "a_partir_de_brl": 327000,
+     "finalidade": "investir"
+    },
+    {
+     "tipologia": "1 quarto",
+     "quartos": "1q",
+     "a_partir_de_brl": 342000,
+     "finalidade": "investir"
+    }
+   ],
+   "avisos": [
+    "Sem área (m²) no material de divulgação"
+   ]
+  },
+  {
+   "id": "residencial-cartola-1",
+   "nome": "Residencial Cartola 1",
+   "grupo": "Centro",
+   "bairro": "São Cristóvão",
+   "endereco": "Rua Francisco Eugênio, 371",
+   "entrega": "08/2028",
+   "tabela_validade": "dezembro/2026 (a confirmar)",
+   "tipologias": [
+    {
+     "tipologia": "1 quarto",
+     "quartos": "1q",
+     "a_partir_de_brl": 297000,
+     "finalidade": "investir"
+    },
+    {
+     "tipologia": "2 quartos simples",
+     "quartos": "2q",
+     "a_partir_de_brl": 329000,
+     "finalidade": "ambos"
+    },
+    {
+     "tipologia": "2 quartos com vaga",
+     "quartos": "2q",
+     "a_partir_de_brl": 372000,
+     "finalidade": "ambos"
+    },
+    {
+     "tipologia": "2 quartos suíte com vaga",
+     "quartos": "2q",
+     "a_partir_de_brl": 509000,
+     "finalidade": "ambos"
+    }
+   ],
+   "avisos": [
+    "Sem área (m²) no material de divulgação"
+   ]
+  },
+  {
+   "id": "farol-da-guanabara",
+   "nome": "Farol da Guanabara",
+   "grupo": "Centro",
+   "bairro": "Porto Maravilha",
+   "endereco": "Rua Cordeiro da Graça, 25",
+   "entrega": "12/2028",
+   "tabela_validade": "dezembro/2026 (a confirmar)",
+   "tipologias": [
+    {
+     "tipologia": "Studio",
+     "quartos": "studio",
+     "a_partir_de_brl": 394000,
+     "finalidade": "investir"
+    },
+    {
+     "tipologia": "3 quartos suíte",
+     "quartos": "3q",
+     "a_partir_de_brl": 859000,
+     "finalidade": "morar"
+    }
+   ],
+   "avisos": [
+    "Tabela de descontos traz jul/2029 para parte das unidades",
+    "Sem área (m²) no material de divulgação"
+   ]
+  },
+  {
+   "id": "luzes-do-rio-candeeiro",
+   "nome": "Luzes do Rio – Candeeiro",
+   "grupo": "Centro",
+   "bairro": "São Cristóvão",
+   "endereco": "Rua Benedito Otoni, 29",
+   "entrega": "01/2029",
+   "tabela_validade": "dezembro/2026 (a confirmar)",
+   "tipologias": [
+    {
+     "tipologia": "1 quarto",
+     "quartos": "1q",
+     "a_partir_de_brl": 317000,
+     "finalidade": "investir"
+    }
+   ],
+   "avisos": [
+    "Sem área (m²) no material de divulgação"
+   ]
+  },
+  {
+   "id": "residencial-cartola-2",
+   "nome": "Residencial Cartola 2",
+   "grupo": "Centro",
+   "bairro": "São Cristóvão",
+   "endereco": "Rua Francisco Eugênio, 371",
+   "entrega": "04/2029",
+   "tabela_validade": "dezembro/2026 (a confirmar)",
+   "tipologias": [
+    {
+     "tipologia": "1 quarto",
+     "quartos": "1q",
+     "a_partir_de_brl": 296000,
+     "finalidade": "investir"
+    },
+    {
+     "tipologia": "2 quartos",
+     "quartos": "2q",
+     "a_partir_de_brl": 329000,
+     "finalidade": "ambos"
+    },
+    {
+     "tipologia": "2 quartos suíte com vaga",
+     "quartos": "2q",
+     "a_partir_de_brl": 463000,
+     "finalidade": "ambos"
+    }
+   ],
+   "avisos": [
+    "Sem área (m²) no material de divulgação"
+   ]
+  },
+  {
+   "id": "pixinguinha-carinhoso",
+   "nome": "Pixinguinha – Carinhoso",
+   "grupo": "Centro",
+   "bairro": "Porto Maravilha",
+   "endereco": "Rua General Luís Mendes de Morais, 255",
+   "entrega": "05/2029",
+   "tabela_validade": "dezembro/2026 (a confirmar)",
+   "tipologias": [
+    {
+     "tipologia": "1 quarto",
+     "quartos": "1q",
+     "a_partir_de_brl": 343000,
+     "finalidade": "investir"
+    },
+    {
+     "tipologia": "2 quartos suíte com vaga",
+     "quartos": "2q",
+     "a_partir_de_brl": 545000,
+     "finalidade": "ambos"
+    },
+    {
+     "tipologia": "3 quartos suíte com vaga",
+     "quartos": "3q",
+     "a_partir_de_brl": 655000,
+     "finalidade": "morar"
+    }
+   ],
+   "avisos": [
+    "Tabela de descontos traz jul/2029",
+    "Sem área (m²) no material de divulgação"
+   ]
+  },
+  {
+   "id": "luzes-do-rio-lamparina",
+   "nome": "Luzes do Rio – Lamparina",
+   "grupo": "Centro",
+   "bairro": "São Cristóvão",
+   "endereco": "Rua Benedito Otoni, 29",
+   "entrega": "05/2029",
+   "tabela_validade": "dezembro/2026 (a confirmar)",
+   "tipologias": [
+    {
+     "tipologia": "1 quarto",
+     "quartos": "1q",
+     "a_partir_de_brl": 312000,
+     "finalidade": "investir"
+    },
+    {
+     "tipologia": "2 quartos",
+     "quartos": "2q",
+     "a_partir_de_brl": 349000,
+     "finalidade": "ambos"
+    },
+    {
+     "tipologia": "2 quartos suíte com vaga",
+     "quartos": "2q",
+     "a_partir_de_brl": 491000,
+     "finalidade": "ambos"
+    }
+   ],
+   "avisos": [
+    "Tabela de descontos traz nov/2029",
+    "Sem área (m²) no material de divulgação"
+   ]
+  },
+  {
+   "id": "pixinguinha-rosa",
+   "nome": "Pixinguinha – Rosa",
+   "grupo": "Centro",
+   "bairro": "Porto Maravilha",
+   "endereco": "Rua General Luís Mendes de Morais, 305",
+   "entrega": "09/2029",
+   "tabela_validade": "dezembro/2026 (a confirmar)",
+   "tipologias": [
+    {
+     "tipologia": "2 quartos sem suíte, sem vaga",
+     "quartos": "2q",
+     "a_partir_de_brl": 363000,
+     "finalidade": "ambos"
+    }
+   ],
+   "avisos": [
+    "Sem área (m²) no material de divulgação"
+   ]
+  },
+  {
+   "id": "saudosa-praca-onze",
+   "nome": "Saudosa Praça Onze",
+   "grupo": "Centro",
+   "bairro": "Cidade Nova (Centro)",
+   "endereco": "Rua Benedito Hipólito, 160",
+   "entrega": "07/2029",
+   "tabela_validade": "dezembro/2026 (a confirmar)",
+   "tipologias": [
+    {
+     "tipologia": "Studio e 1 quarto",
+     "quartos": "1q",
+     "a_partir_de_brl": 295000,
+     "finalidade": "investir"
+    },
+    {
+     "tipologia": "2 quartos simples",
+     "quartos": "2q",
+     "a_partir_de_brl": 345000,
+     "finalidade": "ambos"
+    },
+    {
+     "tipologia": "2 quartos com suíte",
+     "quartos": "2q",
+     "a_partir_de_brl": 460000,
+     "finalidade": "ambos"
+    }
+   ],
+   "avisos": [
+    "Sem área (m²) no material de divulgação"
+   ]
+  }
+ ]
+}

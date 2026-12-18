@@ -1,0 +1,14 @@
+---
+import Base from '../layouts/Base.astro';
+import LeadForm from '../components/LeadForm.astro';
+import WhatsApp from '../components/WhatsApp.astro';
+const email = import.meta.env.PUBLIC_EMAIL;
+---
+<Base titulo="Contato | Marco Junior" descricao="Fale com o Marco Junior sobre lançamentos para morar ou investir no Rio.">
+  <div class="wrap">
+    <h1>Fale comigo</h1>
+    <p><WhatsApp fixo={false} texto="Chamar no WhatsApp" /></p>
+    {email && <p>Ou escreva para <a href={`mailto:${email}`}>{email}</a>.</p>}
+    <LeadForm />
+  </div>
+</Base>

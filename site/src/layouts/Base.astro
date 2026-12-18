@@ -1,0 +1,39 @@
+---
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import WhatsApp from '../components/WhatsApp.astro';
+
+interface Props { titulo: string; descricao?: string; noindex?: boolean; rascunho?: boolean; jsonld?: object[]; }
+const { titulo, descricao = 'Lançamentos para morar e para investir na Barra, na Barra Olímpica, no Recreio, na Zona Sul e no Centro do Rio, com quem acompanha esse mercado há 15 anos.', noindex = false, rascunho = false, jsonld = [] } = Astro.props;
+const publicado = import.meta.env.PUBLIC_PUBLICAR === 'true';
+const url = new URL(Astro.url.pathname, Astro.site).href;
+---
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{titulo}</title>
+    <meta name="description" content={descricao} />
+    <link rel="canonical" href={url} />
+    {(!publicado || noindex || rascunho) && <meta name="robots" content="noindex, nofollow" />}
+    <meta property="og:title" content={titulo} />
+    <meta property="og:description" content={descricao} />
+    <meta property="og:url" content={url} />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#022B3A" />
+    {jsonld.map((j) => <script type="application/ld+json" set:html={JSON.stringify(j)} />)}
+  </head>
+  <body>
+    {(rascunho || !publicado) && <div class="rascunho-banner">RASCUNHO — dados não conferidos, página fora do Google</div>}
+    <Header />
+    <main><slot /></main>
+    <Footer />
+    <WhatsApp />
+    <script>
+      import { registrarVisita } from '../lib/origem';
+      registrarVisita();
+    </script>
+  </body>
+</html>
