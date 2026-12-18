@@ -33,13 +33,42 @@ export function validarLead(campos: Record<string, unknown>): Resultado {
   return { ok: true, lead: { nome, telefone, interesse, pagina } };
 }
 
+// De onde veio o visitante (preenchido no navegador por src/lib/origem.ts). Só campos conhecidos, curtos e sem espaço estranho.
+export const CAMPOS_ORIGEM = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'gclid', 'gbraid', 'wbraid', 'fbclid', 'ttclid', 'referencia', 'entrada'] as const;
+export type Origem = Partial<Record<(typeof CAMPOS_ORIGEM)[number], string>>;
+
+export function origemSegura(campos: Record<string, unknown>): Origem {
+  const o: Origem = {};
+  for (const c of CAMPOS_ORIGEM) {
+    const v = typeof campos[c] === 'string' ? (campos[c] as string).trim().slice(0, 200) : '';
+    if (!v || /[\u0000-\u001f<>]/.test(v)) continue;
+    if (c === 'referencia' && !/^[a-z0-9.-]{1,120}$/i.test(v)) continue;
+    if (c === 'entrada' && !v.startsWith('/')) continue;
+    o[c] = v;
+  }
+  return o;
+}
+
+export const REF_VALIDO = /^[A-HJ-NP-Z2-9]{5}$/;
+
+/** Clique no WhatsApp: só o código ref., a página e a origem. Nome/telefone, se vierem, são descartados. */
+export function validarClique(campos: Record<string, unknown>): { ok: true; clique: Origem & { ref: string; pagina: string } } | { ok: false; motivo: string } {
+  const ref = typeof campos.ref === 'string' ? campos.ref : '';
+  if (!REF_VALIDO.test(ref)) return { ok: false, motivo: 'ref' };
+  const pagina = typeof campos.pagina === 'string' ? campos.pagina.slice(0, 200) : '';
+  if (pagina && !pagina.startsWith('/')) return { ok: false, motivo: 'pagina' };
+  return { ok: true, clique: { ...origemSegura(campos), ref, pagina } };
+}
+
 /** Corpo enviado ao webhook do xaveco-crm (contrato existente: nome, telefone, interesse, campanha, consentimento). */
-export function corpoCRM(l: LeadEntrada, agoraISO: string) {
+export function corpoCRM(l: LeadEntrada, agoraISO: string, origem: Origem = {}) {
   return {
     nome: l.nome,
     telefone: l.telefone,
     interesse: l.pagina ? `${l.interesse} — Página: ${l.pagina}` : l.interesse,
-    campanha: 'site',
+    pagina: l.pagina,
+    // Sem utm_campaign o CRM usa o nome do endereço de entrada ("Site corretormarcojunior"). O canal é calculado no CRM.
+    ...origem,
     consentimento: `formulário do site, aceito em ${agoraISO}, texto v1`,
   };
 }

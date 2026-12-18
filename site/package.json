@@ -8,7 +8,7 @@
     "dev": "npm run gerar && astro dev",
     "build": "npm run gerar && astro build",
     "preview": "astro preview",
-    "test": "node --test worker/validar.test.ts worker/limite.test.ts"
+    "test": "node --test worker/validar.test.ts worker/limite.test.ts src/lib/origem.test.ts"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.8",

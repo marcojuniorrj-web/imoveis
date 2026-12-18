@@ -1,4 +1,4 @@
-import { validarLead, corpoCRM } from './validar.ts';
+import { validarLead, corpoCRM, origemSegura, validarClique } from './validar.ts';
 import { dentroDoLimite, type Limitador } from './limite.ts';
 
 interface Env {
@@ -8,6 +8,8 @@ interface Env {
   TURNSTILE_SECRET: string;   // segredo
   ALLOWED_ORIGIN: string;     // var: https://corretormarcojunior.com.br
   LEAD_LIMITER?: Limitador;   // binding de rate limiting (wrangler.jsonc)
+  CLIQUE_LIMITER?: Limitador; // idem, para os cliques no WhatsApp
+  TURNSTILE_OPCIONAL?: string; // "1" só em desenvolvimento local (.dev.vars): sem segredo, não checa
 }
 
 const json = (corpo: unknown, status = 200) =>
@@ -45,6 +47,8 @@ async function tratarLead(req: Request, env: Env): Promise<Response> {
     return v.motivo === 'honeypot' ? json({ ok: true }) : json({ erro: v.motivo }, 400);
   }
 
+  // Antirrobô obrigatório em produção: sem o segredo gravado, recusa em vez de deixar passar.
+  if (!env.TURNSTILE_SECRET && env.TURNSTILE_OPCIONAL !== '1') return json({ erro: 'configuracao' }, 503);
   if (env.TURNSTILE_SECRET) {
     const token = String(campos['cf-turnstile-response'] ?? '');
     if (!token || !(await turnstileOk(token, env.TURNSTILE_SECRET, req.headers.get('cf-connecting-ip')))) {
@@ -57,7 +61,7 @@ async function tratarLead(req: Request, env: Env): Promise<Response> {
     r = await fetch(`${env.CRM_URL}/api/entrada/webhook/${env.CRM_TOKEN}`, {
       method: 'POST',
       headers: { 'content-type': 'application/json' },
-      body: JSON.stringify(corpoCRM(v.lead, new Date().toISOString())),
+      body: JSON.stringify(corpoCRM(v.lead, new Date().toISOString(), origemSegura(campos))),
     });
   } catch {
     return json({ erro: 'crm' }, 502); // CRM fora do ar ou CRM_URL inválida
@@ -67,10 +71,36 @@ async function tratarLead(req: Request, env: Env): Promise<Response> {
   return json({ ok: true });
 }
 
+// Clique no botão do WhatsApp (navigator.sendBeacon). Repassa ao CRM só ref., página e origem da visita.
+async function tratarClique(req: Request, env: Env): Promise<Response> {
+  if (req.method !== 'POST') return json({ erro: 'método' }, 405);
+  if (req.headers.get('origin') !== env.ALLOWED_ORIGIN) return json({ erro: 'origem' }, 403);
+  if (!(await dentroDoLimite(env.CLIQUE_LIMITER, req.headers.get('cf-connecting-ip')))) return json({ erro: 'muitas-tentativas' }, 429);
+  const texto = await req.text();
+  if (texto.length > 4000) return json({ erro: 'corpo' }, 413);
+  let campos: Record<string, unknown>;
+  try { campos = JSON.parse(texto); } catch { return json({ erro: 'corpo' }, 400); }
+  const v = validarClique(campos ?? {});
+  if (!v.ok) return json({ erro: v.motivo }, 400);
+  try {
+    const r = await fetch(`${env.CRM_URL}/api/entrada/clique/${env.CRM_TOKEN}`, {
+      method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(v.clique),
+    });
+    if (!r.ok) return json({ erro: 'crm' }, 502);
+  } catch { return json({ erro: 'crm' }, 502); }
+  return new Response(null, { status: 204 });
+}
+
 export default {
   async fetch(req: Request, env: Env): Promise<Response> {
     const url = new URL(req.url);
+    // Um endereço só: www vai para o domínio principal (o formulário só aceita a origem principal).
+    if (url.hostname.startsWith('www.')) {
+      url.hostname = url.hostname.slice(4);
+      return Response.redirect(url.toString(), 301);
+    }
     if (url.pathname === '/api/lead') return tratarLead(req, env);
+    if (url.pathname === '/api/clique') return tratarClique(req, env);
     return env.ASSETS.fetch(req);
   },
 };

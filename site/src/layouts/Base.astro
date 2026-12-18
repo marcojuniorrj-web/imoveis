@@ -31,5 +31,9 @@ const url = new URL(Astro.url.pathname, Astro.site).href;
     <main><slot /></main>
     <Footer />
     <WhatsApp />
+    <script>
+      import { registrarVisita } from '../lib/origem';
+      registrarVisita();
+    </script>
   </body>
 </html>
