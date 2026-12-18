@@ -1,12 +1,13 @@
 ---
 import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
+import { visiveis } from '../../lib/publicacao';
 import EmpCard from '../../components/EmpCard.astro';
 import LeadForm from '../../components/LeadForm.astro';
 
 export async function getStaticPaths() {
-  const bairros = await getCollection('bairros');
-  const emps = await getCollection('empreendimentos');
+  const bairros = visiveis(await getCollection('bairros'));
+  const emps = visiveis(await getCollection('empreendimentos'));
   return bairros.map((b) => ({ params: { slug: b.id }, props: { b, emps: emps.filter((e) => e.data.grupo === b.data.grupo) } }));
 }
 const { b, emps } = Astro.props;

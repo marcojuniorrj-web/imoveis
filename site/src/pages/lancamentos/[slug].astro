@@ -5,9 +5,10 @@ import LeadForm from '../../components/LeadForm.astro';
 import WhatsApp from '../../components/WhatsApp.astro';
 import Comparativo from '../../components/Comparativo.astro';
 import { GRUPOS, brl, num1, menorPreco, serveParaInvestir, finalidades, entregaResumo } from '../../lib/empreendimentos';
+import { visiveis } from '../../lib/publicacao';
 
 export async function getStaticPaths() {
-  const todos = await getCollection('empreendimentos');
+  const todos = visiveis(await getCollection('empreendimentos'));
   return todos.map((e) => ({ params: { slug: e.id }, props: { e, todos } }));
 }
 const { e, todos } = Astro.props;

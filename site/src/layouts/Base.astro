@@ -26,7 +26,7 @@ const url = new URL(Astro.url.pathname, Astro.site).href;
     {jsonld.map((j) => <script type="application/ld+json" set:html={JSON.stringify(j)} />)}
   </head>
   <body>
-    {(rascunho || !publicado) && <div class="rascunho-banner">RASCUNHO — dados não conferidos, página fora do Google</div>}
+    {rascunho && <div class="rascunho-banner">RASCUNHO — dados não conferidos, página fora do Google</div>}
     <Header />
     <main><slot /></main>
     <Footer />

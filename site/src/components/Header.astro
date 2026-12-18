@@ -1,10 +1,18 @@
+---
+import { getCollection } from 'astro:content';
+import { visiveis } from '../lib/publicacao';
+import { serveParaInvestir } from '../lib/empreendimentos';
+const emps = visiveis(await getCollection('empreendimentos'));
+const temInvestir = emps.some(serveParaInvestir);
+const temGuia = visiveis(await getCollection('guia')).length > 0;
+---
 <header class="topo">
   <div class="wrap">
     <a class="marca" href="/">Marco Junior</a>
     <nav aria-label="Principal">
-      <a href="/lancamentos">Lançamentos</a>
-      <a href="/investir">Investir</a>
-      <a href="/guia">Guia</a>
+      {emps.length > 0 && <a href="/lancamentos">Lançamentos</a>}
+      {temInvestir && <a href="/investir">Investir</a>}
+      {temGuia && <a href="/guia">Guia</a>}
       <a href="/sobre">Sobre</a>
       <a href="/contato">Contato</a>
     </nav>

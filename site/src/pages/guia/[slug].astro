@@ -1,10 +1,11 @@
 ---
 import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
+import { visiveis } from '../../lib/publicacao';
 import LeadForm from '../../components/LeadForm.astro';
 
 export async function getStaticPaths() {
-  return (await getCollection('guia')).map((a) => ({ params: { slug: a.id }, props: { a } }));
+  return visiveis(await getCollection('guia')).map((a) => ({ params: { slug: a.id }, props: { a } }));
 }
 const { a } = Astro.props;
 const { Content } = await render(a);

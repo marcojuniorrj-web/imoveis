@@ -3,7 +3,9 @@ import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import EmpCard from '../../components/EmpCard.astro';
 import { GRUPOS } from '../../lib/empreendimentos';
-const todos = (await getCollection('empreendimentos')).sort((a, b) => a.data.nome.localeCompare(b.data.nome, 'pt-BR'));
+import { visiveis, soConferidos } from '../../lib/publicacao';
+const todos = visiveis(await getCollection('empreendimentos')).sort((a, b) => a.data.nome.localeCompare(b.data.nome, 'pt-BR'));
+if (soConferidos && todos.length === 0) return Astro.redirect('/');
 ---
 <Base titulo="Lançamentos no Rio: Barra, Barra Olímpica, Recreio, Zona Sul e Centro | Marco Junior" descricao="Lista de lançamentos com preço a partir de, entrega e tipologias, para morar ou investir." rascunho>
   <div class="wrap">
