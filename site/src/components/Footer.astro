@@ -1,11 +1,15 @@
 ---
 const creci = import.meta.env.PUBLIC_CRECI;
 const email = import.meta.env.PUBLIC_EMAIL;
+import { getCollection } from 'astro:content';
+import { visiveis } from '../lib/publicacao';
+import { serveParaInvestir } from '../lib/empreendimentos';
+const temInvestir = visiveis(await getCollection('empreendimentos')).some(serveParaInvestir);
 ---
 <footer class="rodape">
   <div class="wrap">
     <p><strong>Marco Junior</strong>{creci && <> · CRECI {creci}</>} · Corretor de imóveis · Rio de Janeiro{email && <> · <a href={`mailto:${email}`}>{email}</a></>}</p>
     <p>Imagens ilustrativas. Valores de tabela das incorporadoras, sujeitos a alteração sem aviso. Rentabilidade é estimativa, não garantia.</p>
-    <p><a href="/privacidade">Política de privacidade</a> · <a href="/investir/metodologia">Como estimamos a rentabilidade</a></p>
+    <p><a href="/privacidade">Política de privacidade</a>{temInvestir && <> · <a href="/investir/metodologia">Como estimamos a rentabilidade</a></>}</p>
   </div>
 </footer>

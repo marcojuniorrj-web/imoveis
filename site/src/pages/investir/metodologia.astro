@@ -1,5 +1,9 @@
 ---
 import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import { serveParaInvestir } from '../../lib/empreendimentos';
+import { visiveis, soConferidos } from '../../lib/publicacao';
+if (soConferidos && visiveis(await getCollection('empreendimentos')).filter(serveParaInvestir).length === 0) return Astro.redirect('/');
 ---
 <Base titulo="Como estimamos a rentabilidade | Marco Junior" descricao="Premissas e limites das estimativas de rentabilidade por locação por temporada usadas no comparativo de investimento.">
   <div class="wrap">

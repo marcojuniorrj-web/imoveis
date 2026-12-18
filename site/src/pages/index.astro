@@ -4,30 +4,38 @@ import Base from '../layouts/Base.astro';
 import EmpCard from '../components/EmpCard.astro';
 import LeadForm from '../components/LeadForm.astro';
 import { GRUPOS, menorPreco } from '../lib/empreendimentos';
+import { visiveis, soConferidos } from '../lib/publicacao';
 
-const todos = await getCollection('empreendimentos');
+const todos = visiveis(await getCollection('empreendimentos'));
 // Destaques provisórios: os 3 de menor preço de entrada. O Marco define os destaques reais depois.
 const destaques = [...todos].filter((e) => menorPreco(e) != null).sort((a, b) => (menorPreco(a) as number) - (menorPreco(b) as number)).slice(0, 3);
-const guias = (await getCollection('guia')).slice(0, 2);
+const guias = visiveis(await getCollection('guia')).slice(0, 2);
+const temInvestir = todos.length > 0; // a página /investir sai do ar quando não há empreendimento conferido
 ---
 <Base titulo="Lançamentos para morar e investir no Rio | Marco Junior" rascunho={false}>
   <section class="hero">
     <div class="wrap">
       <h1>Lançamentos para morar e para investir no Rio</h1>
       <p>Barra, Barra Olímpica, Recreio, Zona Sul e Centro, com quem acompanha esse mercado há 15 anos. Eu visito, comparo as tabelas e digo o que eu faria no seu lugar.</p>
-      <p><a class="btn ouro" href="/lancamentos">Ver lançamentos</a> <a class="btn" style="background:transparent;border:1px solid var(--dourado)" href="/investir">Quero investir</a></p>
+      {todos.length > 0
+        ? <p><a class="btn ouro" href="/lancamentos">Ver lançamentos</a> {temInvestir && <a class="btn" style="background:transparent;border:1px solid var(--dourado)" href="/investir">Quero investir</a>}</p>
+        : <p><a class="btn ouro" href="#fale-comigo">Fale comigo</a></p>}
     </div>
   </section>
   <div class="wrap">
-    <h2>Em destaque</h2>
-    <div class="grade">{destaques.map((e) => <EmpCard e={e} />)}</div>
-    <h2>Por região</h2>
-    <div class="chips">{Object.entries(GRUPOS).filter(([k]) => k !== 'a-confirmar').map(([k, v]) => <a class="chip" href={`/lancamentos?grupo=${k}`}>{v}</a>)}</div>
+    {destaques.length > 0 && (<>
+      <h2>Em destaque</h2>
+      <div class="grade">{destaques.map((e) => <EmpCard e={e} />)}</div>
+    </>)}
+    {todos.length > 0 && (<>
+      <h2>Por região</h2>
+      <div class="chips">{Object.entries(GRUPOS).filter(([k]) => k !== 'a-confirmar').map(([k, v]) => <a class="chip" href={`/lancamentos?grupo=${k}`}>{v}</a>)}</div>
+    </>)}
     {guias.length > 0 && (<>
       <h2>No guia</h2>
       <ul>{guias.map((g) => <li><a href={`/guia/${g.id}`}>{g.data.titulo}</a></li>)}</ul>
     </>)}
-    <h2>Fale comigo</h2>
+    <h2 id="fale-comigo">Fale comigo</h2>
     <LeadForm />
   </div>
 </Base>
